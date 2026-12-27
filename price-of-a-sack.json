@@ -1,0 +1,84 @@
+{
+  "title": "The Price of a Sack",
+  "setting": "Steamships, ironclads and telegraph cables are the new machines of power. Three republics share a desert coast. The desert was worthless until the world began to buy the fertiliser that lies in its sand.",
+  "ruler": {
+    "name": "President Aranda",
+    "title": "head of the Republic of Loreno",
+    "manner": "An old soldier, tired and proud. Knows that the treasury is empty and that the crowd in the capital can end his presidency."
+  },
+  "question": "Will Loreno itself be at war with Breva before the end of this year?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [4.0, 8.0, 55.0], "recognised": true},
+  "stages": [
+    {
+      "when": "Mid-February",
+      "brief": "Your neighbour Calima put a small new tax on every sack shipped by a mining company from the southern republic, Breva. A treaty between the two forbade new taxes for a generation. The company refused to pay. Calima seized its property and set a date for the auction.\n\nOn the day of the auction 200 Brevan soldiers landed and took the port without resistance. Most people in the town are Brevans anyway.\n\nLoreno is not a party to the quarrel. But six years ago it signed a treaty of defensive alliance with Calima, and both agreed to keep it secret.",
+      "questions": [
+        {"key": "1", "ask": "Does Breva know about our alliance?", "answer": "It has heard rumours. The treaty was discussed in a third country's parliament years ago, and something leaked. We have never confirmed it, and Breva has never asked us officially."},
+        {"key": "2", "ask": "Can we afford a war?", "answer": "No. The government has defaulted on its foreign debt. Our army is small, though larger than Breva's, which has about 2,400 men. The warships of all three republics are in poor condition."},
+        {"key": "3", "ask": "Who is stronger at sea?", "answer": "Breva, since it took delivery of two modern ironclads. In a country of desert and coast, whoever holds the sea moves the armies. Our main port is well defended by its guns."},
+        {"key": "4", "ask": "Do we gain or lose from that tax?", "answer": "Awkwardly, we might gain. Our state is trying to control the fertiliser trade, and this company is the competitor we could not buy. Breva's businessmen already suspect that we are behind the tax. No one has shown proof."}
+      ],
+      "options": [
+        {"key": "A", "text": "Offer to mediate, and visibly do not arm, so that the offer is believed.", "objection": "And if mediation fails, I stand there with an honest face and no army.", "echo": "Mediation was offered, but the preparations went ahead at the same time."},
+        {"key": "B", "text": "Offer to mediate, and prepare the fleet and army as well.", "objection": "Will they see a mediator, or an ally who needs time?", "echo": "This is what was done. Breva came to see the mediator as an ally playing for time."},
+        {"key": "C", "text": "Declare neutrality now.", "objection": "Then Calima will publish our signature. And it may change sides at our expense.", "echo": "Not done. Loreno's leaders had long feared that a deserted Calima would join Breva against them."},
+        {"key": "D", "text": "Tell Calima to suspend the tax, or face Breva alone.", "objection": "You want me to threaten the only ally I have.", "echo": "The sources read for this case show no such public threat. Your envoy did not promise Breva that the tax would go."}
+      ],
+      "then": "Loreno sent an envoy to Breva to mediate, and ordered its fleet and army to prepare for war. While he was at sea, Calima's president called his people to arms. He then banned trade with Breva, gave its citizens ten days to leave, and seized their property."
+    },
+    {
+      "when": "Early March",
+      "brief": "Your envoy has landed in Breva. He proposes that its troops leave the port and that all three republics run the province together. He has no promise from Calima that the tax or the seizures will end.\n\nCalima's congress has authorised a declaration of war, though it has not been announced. Breva's press asks what a mediator is doing with a fleet that is getting ready to sail. The question of the secret treaty has started to follow your envoy from room to room.",
+      "questions": [
+        {"key": "1", "ask": "Does our envoy know about the treaty?", "answer": "He says that he left without being told of it, and learned only this month. If they ask him, he must choose between lying and ending his mission."},
+        {"key": "2", "ask": "Does Breva want a war with us?", "answer": "Its president seems reluctant. The country is in an economic slump and its army is tiny. But he has a crowd of his own, and it is in no mood for concessions."},
+        {"key": "3", "ask": "Why has Calima not announced its declaration?", "answer": "We do not know. It may be waiting to see what you obtain. Once it is announced, foreign states may stop selling arms to both sides, which would hurt Breva."},
+        {"key": "4", "ask": "What does our own public say?", "answer": "Sympathy for Calima is strong, and your rivals are using it. A foreign diplomat here has written that you may be forced to give way to popular feeling."}
+      ],
+      "options": [
+        {"key": "A", "text": "Tell Breva about the treaty now, and offer to stay out if it withdraws.", "objection": "I would be handing them the proof and asking them to be grateful.", "echo": "The treaty was disclosed later in March, with no such offer. By then it worked as a confession."},
+        {"key": "B", "text": "Press Calima to restore the property, so that the envoy has something to offer.", "objection": "Its president has just called his nation to arms. What could I give him to climb down?", "echo": "The envoy had no such concession to offer. His proposal left both the tax and the seizures unresolved."},
+        {"key": "C", "text": "Play for time and keep arming.", "objection": "Time helps whoever arms faster. Are you sure that is us?", "echo": "This is close to what was done. Loreno neither accepted nor refused the demands put to it."}
+      ],
+      "then": "On 14 March Calima told the foreign diplomats in your capital that it was at war with Breva, and called on you to honour the alliance. That destroyed your envoy's mission. On the same day Breva's foreign minister telegraphed his representative in your capital: Loreno must declare itself neutral at once."
+    },
+    {
+      "when": "17 March",
+      "brief": "Breva's representative is in your office with a formal request for neutrality. Calima's demand for help lies on the same desk. So far there has been no battle, and nobody has attacked Loreno.",
+      "questions": [
+        {"key": "1", "ask": "Does the treaty oblige us to fight?", "answer": "It is a defensive alliance, and Calima says that the landing in its port was the attack. A lawyer could argue that Calima broke its own treaty first by raising the tax."},
+        {"key": "2", "ask": "What will Breva do if we refuse?", "answer": "It may decide to fight us now, before our ships are repaired. It holds the advantage at sea today, and it may think that it will not have it for ever."},
+        {"key": "3", "ask": "What if we declare neutrality?", "answer": "Breva would probably keep the port. Calima would call us traitors, and might look for a new friend. Your rivals here would call for your resignation by evening."},
+        {"key": "4", "ask": "Will anyone else join in?", "answer": "A large republic across the mountains has its own quarrel with Breva and was once invited into our alliance. It has never signed. We cannot count on it."}
+      ],
+      "options": [
+        {"key": "A", "text": "Declare neutrality.", "objection": "I signed a promise. You ask me to discover that I cannot read.", "echo": "Not done. Loreno would have escaped this war. Whether its president would have stayed in office is another matter."},
+        {"key": "B", "text": "Admit the treaty, and say that you cannot be neutral.", "objection": "That is honest. It is also the end of the conversation.", "echo": "The president did tell the representative about the treaty, and he telegraphed home within days."},
+        {"key": "C", "text": "Say that congress must decide, and call it for next month.", "objection": "They will ask why my dockyard is not waiting for congress.", "echo": "Loreno did stall. Breva read it as a cover for mobilisation."},
+        {"key": "D", "text": "Offer arbitration by an outside state while both armies stand still.", "objection": "It is late to find a judge. The parties already have soldiers on the road.", "echo": "The treaty between Calima and Breva had provided for arbitration. It was not used in time."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "Peru and the War of the Pacific, 1879",
+    "ending": "Peru's president disclosed the alliance to the Chilean representative in March. When Chile asked the Peruvian envoy directly, he confirmed it. Chile declared war on Peru and Bolivia on 5 April 1879. The war lasted until 1883. Chilean troops occupied Lima, Peru lost its nitrate province, and Bolivia lost its coast.",
+    "who": {"Loreno": "Peru", "Breva": "Chile", "Calima": "Bolivia", "President Aranda": "Mariano Ignacio Prado", "the envoy": "José Antonio de Lavalle", "the republic across the mountains": "Argentina"},
+    "hidden": [
+      "Bolivia's president is reported to have learned of the alliance himself only in December 1878, just before he revived the tax.",
+      "The Bolivian declaration on 14 March was partly meant to stop Chile from buying arms in Europe, and it undercut the Peruvian mediation."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "Peru mediated and mobilised at the same time, while keeping its alliance with one of the parties secret."},
+      {"evidence": "documented", "text": "Chile demanded neutrality, learned of the treaty, and declared war within three weeks."},
+      {"evidence": "disputed", "text": "What drove the war: nitrate interests, regional rivalry, or public anger that no president could resist. Historians still disagree."},
+      {"evidence": "disputed", "text": "Whether Peru encouraged the tax. Its interest in the outcome is clear, but no persuasive evidence of its involvement has surfaced."}
+    ],
+    "recognised_by": [["war of the pacific"], ["chile", "peru"], ["chile", "bolivia"], ["saltpeter"], ["saltpetre"], ["nitrate war"], ["antofagasta"]],
+    "sources": [
+      {"title": "War of the Pacific", "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"},
+      {"title": "Treaty of Defensive Alliance (Bolivia–Peru)", "url": "https://en.wikipedia.org/wiki/Treaty_of_Defensive_Alliance_(Bolivia%E2%80%93Peru)"}
+    ]
+  }
+}

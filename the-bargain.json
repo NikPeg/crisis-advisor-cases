@@ -1,0 +1,85 @@
+{
+  "title": "The Bargain",
+  "setting": "Railways carry armies, and newspapers can start a crisis overnight. Last year a rising kingdom beat its old rival in a few weeks and began to gather its smaller neighbours around it. The empire next door stayed neutral, and it believes that it was promised something in return.",
+  "ruler": {
+    "name": "Emperor Halmar",
+    "title": "ruler of Orvath",
+    "manner": "Soft-spoken, secretive and tired. Loves grand plans and hates to be seen without one. Needs a success."
+  },
+  "question": "Will Orvath and Kelmark be at war before the end of the summer?",
+  "outcome": 0,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 5.0, 20.0], "recognised": true},
+  "stages": [
+    {
+      "when": "Last week of March",
+      "brief": "Between you and Kelmark lies a small duchy with one of the strongest fortresses in the world. It belongs to a foreign king who is short of money. In secret you offered him five million for it. On 23 March he agreed, but he will not sign unless the king of Kelmark consents.\n\nNow everyone knows. In Kelmark the newspapers are furious: they regard the duchy as part of their nation. Troops of Kelmark have been stationed in its fortress for half a century.",
+      "questions": [
+        {"key": "1", "ask": "What exactly did Kelmark's chancellor promise us?", "answer": "He spoke freely and encouragingly, before his war and during it. He never put anything in writing. He did insist that no land of his own nation could be given away."},
+        {"key": "2", "ask": "By what right are their troops in the fortress?", "answer": "Under old treaties. They belonged to a league of states that was dissolved last year. Our lawyers say that the right went with it. Theirs do not."},
+        {"key": "3", "ask": "Would the rest of their nation fight beside them?", "answer": "They have just published treaties of alliance with the southern states, which had been secret. On paper the south would march with them. Nobody has seen it done."},
+        {"key": "4", "ask": "Is our army ready?", "answer": "Your war minister does not hide his worry. Theirs is larger and better equipped, and it has just won a war."}
+      ],
+      "options": [
+        {"key": "A", "text": "Get the king's signature at once, before Kelmark can forbid it.", "objection": "A thief hurries. Am I buying this duchy or stealing it?", "echo": "The signing was fixed for 1 April. It was put off by a day over a point of form, and never took place."},
+        {"key": "B", "text": "Ask the king of Kelmark for his consent.", "objection": "And if he says no in front of all Europe?", "echo": "This was tried. No consent came."},
+        {"key": "C", "text": "Drop the purchase before it becomes a public defeat.", "objection": "It is already public. My own newspapers would write the obituary.", "echo": "Orvath gave it up some weeks later, when it had become a matter of prestige."}
+      ],
+      "then": "On 30 March the foreign king accepted your terms. That evening Kelmark called on him to withdraw. His minister discovered a flaw in the documents and postponed the signing."
+    },
+    {
+      "when": "3 April",
+      "brief": "Kelmark's envoy has told the foreign king that giving up the duchy will mean war. The king is frightened, and the sale is as good as dead.\n\nYour own public is now as angry as theirs. Some troops are being called up. In Kelmark members of parliament demand full mobilisation. In the duchy, crowds that want to join you are taunting the garrison.",
+      "questions": [
+        {"key": "1", "ask": "Does their chancellor want this war?", "answer": "He says that he must respect the feelings of his parliament. That may be an excuse, or it may be the truth. He has not mobilised."},
+        {"key": "2", "ask": "And their generals?", "answer": "They are said to be in favour, the chief of staff most of all. They think that a war with us must come and that this is a good year for it."},
+        {"key": "3", "ask": "Where do the other powers stand?", "answer": "The island power and the empire that lost last year had no objection to our purchase. Now that Kelmark has spoken, they are more careful. Everyone is offering advice, and nobody is offering troops."},
+        {"key": "4", "ask": "Is there another way to save face?", "answer": "The empire that lost last year has an idea. The duchy would go to a small neutral kingdom, and that kingdom would give us a strip of land on our border."}
+      ],
+      "options": [
+        {"key": "A", "text": "Insist on the purchase and mobilise.", "objection": "My war minister turned pale when I asked him that. Shall I ask him again?", "echo": "Not done. The purchase was abandoned."},
+        {"key": "B", "text": "Give up the duchy, but demand that their garrison leaves.", "objection": "So neither of us gets it. Will they call that fair, or an insult?", "echo": "This became Orvath's position, and it was backed by a threat of force."},
+        {"key": "C", "text": "Take up the exchange with the small neutral kingdom.", "objection": "A king who gives away land for my convenience? I should like to meet him.", "echo": "This was proposed. The king of the neutral state refused to part with any land."},
+        {"key": "D", "text": "Let the whole matter drop.", "objection": "And when they ask me what I gained last year and this year?", "echo": "Not done. The government felt that it needed at least the garrison's departure."}
+      ],
+      "then": "You announced that you were not seeking new land. The exchange failed, because the neutral king refused to give up any territory. You kept one demand: Kelmark's troops must leave the fortress."
+    },
+    {
+      "when": "Late April",
+      "brief": "It is known that you are ready to enforce that demand by arms. Kelmark does not want to be seen giving way. It has been looking for an ally in the empire it defeated last year.\n\nThe emperor of a large eastern state proposes a conference of the powers in the capital of the island power. You have been asked whether you will come.",
+      "questions": [
+        {"key": "1", "ask": "Will Kelmark come?", "answer": "It has not refused. It wants to know beforehand what will be on the table. The island power and the eastern emperor are pressing it to agree."},
+        {"key": "2", "ask": "Did it find its ally?", "answer": "We hear that the defeated empire was not interested. It has no reason to love Kelmark, and it is not ready for another war."},
+        {"key": "3", "ask": "What does the island power want?", "answer": "That neither of us gets the duchy. It fears that this would weaken the small neutral kingdom across the water, which it protects."},
+        {"key": "4", "ask": "If the talks fail, who gains from the delay?", "answer": "We are buying time to arm. So are they, and they need less of it. Their officers say so quite openly."}
+      ],
+      "options": [
+        {"key": "A", "text": "Go to the conference and ask only for the garrison to leave.", "objection": "I began by buying a duchy. I shall come home with an empty fortress.", "echo": "This is what was done. The conference took four days."},
+        {"key": "B", "text": "Set a date for the garrison to leave before any conference opens.", "objection": "A date is a fine thing until the day after it.", "echo": "Not done. The demand was left for the conference."},
+        {"key": "C", "text": "Use the talks as cover and prepare to strike first.", "objection": "You would have me lie to five powers at once.", "echo": "The sources read for this case do not show such a plan."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Luxembourg crisis, 1867",
+    "ending": "The conference met in London on 7 May 1867 and signed a treaty on the 11th. Prussia withdrew its garrison, the fortress was to be dismantled, and Luxembourg became neutral under the guarantee of the powers. The Dutch king kept his title. France got no land. France and Prussia did go to war three years later, over another matter.",
+    "who": {"Orvath": "France", "Kelmark": "Prussia", "Emperor Halmar": "Napoleon III", "the duchy": "Luxembourg", "the foreign king": "William III of the Netherlands", "Kelmark's chancellor": "Otto von Bismarck", "the small neutral kingdom": "Belgium", "The empire that lost last year": "Austria", "the island power": "the United Kingdom", "The emperor of a large eastern state": "Alexander II of Russia"},
+    "hidden": [
+      "Bismarck had encouraged the French plan in private and knew of it until the last moment.",
+      "He doubted that the southern German states would fight well, and thought that Europe would turn against Prussia if it attacked."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "France dropped the purchase and reduced its demand to the withdrawal of the garrison."},
+      {"evidence": "documented", "text": "Britain and Russia pressed Prussia to accept the conference, which settled the matter in four days."},
+      {"evidence": "disputed", "text": "How sincere Bismarck was. Some accounts say that public anger forced his hand; others stress that he used it."},
+      {"evidence": "unknown", "text": "Whether an exchange of land with Belgium would have calmed France and prevented the war of 1870. One historian of the time thought it possible."}
+    ],
+    "recognised_by": [["luxemb"], ["france", "prussia", "1867"]],
+    "sources": [
+      {"title": "Luxembourg Crisis", "url": "https://en.wikipedia.org/wiki/Luxembourg_Crisis"},
+      {"title": "Crise luxembourgeoise (in French)", "url": "https://fr.wikipedia.org/wiki/Crise_luxembourgeoise"},
+      {"title": "C. A. Fyffe, A History of Modern Europe, 1792–1878", "url": "https://www.gutenberg.org/ebooks/6589"},
+      {"title": "Encyclopaedia Britannica, 1911, Luxemburg", "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Luxemburg_(grand-duchy)"}
+    ]
+  }
+}

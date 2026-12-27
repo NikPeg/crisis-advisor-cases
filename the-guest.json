@@ -1,0 +1,234 @@
+{
+  "title": "The Guest",
+  "setting": "Satellite television and fighter jets are part of daily life. For more than ten years your country has quietly sheltered the leader of an armed movement that is fighting the state next door. You have always denied it. He is useful: your neighbour controls the rivers you drink from, and he is something to bargain with.",
+  "ruler": {
+    "name": "President Orrin",
+    "title": "long-time ruler of Maravane",
+    "manner": "Patient, cold and unhurried. Never admits to pressure. Thinks in decades and suspects every crisis of being arranged by his main enemy."
+  },
+  "question": "Will Maravane and Anvaria be at war within the next six months?",
+  "outcome": 0,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [30.0, 5.0, 15.0], "recognised": true},
+  "stages": [
+    {
+      "when": "1 October",
+      "brief": "An aide has just brought you the text of a speech. Anvaria's president has told his parliament that his country's patience is running out. Maravane must stop supporting the movement and give up its leader, or face the consequences. Anvaria is moving troops to your border.\n\nYour official position is that the man is not in Maravane. The president of a large and friendly state is offering to mediate and could be here in days.",
+      "questions": [
+        {
+          "key": "1",
+          "ask": "What do we have on that border?",
+          "answer": "Very little. The army faces our main enemy on the opposite side of the country. To move it would open that front."
+        },
+        {
+          "key": "2",
+          "ask": "Is Anvaria united behind this?",
+          "answer": "Unusually so. Every party in parliament backed the declaration, including the opposition that is normally friendlier to us. Their prime minister has asked for authority to use force, while saying that war is not what he wants."
+        },
+        {
+          "key": "3",
+          "ask": "Have they threatened us before?",
+          "answer": "Yes. There have been hard demands for at least two years, and we have not met them. Nothing happened. This time the troops are moving as well."
+        },
+        {
+          "key": "4",
+          "ask": "Is our main enemy behind it?",
+          "answer": "Your vice president thinks so. Anvaria and that enemy have grown close in the past few years. We have no proof that they planned this together."
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Deny everything and rally friendly states behind us.",
+          "objection": "They have voted for us before. Did any of them ever send a soldier?",
+          "echo": "This was the first response. The mediator carried it to Anvaria and came back with a refusal."
+        },
+        {
+          "key": "B",
+          "text": "Send the guest away now, quietly.",
+          "objection": "Give up the card on the first day, and they will learn how to ask for the next.",
+          "echo": "This is what happened about a week later, after the mediator had failed to move Anvaria."
+        },
+        {
+          "key": "C",
+          "text": "Offer security talks without admitting he is here.",
+          "objection": "They will ask one question at that meeting. What do we answer?",
+          "echo": "This was offered through the mediator. Anvaria wanted a visible step first."
+        },
+        {
+          "key": "D",
+          "text": "Move divisions to the northern border.",
+          "objection": "And who watches the other front while they are on the road?",
+          "echo": "Not done, as far as the sources read for this case show. The army stayed facing the other way."
+        }
+      ],
+      "then": "The mediator came on 4 October and agreed a common line with you: threats must stop, then a dialogue can begin. Your government issued a statement about good neighbourly relations. When Anvaria's ambassador received it, he listed foreign visitors who had met the guest in your capital, with dates."
+    },
+    {
+      "when": "6 October",
+      "brief": "The mediator is back from Anvaria. He describes its position as adamant. It refuses even a meeting of foreign ministers. Its president told him that Maravane must take a step the army can see, because the mobilisation is complete and the generals need a reason to stand down. A public statement condemning the movement would help a great deal.\n\nThe embassies of two Western powers have delivered warnings that the matter is serious. One of them sides fully with Anvaria.",
+      "questions": [
+        {
+          "key": "1",
+          "ask": "Is he offering us a way out, or a humiliation?",
+          "answer": "Both. He is telling us what would let him stop. He has also told the mediator, so the whole region will soon know what was asked."
+        },
+        {
+          "key": "2",
+          "ask": "What is the guest worth to us now?",
+          "answer": "Less than he was. He was leverage as long as his presence cost Anvaria more than it cost us. Your vice president says we cannot risk the whole country for any one man or party."
+        },
+        {
+          "key": "3",
+          "ask": "Would he leave if we told him to?",
+          "answer": "He agreed to go once before, two years ago, and did not keep the promise. This time he would be told and not asked. He has heard about the threats and he is frightened."
+        },
+        {
+          "key": "4",
+          "ask": "Will the friendly states fight for us?",
+          "answer": "They will protest. The mediator warned Anvaria that it would make enemies across the region. That did not change its answer."
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Make the public statement they asked for.",
+          "objection": "I have denied him for ten years. Now I am to condemn him on television, because they moved some tanks?",
+          "echo": "The president refused this. He would act, but not say so."
+        },
+        {
+          "key": "B",
+          "text": "Send the guest out of the country and say nothing.",
+          "objection": "If we say nothing, how will they know they have won, and stop?",
+          "echo": "This is what was done. The guest was told on 6 October and flew out on the 9th."
+        },
+        {
+          "key": "C",
+          "text": "Arrest him and hand him over.",
+          "objection": "Every movement we ever sheltered would draw its own conclusion.",
+          "echo": "Not done, although Anvaria had demanded it. He was sent abroad and was captured by Anvaria months later in Africa."
+        },
+        {
+          "key": "D",
+          "text": "Hold firm. They have threatened before.",
+          "objection": "I have thought so for two years. What would we see if this time were different?",
+          "echo": "Not tried to the end. Most outside observers were surprised that the president yielded."
+        }
+      ],
+      "then": "The president refused the public statement. That evening the vice president met the guest in a general's office and told him to go. On 9 October he was put on a plane out of the country. Nothing was announced."
+    },
+    {
+      "when": "11 October",
+      "brief": "The guest is gone. Anvaria's army is not. Its prime minister gave a ferocious speech today: if Maravane does not change its attitude, he will bring the world down on its head. He has set a deadline of 45 days for all of Anvaria's demands.\n\nThey now go beyond one man. Anvaria wants the camps closed, the movement named as terrorist, and a way of checking that you keep your word. A second mediator, from another large state in the region, is travelling between the capitals.",
+      "questions": [
+        {
+          "key": "1",
+          "ask": "Do they know he has left?",
+          "answer": "We have let it be known through the mediators. They may not believe it, since we spent years saying that he was never here."
+        },
+        {
+          "key": "2",
+          "ask": "Why set a deadline now?",
+          "answer": "It can be read in two ways. It may be a last warning before an attack. Or it may be a way to keep the pressure on without attacking this week. Forty-five days is a long time for an army that is ready."
+        },
+        {
+          "key": "3",
+          "ask": "What would they want to inspect?",
+          "answer": "They speak of a direct telephone line between security chiefs, special representatives in each embassy, and some kind of monitoring. The last is the hardest for us."
+        },
+        {
+          "key": "4",
+          "ask": "What happens to the camps if we agree?",
+          "answer": "They close. The movement would lose training grounds here and in the neighbouring territory that we control. In return we would get nothing on the rivers."
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Send a security chief to negotiate and sign what is needed.",
+          "objection": "They will write down our surrender and ask us to initial every page.",
+          "echo": "This was done within ten days. The document was one-sided, and it held for more than a decade."
+        },
+        {
+          "key": "B",
+          "text": "Say the matter ended when he left. Concede nothing more.",
+          "objection": "I would like that to be true. Is their army persuaded?",
+          "echo": "Not done. Whether Anvaria would have attacked over the remaining demands is unknown."
+        },
+        {
+          "key": "C",
+          "text": "Offer the security terms in exchange for a deal on the rivers.",
+          "objection": "They have the army at our gate, and you want to present them with a bill.",
+          "echo": "No agreement on the rivers came out of this crisis."
+        }
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Syrian–Turkish crisis over Abdullah Öcalan, 1998",
+    "ending": "Turkish and Syrian delegations met in the Turkish city of Adana on 19 and 20 October 1998. Syria declared the PKK a terrorist organisation, promised to close its camps and bar its leader, and accepted a hotline and special representatives. There was no war. Relations improved for more than ten years, until Syria's civil war.",
+    "who": {
+      "Maravane": "Syria",
+      "Anvaria": "Turkey",
+      "President Orrin": "Hafez al-Assad",
+      "the guest": "Abdullah Öcalan, leader of the PKK",
+      "the first mediator": "Hosni Mubarak of Egypt",
+      "the second mediator": "Kamal Kharrazi, foreign minister of Iran",
+      "the main enemy": "Israel"
+    },
+    "hidden": [
+      "The vice president's papers, published much later, show that he and the foreign minister had settled on expulsion by the evening of 5 October, before the mediator's second visit."
+    ],
+    "turning": [
+      {
+        "evidence": "documented",
+        "text": "Öcalan left on 9 October, before any agreement was signed."
+      },
+      {
+        "evidence": "documented",
+        "text": "The minutes signed on 20 October credit messages carried by Egypt and Iran."
+      },
+      {
+        "evidence": "disputed",
+        "text": "Why Syria yielded: Turkey's military superiority, fear of facing Turkey and Israel at once, or the falling value of the PKK. Analysts name all three."
+      },
+      {
+        "evidence": "unknown",
+        "text": "Whether Turkey would really have invaded. Its prime minister said that war was not the desired outcome."
+      }
+    ],
+    "recognised_by": [
+      [
+        "syria",
+        "turk"
+      ],
+      [
+        "ocalan"
+      ],
+      [
+        "adana"
+      ],
+      [
+        "pkk"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Al Majalla, The story behind Abdullah Öcalan's high-profile exit from Syria",
+        "url": "https://en.majalla.com/node/288501/documents-memoirs/story-behind-abdullah-%C3%B6calan%E2%80%99s-high-profile-exit-syria"
+      },
+      {
+        "title": "Minutes of the agreement signed in Adana (unofficial translation)",
+        "url": "https://www.mafhoum.com/press/50P2.htm"
+      },
+      {
+        "title": "Kurdish Institute of Paris, Bulletin 162",
+        "url": "https://www.institutkurde.org/en/publications/bulletins/162.html"
+      },
+      {
+        "title": "Middle East Quarterly, A Solution to Syrian Terrorism",
+        "url": "https://www.meforum.org/middle-east-quarterly/a-solution-to-syrian-terrorism"
+      }
+    ]
+  }
+}

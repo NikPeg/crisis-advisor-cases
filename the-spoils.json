@@ -1,0 +1,86 @@
+{
+  "title": "The Spoils",
+  "setting": "Rifles, railways and the first military aeroplanes are in use. Four small kingdoms have just done what the great powers called impossible. Together they beat an old empire and took most of its land. Now they have to divide it.",
+  "ruler": {
+    "name": "King Oswin",
+    "title": "ruler of Rodania, whose army did much of the fighting",
+    "manner": "Theatrical, ambitious and changeable. Dreams of more than any treaty promised. Hates to be told what is possible."
+  },
+  "question": "Will Rodania be at war with any of its former allies before the end of this year?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [40.0, 85.0, 65.0], "recognised": true},
+  "stages": [
+    {
+      "when": "1 June",
+      "brief": "The peace with the beaten empire was signed two days ago. The victors were already quarrelling before it was signed. Before the war, Rodania and its ally Karvia secretly agreed how to divide a central province. Most of it was to be yours, and a smaller zone was left for a friendly emperor to judge.\n\nIn the war Karvia occupied much of your share, and it will not leave. It says that the great powers took away its gains elsewhere, so the old bargain no longer holds. To the south another ally, Lumenia, holds a great port that you also wanted.",
+      "questions": [
+        {"key": "1", "ask": "Is the law on our side?", "answer": "Against Karvia, yes. The map was signed. With Lumenia we never agreed a border before the war, so there is no map to show."},
+        {"key": "2", "ask": "Can we trust the emperor who is to judge?", "answer": "He protects both us and Karvia, and he wants neither of us to break the league. But last month his government settled another dispute by making us give a fortress to our northern neighbour. Many here stopped trusting him that day."},
+        {"key": "3", "ask": "What are Karvia and Lumenia saying to each other?", "answer": "They are talking, and more than usual. They share a new border and the same worry about us. We do not know what has been signed."},
+        {"key": "4", "ask": "How strong are we?", "answer": "We have about half a million men under arms, the largest army of the former allies. It is spread over a very long front, and it has been at war since October."}
+      ],
+      "options": [
+        {"key": "A", "text": "Take the case to the emperor at once, on the basis of the treaty.", "objection": "He gave away my fortress. What will he give away next?", "echo": "The offer was on the table within a week. Rodania's answer came with so many conditions that it read like an ultimatum."},
+        {"key": "B", "text": "Make a deal with Lumenia first, so that Karvia stands alone.", "objection": "You mean I should give up the port.", "echo": "The former prime minister was moving this way, and had agreed a line of separation with Lumenia. He left office, and the attempt ended."},
+        {"key": "C", "text": "Prepare to take what was promised by force.", "objection": "At last. How long would it take?", "echo": "A plan was drafted on the last day of May. It was never formally approved, and most commanders did not know it."},
+        {"key": "D", "text": "Accept the present lines and keep the league alive.", "objection": "Then why did my soldiers die?", "echo": "Not done. The final peace left Rodania with less than these lines would have."}
+      ],
+      "then": "Your prime minister, who had looked for a compromise with Lumenia, left office. A new one took over who trusts the emperor. On 8 June the emperor sent the same personal message to you and to the king of Karvia, offering to judge the dispute."
+    },
+    {
+      "when": "Mid-June",
+      "brief": "Your government's answer to the emperor carried many conditions. His foreign minister has lost patience. He told your prime minister to expect nothing more from him and to forget the agreements of the last eleven years.\n\nYou have now learned that Karvia and Lumenia have signed an alliance against you. They propose that all three of you reduce your armies by a quarter as a first step. Your commander wants a decision from the government: fight, or send the army home.",
+      "questions": [
+        {"key": "1", "ask": "Is the proposal to reduce the armies honest?", "answer": "It might be. It would also cost us the most, since our army is the largest. It is the only proposal on the table that lowers the danger for everyone."},
+        {"key": "2", "ask": "What does the general staff think?", "answer": "It is split. The commander believes that a quick blow would settle everything before others can react. The chief of staff opposes a new war, and thinks that the plan spreads us too thin."},
+        {"key": "3", "ask": "What will our other neighbours do?", "answer": "The northern neighbour already took a fortress from us by threats, and its army is fresh. The beaten empire would like some of its land back. The commander assumes that neither will dare."},
+        {"key": "4", "ask": "How long can we keep the army in the field?", "answer": "Not indefinitely. That is why the commander is pressing. An army this large must be used or sent home, and he says so plainly."}
+      ],
+      "options": [
+        {"key": "A", "text": "Accept the reduction by a quarter.", "objection": "They ask the strongest man in the room to take off his boots first.", "echo": "Rodania rejected it."},
+        {"key": "B", "text": "Go back to the emperor without conditions.", "objection": "After that insult, you want me to knock on his door?", "echo": "The prime minister still hoped for this verdict on the day the guns started."},
+        {"key": "C", "text": "Buy off the northern neighbour, then face the other two.", "objection": "Another piece of my land, so that he will watch politely?", "echo": "No timely deal was made. The northern neighbour invaded in July, almost without resistance."},
+        {"key": "D", "text": "Give the commander permission to strike.", "objection": "You are the first civilian this week to say so. What if it is not quick?", "echo": "Permission came at the end of the month, for something smaller and vaguer than the commander's plan."}
+      ],
+      "then": "Rodania rejected the reduction. Shooting between patrols became more frequent. Your commander gave the government ten days to choose between war and demobilisation."
+    },
+    {
+      "when": "28 June",
+      "brief": "The ten days are over. The government has not decided. Its prime minister still expects the emperor to give a verdict.\n\nToday the northern neighbour warned you officially that it will not stay neutral in a new war. Yesterday a fourth kingdom said that it would side with Karvia. Your army stands ready, facing Karvia and Lumenia along hundreds of kilometres.",
+      "questions": [
+        {"key": "1", "ask": "Could a limited blow bring them to the table?", "answer": "The commander speaks of a demonstration, to raise morale, hurry the emperor and seize some ground before the powers intervene. The other side has an alliance and has had weeks to prepare. It will not know that the blow is meant to be limited."},
+        {"key": "2", "ask": "Does the prime minister know what the army intends?", "answer": "He knows that the army is impatient. If orders are being prepared, he has not been told."},
+        {"key": "3", "ask": "Is the northern neighbour bluffing?", "answer": "It has an alliance with a great power and a fresh army, and nearly all of ours is on the other side of the country. We could not meet it with more than small units."},
+        {"key": "4", "ask": "Do Karvia and Lumenia want to attack us?", "answer": "Their treaty promises help if one of them is attacked. They already hold what they want. Time is on their side, not on ours."}
+      ],
+      "options": [
+        {"key": "A", "text": "Forbid any attack and send part of the army home.", "objection": "I would be the ruler who won a war and lost the peace without a shot.", "echo": "Not done. What followed was a lost war and a harder peace."},
+        {"key": "B", "text": "Allow a limited blow to improve the bargaining position.", "objection": "Good. A demonstration, then. Who tells the prime minister?", "echo": "Accounts of the crisis say that the ruler allowed something like this. The government learned about it from the fighting, and ordered it to stop within two days."},
+        {"key": "C", "text": "Launch the full plan and win before the others move.", "objection": "He tells me it can be done. The chief of staff tells me it cannot.", "echo": "The full plan was not carried out. The army struck without a clear common aim."},
+        {"key": "D", "text": "Hold still and wait for the emperor.", "objection": "We have been waiting since spring. My soldiers count the days.", "echo": "The prime minister wanted this. He was not the one who gave the order."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "Bulgaria and the Second Balkan War, 1913",
+    "ending": "On the night of 29 June 1913 Bulgarian troops attacked Serbian and Greek positions without the approval of their own government. Ministers ordered a halt on 1 July, but the allies counterattacked. Romania marched on Sofia, and the Ottomans retook Adrianople. By August Bulgaria had lost most of what it had fought for.",
+    "who": {"Rodania": "Bulgaria", "Karvia": "Serbia", "Lumenia": "Greece", "King Oswin": "Ferdinand I", "the friendly emperor": "Nicholas II of Russia", "the northern neighbour": "Romania", "the fourth kingdom": "Montenegro", "the commander": "General Mihail Savov", "the prime ministers": "Ivan Geshov, then Stoyan Danev"},
+    "hidden": [
+      "Serbia and Greece had signed their alliance on 1 June, the day of your first briefing.",
+      "The prime minister had not approved the attack, and appealed for the fighting to stop once he learned of it."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "The attack went ahead without the approval of the Bulgarian government, which ordered it to stop."},
+      {"evidence": "documented", "text": "Romania had warned Bulgaria the day before that it would not stay neutral."},
+      {"evidence": "disputed", "text": "How far Ferdinand is responsible. Accounts say that he authorised or encouraged the attack, but differ on how formal the order was."},
+      {"evidence": "disputed", "text": "Whether a new war was already certain by June. Some accounts call it inevitable, yet arbitration and a mutual reduction were both on offer."},
+      {"evidence": "unknown", "text": "What Russia's verdict would have been."}
+    ],
+    "recognised_by": [["balkan"], ["bulgaria", "serbia"], ["bulgaria", "gree"], ["bulgaria", "1913"]],
+    "sources": [
+      {"title": "Second Balkan War", "url": "https://en.wikipedia.org/wiki/Second_Balkan_War"},
+      {"title": "GlobalSecurity, Second Balkan War", "url": "https://www.globalsecurity.org/military/world/war/balkan-2.htm"}
+    ]
+  }
+}

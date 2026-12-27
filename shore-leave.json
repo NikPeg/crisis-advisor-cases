@@ -1,0 +1,84 @@
+{
+  "title": "Shore Leave",
+  "setting": "Steel cruisers and undersea cables carry power across the oceans. A proud coastal republic has just come through a civil war. A much larger republic, far away, has begun to build a modern navy and wants to be listened to.",
+  "ruler": {
+    "name": "President Maren",
+    "title": "naval officer and head of the side that won the civil war in Sarela",
+    "manner": "Plain, calm and careful with words. Distrusts speeches. Knows what ships can do."
+  },
+  "question": "Will Sarela and Ambria be at war before the middle of next year?",
+  "outcome": 0,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [5.0, 3.0, 8.0], "recognised": true},
+  "stages": [
+    {
+      "when": "Late October",
+      "brief": "On 16 October more than a hundred sailors from an Ambrian cruiser went ashore in your main port. In the evening a fight broke out near a bar and spread through the streets. Two of the sailors died, and about seventeen were hurt. Your police arrested some of them and some of your own citizens.\n\nAmbria says that its men were unarmed, behaved properly and were attacked by a mob, and that your police joined in. It is astonished that you have not apologised.",
+      "questions": [
+        {"key": "1", "ask": "Who started it?", "answer": "Our police say that a sailor spat on the portrait of our greatest naval hero. The Ambrian minister says that one of ours spat in a sailor's face. A judge is hearing witnesses."},
+        {"key": "2", "ask": "Why was the crowd so angry?", "answer": "Ambria favoured the side that lost our civil war. It chased a ship that was bringing us weapons. Its minister is still sheltering our enemies in his house."},
+        {"key": "3", "ask": "How do our navies compare?", "answer": "A few years ago ours was the strongest on this ocean. Theirs has grown quickly since. Ours has just been through a civil war."},
+        {"key": "4", "ask": "Can we speed up the court?", "answer": "No. The judge is independent, and the government may not interfere. Ambria did its own inquiry on board the cruiser, and quickly."}
+      ],
+      "options": [
+        {"key": "A", "text": "Express regret now and offer to compensate the families.", "objection": "Regret for what, exactly? I do not yet know who killed them.", "echo": "Not done at this stage. Something very like it was done three months later, under an ultimatum."},
+        {"key": "B", "text": "Say that nothing can be decided before the court has finished.", "objection": "It is correct. Will it sound correct when it is translated?", "echo": "This was the official position. The court finished in December."},
+        {"key": "C", "text": "Reject the accusation firmly.", "objection": "My foreign minister has a draft. It is an excellent piece of writing. That is what worries me.", "echo": "The foreign minister did answer sharply, and Ambria's president later called the tone offensive."}
+      ],
+      "then": "Your foreign minister answered that only your courts could decide, and said it sharply. Ambria's minister was told to stay away from your inauguration as president. The cruiser was ordered home."
+    },
+    {
+      "when": "Mid-December",
+      "brief": "Ambria's president has spoken to his Congress. He called the attack savage and unprovoked and your minister's reply offensive. If he gets no satisfaction, he will come back to Congress for “such action as may be necessary”.\n\nYour foreign minister was furious. He cabled your envoy to tell Ambria that its president's statements were wrong, and deliberately so. The envoy thought it wiser not to deliver this. But parliament asked questions, and a newspaper here has printed the whole cable.",
+      "questions": [
+        {"key": "1", "ask": "Does Ambria know about the cable?", "answer": "Yes. Their minister here sent the full text home. So they know what we wrote, and they know that we did not say it to them."},
+        {"key": "2", "ask": "What did our court find?", "answer": "That it was a common drunken brawl which got out of hand. We are sending the result to Ambria."},
+        {"key": "3", "ask": "Is the cruiser's departure a good sign?", "answer": "It might be. It removes the men and the cause. It is also what one does with a ship that one wants to refit."},
+        {"key": "4", "ask": "Would the European powers help us?", "answer": "They like us, and one of them has close trade ties with us. Our envoys report that none of them will do anything."}
+      ],
+      "options": [
+        {"key": "A", "text": "Withdraw the cable and replace the foreign minister.", "objection": "He said what the whole country thinks. Do I dismiss the country too?", "echo": "The minister was replaced in January. The cable was not withdrawn until after the ultimatum."},
+        {"key": "B", "text": "Stand by the cable. It was an internal message.", "objection": "Then I am defending a letter that my own envoy was ashamed to deliver.", "echo": "In effect this was the position for some weeks. It became one of Ambria's main complaints."},
+        {"key": "C", "text": "Offer to let a third power judge the whole matter.", "objection": "A sensible offer. Will a president who has spoken to his Congress accept a judge?", "echo": "By 19 January the envoy and Ambria's secretary of state seemed close to agreeing on this."}
+      ],
+      "then": "In early January your envoys in three European capitals sent the same warning: unless you apologise soon, Ambria will declare war. You replaced the foreign minister. On 19 January your envoy reported that Ambria's secretary of state was open to arbitration."
+    },
+    {
+      "when": "23 January",
+      "brief": "Ambria's minister has delivered a note. Its president has read the findings of your court and has not changed his mind: it was an attack on Ambria itself, and your authorities failed to protect the men. If the offensive cable is not withdrawn, with a suitable apology, Ambria will break off relations.\n\nFour days ago your envoy thought that the matter was nearly settled.",
+      "questions": [
+        {"key": "1", "ask": "Does breaking off relations mean war?", "answer": "The note does not say so. Our envoys in Europe believe that it does, and their warnings do not stop."},
+        {"key": "2", "ask": "Why the change since the 19th?", "answer": "We do not know. Their secretary of state may never have spoken for the president. Or he meant it, and the president overruled him."},
+        {"key": "3", "ask": "What would our neighbours do?", "answer": "The one across the mountains has claims against us and is on very good terms with Ambria. The one to the north has not forgotten the war it lost to us. We should expect nothing good."},
+        {"key": "4", "ask": "What would our public say to an apology?", "answer": "It would be bitter. We won a great war eight years ago, and people have not got used to being ordered about. But they have also had enough of war."}
+      ],
+      "options": [
+        {"key": "A", "text": "Withdraw the cable, apologise and offer compensation.", "objection": "I have commanded ships. I know when to turn. I did not think that it would feel like this.", "echo": "The cabinet decided on this two days later. Compensation of 75,000 dollars followed."},
+        {"key": "B", "text": "Apologise for the cable, but send the question of guilt to arbitration.", "objection": "Half an apology. Will he hear the first half or the second?", "echo": "The reply did leave the question of the deaths to a court, but one chosen to suit Ambria: its own."},
+        {"key": "C", "text": "Refuse, and let them break off relations.", "objection": "Then I had better decide today where the fleet should be tomorrow.", "echo": "Not done."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Baltimore crisis between Chile and the United States, 1891–1892",
+    "ending": "On 25 January 1892 the Chilean cabinet decided to give way. It withdrew the cable, apologised and agreed to let an American court examine the case. President Harrison had already sent the matter to Congress that day. On the 28th he reported that Chile's attitude had changed. Chile paid 75,000 dollars.",
+    "who": {"Sarela": "Chile", "Ambria": "the United States", "President Maren": "Jorge Montt", "the foreign minister": "Manuel Antonio Matta", "The one across the mountains": "Argentina", "The one to the north": "Peru", "your envoy": "Pedro Montt"},
+    "hidden": [
+      "The American minister in Buenos Aires reported that Argentina's foreign minister had offered help for an attack on Chile. Historians still argue about how official this was.",
+      "According to Chilean accounts, the warning from Europe also said that the United States would occupy the nitrate fields as compensation."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "Chile withdrew the cable and apologised within days of the ultimatum."},
+      {"evidence": "documented", "text": "Chile's envoys had reported that no European power would help."},
+      {"evidence": "disputed", "text": "How the fight began. The Chilean police and the American officers gave opposite accounts."},
+      {"evidence": "disputed", "text": "Why Washington pressed so hard over a brawl. Explanations include the new navy, rivalry with Britain and politics at home."},
+      {"evidence": "unknown", "text": "Whether Congress would have voted for war if the apology had not come."}
+    ],
+    "recognised_by": [["baltimore"], ["chile", "united states"], ["chile", "us"], ["chile", "america"], ["valpara"]],
+    "sources": [
+      {"title": "Baltimore crisis", "url": "https://en.wikipedia.org/wiki/Baltimore_crisis"},
+      {"title": "Caso Baltimore (in Spanish)", "url": "https://es.wikipedia.org/wiki/Caso_Baltimore"},
+      {"title": "Benjamin Harrison, Third Annual Message, 9 December 1891", "url": "https://www.presidency.ucsb.edu/documents/third-annual-message-14"}
+    ]
+  }
+}

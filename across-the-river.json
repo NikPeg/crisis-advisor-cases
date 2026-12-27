@@ -1,0 +1,82 @@
+{
+  "title": "Across the River",
+  "setting": "Jet fighters and tanks are for sale to anyone with friends. Two neighbours gained independence within a year or so of each other. In one of them a general has since seized power. The other gave shelter to the president he had overthrown.",
+  "ruler": {
+    "name": "President Lowe",
+    "title": "former schoolteacher and head of Tavori",
+    "manner": "Gentle voice, simple clothes, hard to move. Speaks of principles and means it. Despises the general next door and says so."
+  },
+  "question": "Will Tavori and Bresk be at war within the next twelve months?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [35.0, 45.0, 40.0], "recognised": true},
+  "stages": [
+    {
+      "when": "20 October",
+      "brief": "For eleven days your border with Bresk has been under fire. On the 9th its soldiers crossed, burned two houses and were driven off. Since then both sides have been using artillery. Two days ago its jets bombed one of your towns. The damage was small, but the panic was not.\n\nThe radio of Bresk says that you have invaded and that its army is winning battles. No such battles have taken place. Your own radio has said nothing so far.",
+      "questions": [
+        {"key": "1", "ask": "Is the general serious?", "answer": "Most of your advisers think that he is provoking us, as he has for years. He has threatened to invade many times. His own army is unsettled, and he has been executing soldiers and dismissing ministers."},
+        {"key": "2", "ask": "What do we have on that border?", "answer": "Almost nothing: one weak battalion. The officer there has been warning us since September, and he was promised anti-aircraft guns that never came. Our other neighbours also give us reasons to keep troops elsewhere."},
+        {"key": "3", "ask": "What does he say he wants?", "answer": "A strip of our land between the border and a river, about thirty kilometres deep. He says that the river would make a better border."},
+        {"key": "4", "ask": "What happened last time?", "answer": "Six years ago exiles tried to invade his country from ours. He bombed our towns. The army wanted to hit back. You accepted mediation, and both sides promised to keep their troops ten kilometres from the border."}
+      ],
+      "options": [
+        {"key": "A", "text": "Take it to the continental organisation and ask for observers.", "objection": "They will call on both of us to show restraint. Both of us!", "echo": "Not done at this point. The organisation later tried to mediate and avoided naming an aggressor."},
+        {"key": "B", "text": "Send a full brigade to the border.", "objection": "If he is bluffing, I will have answered a bluff with an army.", "echo": "Not done. The nearest full brigade was far away, and moved only after the invasion."},
+        {"key": "C", "text": "Return fire when fired on, and otherwise say nothing.", "objection": "Silence is dignified. Is it also wise?", "echo": "This was the policy. The public heard about the fighting from the radio of Bresk."}
+      ],
+      "then": "On 25 October more than two thousand soldiers of Bresk crossed the border with tanks. Your troops fell back and then used artillery, and the attackers withdrew the same day."
+    },
+    {
+      "when": "31 October",
+      "brief": "Yesterday they came back: about three thousand men on four roads, with tanks. A few dozen of your militiamen fired at them with rifles. By evening the whole strip was in their hands, up to the river. There are reports of looting and of civilians being shot.\n\nThey stopped at the bridge. Beyond it there is hardly a soldier between them and the nearest town.",
+      "questions": [
+        {"key": "1", "ask": "Can we throw them out?", "answer": "The chief of the army is confident. You are less so. The one brigade that is ready is at the opposite end of the country. It will need weeks."},
+        {"key": "2", "ask": "Why did they stop at the bridge?", "answer": "Perhaps the strip is all they want. Perhaps they are busy looting. Our listeners hear their officers report heavy resistance where there is none."},
+        {"key": "3", "ask": "Who will support us?", "answer": "A handful of presidents will condemn him by name. Many more will ask both sides to stop. We should not expect the continental organisation to call this an invasion."},
+        {"key": "4", "ask": "Can we afford a war?", "answer": "No. The harvests have only just recovered from a drought, and a long campaign would swallow everything we planned to build."}
+      ],
+      "options": [
+        {"key": "A", "text": "Mobilise and prepare to retake the strip.", "objection": "I have spent my life building schools. Very well. How many lorries do we have?", "echo": "This is what was done. The army grew from under 40,000 to more than 150,000 in a few weeks, counting militia."},
+        {"key": "B", "text": "Demand that the continental organisation make him withdraw.", "objection": "And while it is drafting, he is moving the border posts.", "echo": "The organisation sent mediators. Tavori was angry that it did not condemn the invasion."},
+        {"key": "C", "text": "Agree to a ceasefire on the present lines, then negotiate.", "objection": "So he takes the land first, and then we discuss whether he may keep it?", "echo": "Not done. Tavori mobilised instead."}
+      ],
+      "then": "You told the nation on the radio that you had the reason, the resources and the will to fight. The general declared the strip part of his country, and his engineers blew up the bridge. Your brigades began their long journey to the river."
+    },
+    {
+      "when": "14 November",
+      "brief": "The general has announced that he is withdrawing all his troops from the strip, without conditions. He has invited the continental organisation to send observers. It is already saying that its mediation has worked.\n\nYour army has assembled in strength on the south bank, and your guns have been firing across the river for days. Many of the enemy have run away. The bridge is gone, and your engineers are bringing another.",
+      "questions": [
+        {"key": "1", "ask": "Is the withdrawal real?", "answer": "Our commanders call it a complete lie. Foreign observers cannot agree among themselves. Some units have certainly left, but we cannot tell whether they were ordered to."},
+        {"key": "2", "ask": "Has he given up his claim to the strip?", "answer": "He has not said so."},
+        {"key": "3", "ask": "What do other governments expect of us?", "answer": "Most want both sides to stop, and would like us to take yes for an answer. Six presidents have condemned him by name, and one of them has sent us a battalion."},
+        {"key": "4", "ask": "How would his army fight?", "answer": "It has many tanks and some jets, and about twenty thousand men. Fewer than three thousand are at the front. It has been weakened by purges. He has a rich friend in the north of the continent who may send help."}
+      ],
+      "options": [
+        {"key": "A", "text": "Cross the river, clear the strip and stop at the old border.", "objection": "And next year he comes again. But at least the land is ours.", "echo": "The first part was done. The army crossed on 23 November and had cleared the strip by early January. It did not stop at the border for good."},
+        {"key": "B", "text": "Hold fire and let observers check the withdrawal.", "objection": "If he is lying, I have given him a month. If he is not, I have saved a great many boys.", "echo": "Not done. The government rejected the announcement at once."},
+        {"key": "C", "text": "Cross the river and go on until he falls.", "objection": "That is not defending a border. What would I call it?", "echo": "This was not the stated aim in November. It is what happened by April."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Uganda–Tanzania War, 1978–1979",
+    "ending": "Tanzania retook the Kagera strip by early January 1979 and then crossed into Uganda together with Ugandan exiles. Libya sent troops to help Idi Amin. Kampala fell on 11 April, Amin fled, and the war ended in June. About 1,000 Ugandan and at least 600 Libyan soldiers were killed. Tanzania lost 373 men, 96 of them in the fighting.",
+    "who": {"Tavori": "Tanzania", "Bresk": "Uganda", "President Lowe": "Julius Nyerere", "the general": "Idi Amin", "the nearest town": "Bukoba", "the continental organisation": "the Organisation of African Unity", "a rich friend in the north": "Muammar Gaddafi of Libya"},
+    "hidden": [
+      "Several Ugandan officers later said that a battalion commander attacked on his own after a quarrel at the border, and that Amin approved it afterwards.",
+      "The Ugandan army hardly prepared to defend the strip. Its commanders ignored reports of the coming counter-attack."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "Uganda declared the occupied strip part of its territory."},
+      {"evidence": "documented", "text": "Tanzania mobilised at once and did not accept the announced withdrawal."},
+      {"evidence": "disputed", "text": "How the invasion began. A brawl in a bar, a hunt for mutineers and a plan by Amin have all been suggested."},
+      {"evidence": "disputed", "text": "How far Ugandan troops had really withdrawn by the middle of November."},
+      {"evidence": "unknown", "text": "Whether a full withdrawal under observers would have kept Tanzania from crossing the border."}
+    ],
+    "recognised_by": [["uganda"], ["kagera"], ["idi amin"], ["nyerere"]],
+    "sources": [
+      {"title": "Uganda–Tanzania War", "url": "https://en.wikipedia.org/wiki/Uganda%E2%80%93Tanzania_War"}
+    ]
+  }
+}

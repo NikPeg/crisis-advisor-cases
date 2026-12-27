@@ -1,0 +1,87 @@
+{
+  "title": "The Society",
+  "setting": "Newspapers, telegraphs and steam warships set the pace. A young kingdom looks across the sea at a large island where most people share its language and faith. The island belongs to an old empire that is widely expected to fall apart, though it has not done so yet.",
+  "ruler": {
+    "name": "King Edmond",
+    "title": "constitutional monarch of Corvessa",
+    "manner": "Foreign by birth, polished and cautious. Related to half the courts of Europe and never quite sure of his own capital."
+  },
+  "question": "Will Corvessa and the Empire be at war before the end of the summer?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [25.0, 65.0, 60.0], "recognised": true},
+  "stages": [
+    {
+      "when": "Early February",
+      "brief": "Fighting has broken out again on the island. A quarter of its main port has burned, and thousands have fled to foreign warships in the bay. The rebels have declared union with Corvessa. In your capital the crowds accuse you and your prime minister of betrayal.\n\nBehind the crowds stands the Society, a secret patriotic league founded by young officers. It has members throughout the army and the civil service, and it ships weapons to the island. Six great powers have fleets nearby and insist on calm.",
+      "questions": [
+        {"key": "1", "ask": "Have we been here before?", "answer": "Eleven years ago we mobilised against the Empire and there were clashes on the frontier. The great powers blockaded our ports. The prime minister resigned, the army went home, and there was no war. The prime minister then is the prime minister now."},
+        {"key": "2", "ask": "How ready is our army?", "answer": "Partly. A new rifle has been ordered, but most men carry an old single-shot model. The Empire's army was reorganised with the help of foreign instructors."},
+        {"key": "3", "ask": "Who controls the Society?", "answer": "Not the government. It has a policy of its own, and its real aim is less the island than the Empire's province on our northern border. Many of your officers belong to it."},
+        {"key": "4", "ask": "Did the Empire keep its promises on the island?", "answer": "Slowly and badly. Reforms were agreed last summer with the powers as guarantors. Several months later little had been carried out. The powers themselves are irritated."}
+      ],
+      "options": [
+        {"key": "A", "text": "Send troops to the island.", "objection": "It would quiet the square for a week. What does it do to the six admirals?", "echo": "About 1,500 men were sent within days. Their colonel proclaimed the occupation of the island in the king's name."},
+        {"key": "B", "text": "Leave it to the powers and press them for self-rule.", "objection": "They have been arranging things there for months. Shall I read that to the crowd?", "echo": "Self-rule under the Empire is what the powers decided on a month later, and what the island got."},
+        {"key": "C", "text": "Send ships to protect refugees, and no soldiers.", "objection": "A half-measure. The Society will call it cowardice, and the emperor will call it war.", "echo": "Ships did go first, under one of the king's sons. The troops followed within days."},
+        {"key": "D", "text": "Move against the Society before anything else.", "objection": "With which officers, exactly?", "echo": "Not done. The Society kept its freedom of action until it used it."}
+      ],
+      "then": "Warships sailed, one squadron under your own son, and then about 1,500 of your soldiers. Their commander landed on the island and proclaimed the occupation of the island in your name. The powers put sailors ashore in the main port, which stopped his advance."
+    },
+    {
+      "when": "Early March",
+      "brief": "The six powers have sent you a joint note. The island cannot be joined to Corvessa in the present circumstances. It will have self-government under the emperor, and the imperial troops will be withdrawn in stages. You have six days to remove your army and fleet.\n\nThe capital is furious and wants war. The cabinet is drafting a reply that offers to withdraw some of the ships but not the soldiers.",
+      "questions": [
+        {"key": "1", "ask": "Will the powers enforce the note?", "answer": "They agree on the words. On the means they do not. One wants to coerce us at once. Another refused to act until the island's future was settled. So far they are blockading the island, not our ports."},
+        {"key": "2", "ask": "Is self-government worth having?", "answer": "It would take the island out of the emperor's hands in all but name. It would not raise our flag there. Some would call it nine tenths of a victory."},
+        {"key": "3", "ask": "What is happening on the northern border?", "answer": "Both armies are massing. The Empire has about 58,000 men there. We are sending men, volunteers and supplies as fast as we can, in case the ports are closed."},
+        {"key": "4", "ask": "Does the emperor want war?", "answer": "There is little sign of eagerness. He is losing an island by negotiation, though, and his army is ready."}
+      ],
+      "options": [
+        {"key": "A", "text": "Accept the note and bring the troops home.", "objection": "I should have to find a prime minister to sign it, and perhaps another country to live in.", "echo": "Not done in March. The troops were recalled in May, after the defeats on the mainland."},
+        {"key": "B", "text": "Withdraw the ships, keep the troops there, and go on bargaining.", "objection": "They asked for all of it, in six days. We would be offering them a quarter.", "echo": "This was the official answer. The powers neither accepted it nor punished it firmly."},
+        {"key": "C", "text": "Offer to put the troops under the powers' command, to keep order.", "objection": "After what the colonel proclaimed? They will laugh.", "echo": "The idea was raised. The powers turned it down because of the colonel's conduct after landing."},
+        {"key": "D", "text": "Accept, but only if the Empire withdraws at the same time.", "objection": "That sounds fair. Who checks that he goes?", "echo": "The note itself foresaw a staged withdrawal by the Empire. The sources read for this case do not show a Corvessan offer in this form."}
+      ],
+      "then": "The government refused to recall the troops. The powers blockaded the island but left your ports open, so the build-up on the northern border went on. At the end of the month your eldest son took command there."
+    },
+    {
+      "when": "10 April",
+      "brief": "Yesterday bands of armed men crossed the northern border into the Empire and attacked its outposts. They are irregulars, raised by the Society. There may be more than 2,000 of them. Your government says that they are not its soldiers.\n\nThe regular armies stand within sight of each other. The Empire has not replied yet.",
+      "questions": [
+        {"key": "1", "ask": "Did our government approve the raid?", "answer": "The prime minister does not admit it. The Society's people hint that he knew. You should assume that the Empire will not see much difference."},
+        {"key": "2", "ask": "What do the irregulars hope for?", "answer": "A rising in the province across the border. So far we hear of attacks on outposts. We do not hear of a rising."},
+        {"key": "3", "ask": "If it comes to war, who wins?", "answer": "The Empire has more men and better rifles, though its fleet is in poor condition. Our fleet could hurt its supply lines, but no plan for that has been prepared."},
+        {"key": "4", "ask": "Will the powers stop it this time?", "answer": "They stopped it eleven years ago by closing our ports. This time they have not. They have warned both sides, but they are divided about what to do."}
+      ],
+      "options": [
+        {"key": "A", "text": "Disown the raiders publicly and arrest those who return.", "objection": "Half my officers would have to arrest their friends.", "echo": "No firm action of this kind is recorded. Within a week regular troops were taking part in the fighting."},
+        {"key": "B", "text": "Recall the troops from the island to show good faith.", "objection": "Now? It would look like fear.", "echo": "It was done a month later, when it bought an armistice and little else."},
+        {"key": "C", "text": "Ask the powers to put a neutral line between the armies.", "objection": "They have spent two months failing to agree on a smaller thing.", "echo": "Not done. The powers stepped in to stop the war after it was lost."},
+        {"key": "D", "text": "Back the raid and strike first, while the Empire is still deciding.", "objection": "Strike with what? You have seen the rifles.", "echo": "The hope of a rising and of the Empire's collapse proved wrong. The war was lost in about a month."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Greco-Turkish War of 1897",
+    "ending": "Fighting spread to regular troops within a week, and the Ottoman Empire declared war on 17 April 1897. The Greek army was driven back in about a month, and the powers arranged an armistice. Greece paid an indemnity. Crete still received self-government, and the king's son became its first high commissioner.",
+    "who": {"Corvessa": "Greece", "the Empire": "the Ottoman Empire", "King Edmond": "George I, born a Danish prince", "the prime minister": "Theodoros Deligiannis", "the Society": "Ethniki Etaireia", "the island": "Crete"},
+    "hidden": [
+      "A report published later by the Society said that the prime minister had approved the raid in advance.",
+      "How little the powers would do. In 1886 they had closed Greek ports. In 1897 they were too divided to repeat it before the fighting began."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "The powers offered Crete autonomy in March, and Greece refused to withdraw its troops."},
+      {"evidence": "documented", "text": "Irregulars organised by the Society crossed the border on 9 and 10 April."},
+      {"evidence": "disputed", "text": "How much the government knew. The claim that the prime minister approved the raid comes from the Society itself."},
+      {"evidence": "unknown", "text": "Whether a blockade of Greek ports would have prevented the war again."}
+    ],
+    "recognised_by": [["greco"], ["gree", "turk"], ["gree", "ottoman"], ["crete"], ["cretan"], ["gree", "1897"]],
+    "sources": [
+      {"title": "Encyclopaedia Britannica, 1911, Greece", "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greece"},
+      {"title": "Encyclopaedia Britannica, 1911, Crete", "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Crete"},
+      {"title": "Encyclopaedia Britannica, 1911, Greco-Turkish War, 1897", "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greco-Turkish_War,_1897"},
+      {"title": "Greco-Turkish War (1897)", "url": "https://en.wikipedia.org/wiki/Greco-Turkish_War_(1897)"}
+    ]
+  }
+}

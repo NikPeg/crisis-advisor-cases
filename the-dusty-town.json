@@ -1,0 +1,86 @@
+{
+  "title": "The Dusty Town",
+  "setting": "It is the age of satellite telephones and development aid. Two governments came to power together a few years ago, after their guerrilla armies had defeated the same dictator. One of the two lands then became independent by referendum, with the blessing of the other. The leaders know each other well.",
+  "ruler": {
+    "name": "Prime Minister Daven",
+    "title": "head of government of Welkara, the larger state",
+    "manner": "Clever, precise and fond of argument. Knows the other side's leaders from the war years and trusts his own reading of them."
+  },
+  "question": "Will Welkara and Norrat be at war within the next twelve months?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [3.0, 25.0, 50.0], "recognised": true},
+  "stages": [
+    {
+      "when": "December",
+      "brief": "Relations with Norrat, the smaller state on the coast, have cooled. Last month it brought in its own currency and asked for it to be accepted at par with yours. You refused and asked for trade in hard currency. Trade across the border is drying up.\n\nThe border itself was never marked. For years it was only a line between provinces. A joint border commission met for the first time last month. It agreed to set up a technical committee and to respect the present situation on the ground.",
+      "questions": [
+        {"key": "1", "ask": "Has there been violence on the border?", "answer": "Small incidents for years. Last summer our troops moved into one disputed district and removed its officials, and Norrat protested. Its president then wrote to you to propose the commission."},
+        {"key": "2", "ask": "Who is hurt by the trade dispute?", "answer": "Norrat, badly. About two thirds of its exports come to us, and less than a tenth of ours go there. We use its ports, but we have other routes."},
+        {"key": "3", "ask": "What is this trouble about a map?", "answer": "One of our regions printed a new map for its schools. It shows several disputed areas as ours. To Norrat it is proof of what we intend. To us it was a school map."},
+        {"key": "4", "ask": "How do people close to both sides see it?", "answer": "In public both governments speak only of an economic disagreement. In private there is an older grievance. Each movement remembers being patronised or let down by the other during the long war."}
+      ],
+      "options": [
+        {"key": "A", "text": "Speed up the border commission and set dates.", "objection": "We have a commission. Why make a drama of a few villages?", "echo": "Not done. The commission did not meet again for almost six months, and Norrat blamed your side for the delay."},
+        {"key": "B", "text": "Deal with trade first. The border can wait.", "objection": "That is my instinct as well. What if they think that the border is the urgent part?", "echo": "This is close to what happened. The economic quarrel was public, and the border quarrel stayed out of sight."},
+        {"key": "C", "text": "Ask a trusted outsider to help both leaders talk.", "objection": "We fought side by side for years. Do we need a stranger to introduce us?", "echo": "Outside mediators arrived only after the fighting had begun."},
+        {"key": "D", "text": "Strengthen the garrisons on the border.", "objection": "They will see soldiers and remember the map.", "echo": "On the day of the clash, militia and police were there on your side, not the regular army."}
+      ],
+      "then": "The commission did not meet again that winter. A brief clash was reported at a border post at the end of December. Otherwise the border stayed out of the news. The next meeting was set for early May, in your capital."
+    },
+    {
+      "when": "8 May",
+      "brief": "Two days ago there was shooting near a small, dusty town on the border. Several officers from Norrat are dead. Each side says that the other began it. Units from Norrat have crossed into land that you administer.\n\nBy coincidence, Norrat's defence minister was already on his way to the border commission. He is in your capital now, and today's meeting went well. By your side's account the units will go back, the old situation will be restored, and two members will prepare a settlement within a month. The next session is at ten tomorrow morning.",
+      "questions": [
+        {"key": "1", "ask": "Why does this town matter?", "answer": "In itself it does not. There is no oil and no mine, only thin farmland. But both sides administer something there, and neither wants to be the one that lets go."},
+        {"key": "2", "ask": "What exactly did the delegation promise?", "answer": "Our people say that they agreed to withdraw. It has not been signed. We do not know whether their president has approved it."},
+        {"key": "3", "ask": "What do we have on that border?", "answer": "Militia and police near the town. Our army is about three times the size of theirs, but it is mostly elsewhere. Their forces are nearer."},
+        {"key": "4", "ask": "Are more of their troops moving?", "answer": "Reports are confused. Some speak of vehicles heading for the town. The delegation has said nothing about it."}
+      ],
+      "options": [
+        {"key": "A", "text": "Trust the commission and wait for tomorrow's session.", "objection": "I would like to. Would you sleep well tonight?", "echo": "Your side did wait. In the morning the delegation was not there."},
+        {"key": "B", "text": "Telephone their president tonight.", "objection": "If he confirms, good. If he does not answer, I will have learned something worse.", "echo": "The sources read for this case do not show a call that settled the matter. Both leaders later said they could not fully explain what had happened."},
+        {"key": "C", "text": "Move the army to the border while the talks go on.", "objection": "The minister would hear of it at breakfast.", "echo": "Large forces massed only after the town had been taken."},
+        {"key": "D", "text": "Offer a joint inquiry into the deaths.", "objection": "An inquiry into who shot first will find two answers.", "echo": "No joint inquiry took place at the time. A boundary commission settled the ownership of the town years later."}
+      ],
+      "then": "At ten the next morning your officials went to collect the delegation. They report that it had checked out of the hotel and flown home without telling them why."
+    },
+    {
+      "when": "12 May",
+      "brief": "Norrat has sent in armour and a large force and now holds the town and the land around it. It says that it is recovering its own territory after an unprovoked attack. You say that you have been invaded.\n\nParliament meets tomorrow. Flights and telephone lines between the two countries still work.",
+      "questions": [
+        {"key": "1", "ask": "Can we take the town back now?", "answer": "Not at once. They are dug in, and it will take time to bring the army up. The rains are due in a few weeks. A serious counterattack would need months of preparation."},
+        {"key": "2", "ask": "Do they want more than the town?", "answer": "We do not know. They may think that once they hold it, we will agree to talk about the border on their terms."},
+        {"key": "3", "ask": "Who could step in?", "answer": "A superpower that is friendly to both of us, and a neighbour in the region. Both governments are ready to try. They would probably ask for a withdrawal to the earlier positions first."},
+        {"key": "4", "ask": "What does the public expect?", "answer": "Many never accepted that Norrat should be independent, and they blame you for allowing it. If you look soft now, they will say that they were right."}
+      ],
+      "options": [
+        {"key": "A", "text": "Demand withdrawal and give mediators a fixed time.", "objection": "And when the time has passed, and they are still there?", "echo": "Mediators from the United States and Rwanda did try. Their plan asked for a return to earlier positions, and Norrat refused it."},
+        {"key": "B", "text": "Let parliament declare that the country will fight until the land is returned.", "objection": "Words like that are easy to vote for and hard to take back.", "echo": "This is what happened the next day. Air raids and wider fighting followed within weeks."},
+        {"key": "C", "text": "Offer to demilitarise the area under neutral observers.", "objection": "Then they gain by invading what they could not gain by asking.", "echo": "Norrat itself later proposed something like it. Your government insisted on withdrawal first."},
+        {"key": "D", "text": "Accept the loss of the town for now and negotiate.", "objection": "Name one leader who gave up a town and kept his office.", "echo": "Not done. The town changed hands by force the following year. After the war, a commission awarded it to Norrat on paper."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Eritrean–Ethiopian war over Badme, 1998",
+    "ending": "Ethiopia's parliament met on 13 May 1998 and the war is usually dated from that month. It lasted two years, in trenches and with mass infantry attacks. Estimates of the dead start at about 70,000. A commission later placed Badme in Eritrea, but Ethiopia agreed to carry out the decision in full only in 2018.",
+    "who": {"Welkara": "Ethiopia", "Norrat": "Eritrea", "Prime Minister Daven": "Meles Zenawi", "the president of Norrat": "Isaias Afwerki", "the dusty town": "Badme"},
+    "hidden": [
+      "What the Eritrean delegation thought it had agreed to. The account of the promised withdrawal comes from the Ethiopian side.",
+      "The other leader seemed as puzzled as yours. In June 1998 both were asked why the war had begun. Meles said that he was surprised, shocked and puzzled, and Isaias that an answer was very difficult to find."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "The border commission first met in November 1997 and did not meet again until 8 May 1998, two days after the first deaths."},
+      {"evidence": "disputed", "text": "Who fired first at Badme. The two governments give opposite accounts."},
+      {"evidence": "disputed", "text": "How far the currency and trade quarrel caused the war. Some see it as central, others as background."},
+      {"evidence": "unknown", "text": "Why the Eritrean delegation left overnight, and whether it had ever been authorised to promise a withdrawal."}
+    ],
+    "recognised_by": [["ethiop", "eritre"], ["badme"], ["eritre", "1998"]],
+    "sources": [
+      {"title": "Martin Plaut, The Eritrea–Ethiopia border war of 1998–2000 revisited", "url": "https://martinplaut.com/2024/04/14/the-eritrea-ethiopia-border-war-of-1998-2000-revisited/"},
+      {"title": "Martin Plaut, Background to war: from friends to foes (PDF)", "url": "https://www.ascleiden.nl/pdf/paper1108459195.pdf"},
+      {"title": "Eritrean–Ethiopian War", "url": "https://en.wikipedia.org/wiki/Eritrean%E2%80%93Ethiopian_War"}
+    ]
+  }
+}

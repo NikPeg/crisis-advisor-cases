@@ -1,0 +1,84 @@
+{
+  "title": "The Steamer",
+  "setting": "Paddle steamers carry mail, soldiers and governors along great rivers, because there are hardly any roads. A small inland republic lies between two giants. Its only way to the sea is a river that other states control.",
+  "ruler": {
+    "name": "General Kessan",
+    "title": "who inherited the rule of Ardeth from his father two years ago",
+    "manner": "Proud, solitary and well read. Decides everything himself. Is sure that his large neighbours mean to swallow the small ones."
+  },
+  "question": "Will Ardeth and the empire of Morvane be at war before the end of next year?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [25.0, 85.0, 55.0], "recognised": true},
+  "stages": [
+    {
+      "when": "30 August",
+      "brief": "Downriver lies Lindow, a small republic like yours, whose government is your friend. A rebel general has been fighting it for more than a year, with quiet help from one of the giants.\n\nNow the other giant, the empire of Morvane, has sent a fleet and an ultimatum. It demands that Lindow pay for harm done to imperial subjects, or its army will act. Lindow has asked you for help. Earlier this summer you offered to mediate, and Morvane declined.",
+      "questions": [
+        {"key": "1", "ask": "Why does Lindow matter to us?", "answer": "If the giants can choose the government of one small state, they can do it to two. And our trade goes past its ports."},
+        {"key": "2", "ask": "How strong is our army?", "answer": "Strong for our size. Tens of thousands are under arms, and more have been drafted since February. Much of the equipment is old: smooth-bore muskets and poor guns. Few of the officers have been trained."},
+        {"key": "3", "ask": "And Morvane's?", "answer": "Its army is small and scattered, with about sixteen thousand men for a huge country. Its navy is another matter: forty-five ships, many of them already in these waters."},
+        {"key": "4", "ask": "Are the two giants acting together?", "answer": "They have always been rivals. This summer they signed an agreement to help each other in this crisis. We do not know how far it goes."}
+      ],
+      "options": [
+        {"key": "A", "text": "Warn Morvane formally that you will not accept an occupation of Lindow.", "objection": "I like it. But a warning is a promise. Do I mean to keep it?", "echo": "This was done that day, in a solemn note. A second one followed within days."},
+        {"key": "B", "text": "Offer to mediate once more, this time together with others.", "objection": "They sent my first offer back like an unpaid bill.", "echo": "Not done, as far as the sources read for this case show."},
+        {"key": "C", "text": "Stay out of it and strengthen the river forts.", "objection": "And when they have finished with Lindow, who will stay out of it for me?", "echo": "Not done. Ardeth had been preparing its army since the year before."}
+      ],
+      "then": "You sent a protest: any occupation of Lindow would upset the balance on which your own safety rests. Morvane replied that it would never abandon its duty to protect its subjects. You wrote again that you would be under the painful necessity of making your protest effective."
+    },
+    {
+      "when": "Late October",
+      "brief": "It has happened. On 12 October a brigade of Morvane crossed into Lindow. It is helping the rebels, and the imperial fleet lies off its ports.\n\nYou warned Morvane twice. Its diplomats still seem to think that you were only writing letters. Its minister is living quietly in your capital, and its steamers still pass your forts on their way to one of its inland provinces.",
+      "questions": [
+        {"key": "1", "ask": "Can we reach Lindow with an army?", "answer": "Not without crossing the land of the other giant. It says that it is neutral. It is unlikely to let us through."},
+        {"key": "2", "ask": "Can we hurt Morvane anywhere else?", "answer": "Its inland province can hardly be reached except by our river. It is lightly defended. But it is a long way from Lindow, and taking it would save nobody there."},
+        {"key": "3", "ask": "Does Lindow's government have a chance alone?", "answer": "It still holds the capital and some river towns. Its army is weak and its officers are changing sides. It expects us to come."},
+        {"key": "4", "ask": "Is there anyone who would join us?", "answer": "A powerful governor in the other giant's provinces dislikes his own government. We have been talking to him for a year. He has promised nothing in writing."}
+      ],
+      "options": [
+        {"key": "A", "text": "Break off relations with Morvane, but do not attack.", "objection": "A slammed door. Will it hear it, so far away?", "echo": "For a month relations continued as before. When they were broken off, a ship was seized at the same time."},
+        {"key": "B", "text": "Attack while its army is busy in Lindow.", "objection": "You are the first to say it. The others only look at their boots.", "echo": "This came two months later, and in the inland province, not in Lindow."},
+        {"key": "C", "text": "Do nothing, and let the notes be forgotten.", "objection": "Then no one will ever read a note of mine again.", "echo": "That is how it looked for a month. Morvane took the silence for the answer."},
+        {"key": "D", "text": "Send Lindow arms and money in secret.", "objection": "A gun arrives without its regiment. They asked for the regiment.", "echo": "The sources read for this case do not describe such help. Lindow's government fell four months later."}
+      ],
+      "then": "For four weeks you did nothing that the world could see. Diplomatic relations with Morvane continued. Its troops went on with their campaign in Lindow."
+    },
+    {
+      "when": "11 November",
+      "brief": "An imperial steamer has stopped at your capital for coal. This is a regular run, and its papers are in order. On board is the new governor of the inland province. It left a few hours ago and is going up your river.\n\nYour fastest warship has steam up. It could catch the steamer by tomorrow. You have been walking up and down all day.",
+      "questions": [
+        {"key": "1", "ask": "What is the steamer carrying?", "answer": "The new governor and, as far as we know, the usual cargo. We have not searched it."},
+        {"key": "2", "ask": "If we let it go, what do we lose?", "answer": "Perhaps nothing. The province gets a new governor, and we keep the peace for another month. Or it gets a man who has come to organise its defence."},
+        {"key": "3", "ask": "Is our army ready?", "answer": "We have far more men under arms than they have, and that will not last if they start to prepare. But food, medicine and modern weapons are all short."},
+        {"key": "4", "ask": "What would the other giant do?", "answer": "It would probably stay neutral, as long as we do not touch its land. The agreement of this summer worries me."}
+      ],
+      "options": [
+        {"key": "A", "text": "Let the steamer pass and keep relations open.", "objection": "If there is no war now, there will be one later, at a time that suits them better. Tell me that I am wrong.", "echo": "Not done."},
+        {"key": "B", "text": "Stop the ship, and offer to release it if Morvane leaves Lindow.", "objection": "A hostage. That is an ugly word for a clever idea.", "echo": "The ship was stopped, but the sources read for this case mention no such offer."},
+        {"key": "C", "text": "Seize the ship and break off relations.", "objection": "Yes. And the day after?", "echo": "This is what was done. One source says that he hesitated for a whole day."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The outbreak of the Paraguayan War, 1864",
+    "ending": "On 12 November 1864 a Paraguayan warship caught the Brazilian steamer Marquês de Olinda and brought it back. Paraguay broke off relations, and in December it invaded the Brazilian province of Mato Grosso. In 1865 it also attacked Argentina, which joined Brazil and the new government of Uruguay. The war lasted until 1870. Paraguay was ruined, and Francisco Solano López was killed.",
+    "who": {"Ardeth": "Paraguay", "Morvane": "Brazil", "General Kessan": "Francisco Solano López", "Lindow": "Uruguay", "the other giant": "Argentina", "A rebel general": "Venancio Flores", "A powerful governor": "Justo José de Urquiza", "the inland province": "Mato Grosso"},
+    "hidden": [
+      "The Brazilian government probably took the Paraguayan warnings for mere diplomacy.",
+      "The Argentine governor on whom López counted never joined him."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "Paraguay warned Brazil in writing twice before Brazilian troops entered Uruguay."},
+      {"evidence": "documented", "text": "Paraguay seized the ship and then invaded a province far from Uruguay."},
+      {"evidence": "disputed", "text": "What López wanted. Some historians see a bid for power in the region, others the fear that his country would be next."},
+      {"evidence": "disputed", "text": "How strong his army really was. Older accounts call it formidable; newer studies stress its poor weapons and training."},
+      {"evidence": "unknown", "text": "Whether Brazil would have turned against Paraguay if the ship had been allowed to pass."}
+    ],
+    "recognised_by": [["paragua"], ["triple alliance"], ["solano lopez"], ["lopez", "brazil"]],
+    "sources": [
+      {"title": "Paraguayan War", "url": "https://en.wikipedia.org/wiki/Paraguayan_War"},
+      {"title": "Uruguayan War", "url": "https://en.wikipedia.org/wiki/Uruguayan_War"}
+    ]
+  }
+}

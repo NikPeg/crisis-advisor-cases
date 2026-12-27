@@ -1,0 +1,86 @@
+{
+  "title": "The Far Province",
+  "setting": "Wireless telegraphy and the first aeroplanes are in use. An old empire has had a revolution and is trying to become a modern state. It still owns a large, poor province across the sea. A young kingdom on the opposite shore has wanted that province for thirty years.",
+  "ruler": {
+    "name": "First Minister Osric",
+    "title": "head of the government of Veldane, once its ambassador in Torrin",
+    "manner": "Learned, polite and fond of good company. Knows Torrin well and likes it. Believes that lawyers can solve most things."
+  },
+  "question": "Will Veldane and Torrin be at war within the next twelve months?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 60.0, 55.0], "recognised": true},
+  "stages": [
+    {
+      "when": "Early September",
+      "brief": "Two great powers have been quarrelling all summer over another country on the same coast as your far province. One of them will probably get it. In Torrin the newspapers now ask why their own country should go without.\n\nThey say that your province is rich and easy to take, and that its people would welcome them. They have been saying so since spring. Torrin's government says that it respects your borders. It also complains that your officials obstruct its bank and its merchants there.",
+      "questions": [
+        {"key": "1", "ask": "Does Torrin's government want what its newspapers want?", "answer": "Until this summer its prime minister rejected such adventures, and he turned down another one only recently. He is a cautious man. He is also a man who counts votes."},
+        {"key": "2", "ask": "What do we have in the province?", "answer": "Very few regular troops. We sent most of them away to put down a rebellion elsewhere. Our navy could not protect a convoy against Torrin's."},
+        {"key": "3", "ask": "Who would defend us?", "answer": "The strongest power on the continent is our friend. It is also Torrin's ally, and that should make both of us careful. The island power has been polite and vague."},
+        {"key": "4", "ask": "Is the complaint about the bank fair?", "answer": "Partly. Our officials do make things difficult for it. They suspect that the bank came first and that soldiers would follow."}
+      ],
+      "options": [
+        {"key": "A", "text": "Offer Torrin generous economic rights in the province.", "objection": "I could write that treaty in an afternoon. Would they still want it by evening?", "echo": "The government was ready to give economic guarantees, but it said so at the end of the month."},
+        {"key": "B", "text": "Send troops and arms to the province now.", "objection": "If I send a regiment, I give their newspapers a headline.", "echo": "Arms were sent by steamer on 21 September. The troops that had been taken away did not return in time."},
+        {"key": "C", "text": "Ask our strong friend to mediate.", "objection": "It will have to choose its words so carefully that nobody will understand them.", "echo": "It did try to mediate. Torrin kept its own allies in the dark about its plans."},
+        {"key": "D", "text": "Ignore the newspapers.", "objection": "I lived there. They shout, and then they have lunch.", "echo": "Little was done until the last week of the month. The declaration of war came as a shock."}
+      ],
+      "then": "Torrin's newspapers grew louder. Its government began to call men back to the army and to gather its fleet. On 21 September a steamer left your capital with rifles for the province."
+    },
+    {
+      "when": "24 September",
+      "brief": "Your friends report that Torrin's warships are assembling in a southern harbour. Torrin complains again about the way its merchants are treated in your province.\n\nYour steamer with the rifles is at sea. Torrin seems to know about it.",
+      "questions": [
+        {"key": "1", "ask": "Is Torrin ready for a war overseas?", "answer": "Not obviously. It has just sent home a whole class of conscripts, and is now calling men back. Its generals do not seem to have been told of any plan."},
+        {"key": "2", "ask": "Have the powers warned Torrin off?", "answer": "Its two allies are worried. They fear that a war would set your lands closer to home on fire. The others are strangely quiet."},
+        {"key": "3", "ask": "Would the people of the province fight for us?", "answer": "Torrin's newspapers say that they hate us and would do nothing. But they share our faith, and Torrin does not."},
+        {"key": "4", "ask": "Is there something Torrin would accept instead of the province?", "answer": "Perhaps the kind of arrangement that the island power has with another of our lands: our flag, their officials. Nobody has offered it, and nobody has asked."}
+      ],
+      "options": [
+        {"key": "A", "text": "Call the steamer back as a sign of good will.", "objection": "And if they come anyway, my men will have sticks.", "echo": "Not done. The ship slipped past the warships that were looking for it and arrived on the 26th."},
+        {"key": "B", "text": "Offer Torrin control of the province under your sovereignty.", "objection": "My colleagues made a revolution to stop giving things away.", "echo": "This was offered a few days later, in answer to an ultimatum. It was dismissed as a trick to gain time."},
+        {"key": "C", "text": "Let the steamer go on, and promise to protect Torrin's citizens.", "objection": "So I hold out one hand and keep the other behind my back.", "echo": "This is close to what happened. It changed nothing in Torrin, where the decision had been taken."},
+        {"key": "D", "text": "Ask all the great powers for a conference.", "objection": "Each will ask what the others think. By then it will be winter.", "echo": "The sources read for this case do not mention a formal request before the war."}
+      ],
+      "then": "The steamer reached the province on the 26th, under a painted-over name. Torrin's warships had met it on the way and let it pass, because they took it for another ship."
+    },
+    {
+      "when": "28 September",
+      "brief": "Torrin's envoy has handed you a note, and you did not want to read it. It says that Torrin has decided to occupy the province with troops. You are to order your officials there not to resist. You have twenty-four hours.\n\nThe envoy of a neighbouring empire, Torrin's ally, is ready to pass on an answer.",
+      "questions": [
+        {"key": "1", "ask": "Is there room to negotiate?", "answer": "The note asks for one thing only, and gives one day. It may be a way to open talks from a strong position, or a way to close them."},
+        {"key": "2", "ask": "What could we give?", "answer": "Economic guarantees, certainly. Even the administration of the province, if our flag stays. That would be a great deal, and Torrin would save the cost of a war."},
+        {"key": "3", "ask": "Can we defend the province?", "answer": "Not from the sea. Inland, with the help of the tribes, for a long time perhaps. Our officers would have to get there through a land that the island power controls, and it may not let them pass."},
+        {"key": "4", "ask": "Would our own people forgive us for giving way?", "answer": "The officers who made the revolution would not. The government would fall. It may fall anyway."}
+      ],
+      "options": [
+        {"key": "A", "text": "Offer Torrin control in practice, with your sovereignty in name.", "objection": "If they want the province, they have it. If they want a war, I cannot stop them by being reasonable.", "echo": "This was the answer, and it arrived after the deadline. Torrin's foreign minister called it a naive trick."},
+        {"key": "B", "text": "Refuse and prepare to resist inland.", "objection": "Our best young officers will volunteer. How many will come back?", "echo": "This is what followed, after the offer had been rejected."},
+        {"key": "C", "text": "Accept the occupation under protest.", "objection": "I would be remembered for one sentence, and it would be this one.", "echo": "Not done. The government resigned when the war began."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The outbreak of the Italo-Turkish War, 1911",
+    "ending": "Italy declared war on 29 September 1911 and landed in Libya in October. It held the coast, but fought for a year against Ottoman officers and local fighters inland. At least 1,432 Italians were killed in action. In October 1912 the Ottomans gave up the province, because a new war had begun in the Balkans.",
+    "who": {"Veldane": "the Ottoman Empire", "Torrin": "Italy", "First Minister Osric": "İbrahim Hakkı Pasha", "the province": "Tripolitania and Cyrenaica, today's Libya", "its prime minister": "Giovanni Giolitti", "The strongest power on the continent": "Germany", "The island power": "the United Kingdom", "a neighbouring empire": "Austria-Hungary", "another country on the same coast": "Morocco"},
+    "hidden": [
+      "Italy's prime minister and foreign minister had agreed on the campaign on 14 September, and wanted it to start before their allies knew.",
+      "Britain had told Italy in July that it would take its side. France and Russia had accepted Italian claims in earlier agreements.",
+      "The ultimatum was worded so as to leave no way out and avoid a long discussion, as the Italian side later admitted."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "Italy had obtained the consent of the other powers in advance, over many years."},
+      {"evidence": "documented", "text": "The Ottoman offer of Italian control under nominal sovereignty was turned down."},
+      {"evidence": "disputed", "text": "Who pushed hardest for the war. Some historians point to the foreign minister, others to the prime minister or the press."},
+      {"evidence": "unknown", "text": "Whether the same offer would have worked if it had been made in the summer."}
+    ],
+    "recognised_by": [["ital", "turk"], ["ital", "ottoman"], ["ital", "libya"], ["tripoli"], ["libya", "1911"]],
+    "sources": [
+      {"title": "Italo-Turkish War", "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"},
+      {"title": "Guerra italo-turca (in Italian)", "url": "https://it.wikipedia.org/wiki/Guerra_italo-turca"},
+      {"title": "Ibrahim Hakki Pasha", "url": "https://en.wikipedia.org/wiki/Ibrahim_Hakki_Pasha"}
+    ]
+  }
+}

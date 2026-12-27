@@ -1,0 +1,84 @@
+{
+  "title": "The Grey Ship",
+  "setting": "Guided missiles and jet fighters are in service. Two neighbouring democracies share a long land border and a gulf thought to be rich in oil and gas. They have never agreed where the sea border runs. Each has drawn its own line, and the lines overlap.",
+  "ruler": {
+    "name": "President Calder",
+    "title": "elected head of Sorrel",
+    "manner": "Quiet, technical and slow to commit. Listens more than he speaks, which makes his generals nervous."
+  },
+  "question": "Will Sorrel and Ventara be at war within the next three months?",
+  "outcome": 0,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 15.0, 30.0], "recognised": true},
+  "stages": [
+    {
+      "when": "Day 3",
+      "brief": "Two days ago one of your corvettes sailed into the disputed part of the gulf. A Ventaran patrol boat ordered it out. Your captain answered that he was in his own waters and ordered the patrol boat out.\n\nYour corvette is still there. Ventara has sent two missile frigates. Last night one of its patrol boats cut across your ship's bow, which sailors treat as a hostile act. Admirals on both sides are asking each other by radio to leave.",
+      "questions": [
+        {"key": "1", "ask": "Has this border ever been close to settled?", "answer": "Twice there was hope. Talks that began eighteen years ago ended without result. Later a president of ours proposed a compromise, and it died for lack of political support in Ventara."},
+        {"key": "2", "ask": "What does leaving mean, legally?", "answer": "Nothing final. Neither side has accepted the other's line. The navy's fear is about habit: if we always leave when told to, the water becomes theirs in practice."},
+        {"key": "3", "ask": "How do the forces compare at sea?", "answer": "They have more and they are closer to their bases. We have one corvette on the spot and a submarine nearby on a training exercise. They can add ships within hours."},
+        {"key": "4", "ask": "Have our armed forces been preparing for a war with Ventara?", "answer": "No. They are fighting guerrillas at home. In the staff's list of possible foreign wars, Ventara stands third."}
+      ],
+      "options": [
+        {"key": "A", "text": "Keep a ship there and rotate it, without escalating.", "objection": "They count ships. A second one coming to relieve the first looks like two.", "echo": "This is what was done, and the arrival of the relief ship was read as reinforcement."},
+        {"key": "B", "text": "Withdraw now and protest on paper.", "objection": "Then every fisherman will know whose gulf it is.", "echo": "The ships did leave, a week later and under far more pressure."},
+        {"key": "C", "text": "Ask the regional organisation of states to step in.", "objection": "Once I call for help, I have admitted that I need it.", "echo": "Its secretary general did become the way out. His appeal gave the president something to agree to."}
+      ],
+      "then": "The corvette stayed. A second one was ordered to load missiles and prepare to take over."
+    },
+    {
+      "when": "Day 5",
+      "brief": "Ventaran jet fighters have flown low over your corvette. Its guns were not manned at the time. Four missile frigates and two submarines are now in the gulf on their side. This is the largest mobilisation Ventara has ever carried out.\n\nThis morning one of its frigates hunted your submarine with sonar until the submarine reached your own waters. Ventaran fighters chased your jets back to the border. Troops and armour are starting to move on land.",
+      "questions": [
+        {"key": "1", "ask": "Did they try to sink the submarine?", "answer": "They followed it closely and could have attacked. They stopped at the edge of our waters. Either their orders forbade it or they never had a clear shot. We do not know which."},
+        {"key": "2", "ask": "What do our planners think now?", "answer": "The staff ranks the foreign wars we might have to fight. A few days ago Ventara was third on that list. Now it is first."},
+        {"key": "3", "ask": "How long can the corvette stay?", "answer": "Not much longer without fuel and supplies. In two days it must be relieved or come home. That gives you a decision whether you want one or not."},
+        {"key": "4", "ask": "Is anyone offering to mediate?", "answer": "The secretary general of the regional organisation is concerned, and so is the president of a large country further south. Neither has a proposal that both sides have accepted."}
+      ],
+      "options": [
+        {"key": "A", "text": "Relieve the ship and hold the position.", "objection": "I would be sending fresh sailors into a place we could not defend.", "echo": "The relief went ahead. Within hours the two navies were aiming their fire-control radars at each other."},
+        {"key": "B", "text": "Let the corvette go home for supplies and send nobody.", "objection": "A quiet exit. Can you promise me they will let it look quiet?", "echo": "Not done, though the supply problem offered the excuse. How Ventara would have treated it is unknown."},
+        {"key": "C", "text": "Move troops to the land border to match theirs.", "objection": "At sea I risk a ship. On land I risk towns.", "echo": "The sources read for this case describe the land build-up mainly on Ventara's side."},
+        {"key": "D", "text": "Telephone Ventara's president directly.", "objection": "And say what? If I have no offer, the call is a threat or a plea.", "echo": "The sources read for this case do not record a decisive call between the presidents. Third parties carried the message."}
+      ],
+      "then": "The corvette stayed two more days and left as its relief arrived. Ventara closed the land border to all traffic. During the night of the handover each side's ships locked fire-control radar on the other. Ventaran ships then took up combat positions, the last step before a fight."
+    },
+    {
+      "when": "Day 9, evening",
+      "brief": "Your second corvette is in the gulf with a helicopter overhead and a frigate's fire-control radar on it. Another Ventaran missile boat has arrived, fully armed. Heavy tanks are on the road to the border.\n\nVentara's president has spent the afternoon with former presidents, ministers and party leaders. The secretary general of the regional organisation and the president of a large southern country are urging both sides to step back.",
+      "questions": [
+        {"key": "1", "ask": "What was decided at that meeting in Ventara?", "answer": "We do not know. A government that gathers the opposition in one room usually has something serious to share. It could be a compromise or it could be the opposite."},
+        {"key": "2", "ask": "If shooting starts, can we win at sea?", "answer": "Not there. We would probably lose the ship and its crew on the first night. After that, the question would be how to stop."},
+        {"key": "3", "ask": "Would the public accept a withdrawal?", "answer": "Many would be angry. It would help that respected outsiders have asked for it. You could say that you answered them and not the frigates."},
+        {"key": "4", "ask": "Can our captain fire on his own judgment?", "answer": "He has the right to defend his ship. With a fire-control radar on him, he may have seconds to decide whether he is under attack."}
+      ],
+      "options": [
+        {"key": "A", "text": "Withdraw tonight, and say it answers the appeal of the outsiders.", "objection": "My navy will call it a retreat, whatever I call it.", "echo": "This is almost exactly what the president did, shortly before midnight."},
+        {"key": "B", "text": "Stay until Ventara agrees to leave at the same time.", "objection": "That is fair. Do we have the hours it would take?", "echo": "Not tried. By Ventaran accounts there was very little time left."},
+        {"key": "C", "text": "Stay without conditions.", "objection": "Then I am betting a crew that they are bluffing.", "echo": "By Ventaran accounts it was not a bluff."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Caldas corvette crisis, 1987",
+    "ending": "At 23:45 on 17 August, President Virgilio Barco told Colombians on the radio that he was responding to the appeals of the head of the Organization of American States and the president of Argentina. After midnight the corvette was ordered out. No shot was fired. The sea border was still not agreed.",
+    "who": {"Sorrel": "Colombia", "Ventara": "Venezuela", "President Calder": "Virgilio Barco", "the first ship": "the corvette ARC Caldas", "the second ship": "ARC Independiente", "the president further south": "Raúl Alfonsín of Argentina"},
+    "hidden": [
+      "According to Spanish-language accounts of the crisis, Venezuela's government had decided that same day to send an ultimatum and to attack the corvette if it stayed. Commanders had been told.",
+      "Earlier, a Venezuelan frigate had been ordered not to attack the Colombian submarine it was tracking.",
+      "One Venezuelan ship had gone to battle stations over an approaching Colombian aircraft, with orders to fire if it came within missile range. It never came that close."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "The Colombian president ordered the withdrawal and named the outside appeals as his reason."},
+      {"evidence": "disputed", "text": "The decision to attack is reported in accounts that draw heavily on the Venezuelan side."},
+      {"evidence": "unknown", "text": "Whether the captain's first entry was planned as a test of sovereignty or grew out of a routine patrol."},
+      {"evidence": "unknown", "text": "Whether sinking one ship would have led to a wider war."}
+    ],
+    "recognised_by": [["caldas"], ["colombia", "venezuel"], ["gulf of venezuela"]],
+    "sources": [
+      {"title": "Crisis de la corbeta Caldas (in Spanish)", "url": "https://es.wikipedia.org/wiki/Crisis_de_la_corbeta_Caldas"},
+      {"title": "L. N. George, Realism and Internationalism in the Gulf of Venezuela (abstract)", "url": "https://www.cambridge.org/core/journals/journal-of-interamerican-studies-and-world-affairs/article/abs/realism-and-internationalism-in-the-gulf-of-venezuela/26E9E6C335363728C222DEA06B149B8B"}
+    ]
+  }
+}

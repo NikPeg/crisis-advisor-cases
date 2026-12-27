@@ -1,0 +1,84 @@
+{
+  "title": "The Lost Capital",
+  "setting": "Radio, aircraft and armoured cars are in use. Two neighbours became independent at about the same time and fell out almost at once over one old city. The larger took it by force. For almost twenty years the smaller has refused to have any relations with the larger: no embassies, no trains, no direct post.",
+  "ruler": {
+    "name": "President Tarn",
+    "title": "ruler of Velmara, the smaller of the two",
+    "manner": "Dry, scholarly and stubborn. Weighs every word for what it would admit. Hates to be hurried."
+  },
+  "question": "Will Velmara and Dravos be at war before the end of this year?",
+  "outcome": 0,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [10.0, 35.0, 35.0], "recognised": true},
+  "stages": [
+    {
+      "when": "14 March",
+      "brief": "Three days ago one of your border guards shot a soldier of Dravos. He died the same morning. You returned the body. Your officers went to the border bridge to settle the matter with their officers, as usual. Only a post commander came. He said that his government would deal with it.\n\nThe newspapers and radio of Dravos accuse you of provocation. Crowds in its cities are shouting for a march on your country. One of its senators demands that you open relations at once and give up your claim to the old city.",
+      "questions": [
+        {"key": "1", "ask": "What happened at the border?", "answer": "It is not clear. Our side and theirs give different accounts, and it may have been an accident. The soldier was wounded early in the morning, and our police took him deeper into our territory."},
+        {"key": "2", "ask": "Do such things usually lead to anything?", "answer": "No. There have been about eighty incidents in eleven years, and seven of our own guards were killed in them. Local officers settled them. This is the first time the capital has taken one over."},
+        {"key": "3", "ask": "Who would stand by us?", "answer": "Two small neighbours are our partners in diplomacy, but not in war. They consider the quarrel over the city our own affair. A large power to the east supports our claim. It has not promised soldiers."},
+        {"key": "4", "ask": "What does Dravos want?", "answer": "For years it has wanted normal relations. To us that would look like accepting the loss of the city. Whether it now wants more than that, we do not know."}
+      ],
+      "options": [
+        {"key": "A", "text": "Offer a joint investigation and measures to prevent new incidents.", "objection": "We offer to count the bullets, and they are counting regiments. Will they even answer?", "echo": "This was offered the same evening, through envoys in a third country. Dravos confirmed receipt and did not answer."},
+        {"key": "B", "text": "Offer now to discuss diplomatic relations.", "objection": "For eighteen years I have told the nation that we would not. What do I tell it tomorrow?", "echo": "The president was leaning towards this and changed his mind at the last minute. A vaguer offer went out three days later, hours before it was overtaken."},
+        {"key": "C", "text": "Refuse to discuss anything and put the army on alert.", "objection": "That is what a guilty man would do, or a brave one. Which will they see?", "echo": "The army was put on alert only later in the week. No mobilisation was ordered."}
+      ],
+      "then": "Your offer of an investigation went unanswered. Two western powers suggested to Dravos that it settle the matter amicably, but did not press it. On the evening of 17 March your envoy in a third country was handed a note."
+    },
+    {
+      "when": "Night of 17 March",
+      "brief": "The note is an ultimatum. Within 48 hours you must agree to open diplomatic relations, without conditions, and exchange envoys by the end of the month. A reply has been drafted for you, ready to sign. Silence, a reservation or an added word will count as refusal. In that case Dravos will protect its interests “by its own means”.\n\nThe note does not mention the old city.",
+      "questions": [
+        {"key": "1", "ask": "Does refusal mean war?", "answer": "Our envoy asked exactly that. Their envoy did not answer directly, but gave him to understand that it does. He also said that nothing in the note touches our honour or our sovereignty."},
+        {"key": "2", "ask": "Why does it not mention the city?", "answer": "It can be read in two ways. They may want only what they ask for. Or this may be the first of several notes, and the next one will be about the city."},
+        {"key": "3", "ask": "Can we still negotiate?", "answer": "The note says that neither its form nor its substance is open to discussion. We have a channel through our envoy in a western capital, and one of the great powers may agree to carry a message."},
+        {"key": "4", "ask": "What are their troops doing?", "answer": "Garrisons near the border are on alert, and some units are moving closer. There are military parades in their cities. The border itself is fairly quiet."}
+      ],
+      "options": [
+        {"key": "A", "text": "Accept the note as written.", "objection": "They have even written my answer for me. Shall I thank them for saving me the ink?", "echo": "This is what was done, a day and a half later."},
+        {"key": "B", "text": "Propose talks, so that the result is an agreement and not an order.", "objection": "It says that one added word is a refusal. You propose to add several.", "echo": "This was tried through two channels. The foreign minister of Dravos turned it down and kept to the note."},
+        {"key": "C", "text": "Ask the powers to restrain Dravos.", "objection": "They will be sorry for us. Is there a power that will be more than sorry?", "echo": "This was done the next morning. Nearly all of them advised Velmara to accept."},
+        {"key": "D", "text": "Reject it and mobilise.", "objection": "My heart is with you. Tell me what my general will do on the third day.", "echo": "Not done. The army was on alert, but was not mobilised."}
+      ],
+      "then": "You asked the powers for help. One after another, they advised you to accept. The large power to the east told Dravos that it might end their non-aggression pact, but made it clear that it did not want to be drawn into a war. Your proposals for talks were rejected."
+    },
+    {
+      "when": "Night of 18 March",
+      "brief": "The cabinet is in session. The deadline is tomorrow evening. Your foreign minister wants to accept and blames the government for putting this off for years. The acting prime minister and two other ministers want to reject the note. Nine patriotic organisations have sent you appeals to refuse, and most of the public agrees with them.\n\nThe marshal who commands the army of Dravos has arrived in the old city. Large crowds are marching to greet him.",
+      "questions": [
+        {"key": "1", "ask": "What does our commander say?", "answer": "That we cannot win a war against Dravos. He is for a peaceful solution. He has not said that the army would refuse to fight."},
+        {"key": "2", "ask": "What will the public do if we accept?", "answer": "It will be humiliated. The city is mourned here every year on a fixed day, and the largest association in the country exists to win it back. Governments have fallen for less."},
+        {"key": "3", "ask": "Is anyone else watching our borders?", "answer": "Yes. Another large neighbour wants our only port. It advises us to accept. Its aircraft and warships have been seen near the port."},
+        {"key": "4", "ask": "If we accept, will more demands follow?", "answer": "Nobody can promise that they will not. The envoy says that Dravos has asked for nothing more. Many here do not believe him."}
+      ],
+      "options": [
+        {"key": "A", "text": "Sign the reply exactly as drafted.", "objection": "Then the only thing I decide is the hour.", "echo": "This was done at noon the next day. Parliament met afterwards, for seven minutes, to approve it."},
+        {"key": "B", "text": "Accept, but add that the claim to the city stands.", "objection": "One sentence, for the sake of our children. Would they go to war over one sentence?", "echo": "No reservation was added. Two months later a new constitution again named the old city as the capital."},
+        {"key": "C", "text": "Reject it.", "objection": "And if the powers are right, and it was only about embassies?", "echo": "Three ministers argued for this. The commander's opinion weighed against them."}
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The Polish ultimatum to Lithuania, 1938",
+    "ending": "Lithuania accepted the ultimatum on 19 March 1938, some hours before it expired. The two countries exchanged envoys by the end of the month, and trains and post began to cross the border. In Poland it was celebrated as a bloodless victory. The Lithuanian prime minister resigned within a week. There was no war between them.",
+    "who": {"Velmara": "Lithuania", "Dravos": "Poland", "President Tarn": "Antanas Smetona", "the old city": "Vilnius", "The large power to the east": "the Soviet Union", "Another large neighbour": "Germany, which wanted Klaipėda (Memel)"},
+    "hidden": [
+      "The foreign minister of Poland, Józef Beck, had limited the demands on purpose. He thought that this gave a much better chance of a peaceful end. One deputy prime minister opposed any ultimatum.",
+      "The Polish foreign ministry had concluded a year earlier that decisive action would be needed. The shooting gave it an occasion.",
+      "If fighting had begun, German troops were to occupy Klaipėda and part of western Lithuania."
+    ],
+    "turning": [
+      {"evidence": "documented", "text": "The ultimatum asked only for diplomatic relations and did not require Lithuania to give up its claim to Vilnius."},
+      {"evidence": "documented", "text": "The commander of the army told the cabinet that a military victory was impossible."},
+      {"evidence": "documented", "text": "Nearly every government that Lithuania asked for help advised it to accept."},
+      {"evidence": "disputed", "text": "The shooting itself. It has been described as a Lithuanian provocation, a Polish one and an accident."},
+      {"evidence": "unknown", "text": "Whether Poland would have attacked after a refusal. Its envoy only implied it."}
+    ],
+    "recognised_by": [["lithuan", "pol"], ["lithuan", "1938"], ["vilnius"], ["wilno"], ["vilna"]],
+    "sources": [
+      {"title": "1938 Polish ultimatum to Lithuania", "url": "https://en.wikipedia.org/wiki/1938_Polish_ultimatum_to_Lithuania"}
+    ]
+  }
+}
