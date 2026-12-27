@@ -8,39 +8,39 @@
   },
   "question": "Will Orvath and Kelmark be at war before the end of the summer?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [12.0, 6.0, 15.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [20.0, 20.0, 15.0], "recognised": true},
   "stages": [
     {
       "when": "Last week of March",
-      "brief": "Between Orvath and Kelmark lies a small duchy with one of the strongest fortresses in the world. It belongs to a foreign king who is short of money. In secret the Emperor offered him five million for it. On 23 March he agreed, but he will not sign unless the king of Kelmark consents.\n\nNow everyone knows. In Kelmark the newspapers are furious: they regard the duchy as part of their nation. Troops of Kelmark have been stationed in its fortress for half a century.",
+      "brief": "Between Orvath and Kelmark lies a small duchy with one of the strongest fortresses in the world. The duchy belongs to a foreign king who is short of money. In secret the Emperor offered him five million for it. On 23 March the foreign king agreed, but he will not sign unless the king of Kelmark consents.\n\nNow everyone knows. In Kelmark the newspapers are furious: they regard the duchy as part of their nation. Troops of Kelmark have been stationed in its fortress for half a century.",
       "questions": [
-        {"key": "1", "ask": "What exactly did Kelmark's chancellor promise us?", "answer": "He spoke freely and encouragingly, before his war and during it. He never put anything in writing. He did insist that no land of his own nation could be given away."},
-        {"key": "2", "ask": "By what right are their troops in the fortress?", "answer": "Under old treaties. They belonged to a league of states that was dissolved last year. Our lawyers say that the right went with it. Theirs do not."},
-        {"key": "3", "ask": "Would the rest of their nation fight beside them?", "answer": "They have just published treaties of alliance with the southern states, which had been secret. On paper the south would march with them. Nobody has seen it done."},
-        {"key": "4", "ask": "Is our army ready?", "answer": "The war minister does not hide his worry. Theirs is larger and better equipped, and it has just won a war."}
+        {"key": "1", "ask": "What exactly did Kelmark's chancellor promise us?", "answer": "The chancellor spoke freely and encouragingly, before his war and during it. He never put anything in writing. He did insist that no land of his own nation could be given away."},
+        {"key": "2", "ask": "By what right are their troops in the fortress?", "answer": "Under old treaties. The treaties belonged to a league of states that was dissolved last year. Our lawyers say that the right went with the league. Kelmark's do not."},
+        {"key": "3", "ask": "Would the rest of its nation fight beside Kelmark?", "answer": "Kelmark has just published treaties of alliance with the southern states, which had been secret. On paper the south would march with Kelmark. Nobody has seen it done."},
+        {"key": "4", "ask": "Is our army ready?", "answer": "The war minister does not hide his worry. Kelmark's army is larger and better equipped, and it has just won a war."}
       ],
       "options": [
         {"key": "A", "text": "Get the king's signature at once, before Kelmark can forbid it.", "objection": "A thief hurries. Am I buying this duchy or stealing it?", "echo": "The signing was fixed for 1 April. It was put off by a day over a point of form, and never took place."},
         {"key": "B", "text": "Ask the king of Kelmark for his consent.", "objection": "And if he says no in front of all Europe?", "echo": "This was tried. No consent came."},
         {"key": "C", "text": "Drop the purchase before it becomes a public defeat.", "objection": "It is already public. My own newspapers would write the obituary.", "echo": "Orvath gave it up some weeks later, when it had become a matter of prestige."},
-        {"key": "D", "force": true, "text": "Sign at once, and announce that we will defend the purchase by arms.", "objection": "Their soldiers are inside the fortress. Mine would be standing outside it.", "echo": "Not done. The king and his ministers knew that their army was weaker in numbers and equipment."}
+        {"key": "D", "force": true, "text": "Sign at once, and announce that we will defend the purchase by arms.", "objection": "Their soldiers are inside the fortress. Mine would be standing outside it.", "echo": "Not done. Orvath's ministers knew that their army was weaker in numbers and equipment."}
       ],
-      "then": "On 30 March the foreign king accepted our terms. That evening Kelmark called on him to withdraw. His minister discovered a flaw in the documents and postponed the signing."
+      "then": "On 30 March the foreign king accepted our terms. That evening Kelmark called on him to withdraw. The foreign king's minister discovered a flaw in the documents and postponed the signing."
     },
     {
       "when": "3 April",
-      "brief": "Kelmark's envoy has told the foreign king that giving up the duchy will mean war. The king is frightened, and the sale is as good as dead.\n\nOur own public is now as angry as theirs. Some troops are being called up. In Kelmark members of parliament demand full mobilisation. In the duchy, crowds that want to join us are taunting the garrison.",
+      "brief": "Kelmark's envoy has told the foreign king that giving up the duchy will mean war. The king is frightened, and the sale is as good as dead.\n\nOur own public is now as angry as theirs. Some of our troops are being called up. In Kelmark members of parliament demand full mobilisation. In the duchy, crowds that want to join us are taunting the garrison.",
       "questions": [
-        {"key": "1", "ask": "Does their chancellor want this war?", "answer": "He says that he must respect the feelings of his parliament. That may be an excuse, or it may be the truth. He has not mobilised."},
-        {"key": "2", "ask": "And their generals?", "answer": "They are said to be in favour, the chief of staff most of all. They think that a war with us must come and that this is a good year for it."},
+        {"key": "1", "ask": "Does Kelmark's chancellor want this war?", "answer": "He says that he must respect the feelings of his parliament. That may be an excuse, or it may be the truth. He has not mobilised."},
+        {"key": "2", "ask": "And Kelmark's generals?", "answer": "They are said to be in favour, the chief of staff most of all. They think that a war with us must come and that this is a good year for it."},
         {"key": "3", "ask": "Where do the other powers stand?", "answer": "The island power and the empire that lost last year had no objection to our purchase. Now that Kelmark has spoken, they are more careful. Everyone is offering advice, and nobody is offering troops."},
         {"key": "4", "ask": "Is there another way to save face?", "answer": "The empire that lost last year has an idea. The duchy would go to a small neutral kingdom, and that kingdom would give us a strip of land on our border."}
       ],
       "options": [
         {"key": "A", "force": true, "text": "Insist on the purchase and mobilise.", "objection": "My war minister turned pale when I asked him that. Shall I ask him again?", "echo": "Not done. The purchase was abandoned."},
-        {"key": "B", "text": "Give up the duchy, but demand that their garrison leaves.", "objection": "So neither of us gets it. Will they call that fair, or an insult?", "echo": "This became Orvath's position, and it was backed by a threat of force."},
+        {"key": "B", "text": "Give up the duchy, but demand that Kelmark's garrison leaves.", "objection": "So neither of us gets it. Will Kelmark call that fair, or an insult?", "echo": "This became Orvath's position, and it was backed by a threat of force."},
         {"key": "C", "text": "Take up the exchange with the small neutral kingdom.", "objection": "A king who gives away land for my convenience? I should like to meet him.", "echo": "This was proposed. The king of the neutral state refused to part with any land."},
-        {"key": "D", "text": "Let the whole matter drop.", "objection": "And when they ask me what I gained last year and this year?", "echo": "Not done. The government felt that it needed at least the garrison's departure."}
+        {"key": "D", "text": "Let the whole matter drop.", "objection": "And when my people ask me what I gained last year and this year?", "echo": "Not done. The government felt that it needed at least the garrison's departure."}
       ],
       "then": "We announced that we were not seeking new land. The exchange failed, because the neutral king refused to give up any territory. We kept one demand: Kelmark's troops must leave the fortress."
     },
@@ -49,9 +49,9 @@
       "brief": "It is known that we are ready to enforce that demand by arms. Kelmark does not want to be seen giving way. It has been looking for an ally in the empire it defeated last year.\n\nThe emperor of a large eastern state proposes a conference of the powers in the capital of the island power. Orvath has been asked whether it will come.",
       "questions": [
         {"key": "1", "ask": "Will Kelmark come?", "answer": "It has not refused. It wants to know beforehand what will be on the table. The island power and the eastern emperor are pressing it to agree."},
-        {"key": "2", "ask": "Did it find its ally?", "answer": "We hear that the defeated empire was not interested. It has no reason to love Kelmark, and it is not ready for another war."},
-        {"key": "3", "ask": "What does the island power want?", "answer": "That neither of us gets the duchy. It fears that this would weaken the small neutral kingdom across the water, which it protects."},
-        {"key": "4", "ask": "If the talks fail, who gains from the delay?", "answer": "We are buying time to arm. So are they, and they need less of it. Their officers say so quite openly."}
+        {"key": "2", "ask": "Did Kelmark find its ally?", "answer": "We hear that the defeated empire was not interested. It has no reason to love Kelmark, and it is not ready for another war."},
+        {"key": "3", "ask": "What does the island power want?", "answer": "That neither of us gets the duchy. It fears that such a gain would weaken the small neutral kingdom across the water, which it protects."},
+        {"key": "4", "ask": "If the talks fail, who gains from the delay?", "answer": "We are buying time to arm. So is Kelmark, and it needs less of it. Kelmark's officers say so quite openly."}
       ],
       "options": [
         {"key": "A", "text": "Go to the conference and ask only for the garrison to leave.", "objection": "I began by buying a duchy. I shall come home with an empty fortress.", "echo": "This is what was done. The conference took four days."},
@@ -67,10 +67,10 @@
     "who": {"Orvath": "France", "Kelmark": "Prussia", "Emperor Halmar": "Napoleon III", "the duchy": "Luxembourg", "the foreign king": "William III of the Netherlands", "Kelmark's chancellor": "Otto von Bismarck", "the small neutral kingdom": "Belgium", "The empire that lost last year": "Austria", "the island power": "the United Kingdom", "The emperor of a large eastern state": "Alexander II of Russia"},
     "hidden": [
       "Bismarck had encouraged the French plan in private and knew of it until the last moment.",
-      "He doubted that the southern German states would fight well, and thought that Europe would turn against Prussia if it attacked."
+      "Bismarck doubted that the southern German states would fight well, and thought that Europe would turn against Prussia if it attacked."
     ],
     "misjudged": [
-      {"evidence": "documented", "told": "He spoke freely and encouragingly, before his war and during it. He never put anything in writing.", "text": "The French government treated these words as an agreement. It made its offer on the assumption that Bismarck would keep his side, and was shocked when he objected."}
+      {"evidence": "documented", "told": "The chancellor spoke freely and encouragingly, before his war and during it. He never put anything in writing.", "text": "The French government treated these words as an agreement. It made its offer on the assumption that Bismarck would keep his side, and was shocked when he objected."}
     ],
     "turning": [
       {"evidence": "documented", "text": "France dropped the purchase and reduced its demand to the withdrawal of the garrison."},

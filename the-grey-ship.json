@@ -8,38 +8,38 @@
   },
   "question": "Will Sorrel and Ventara be at war within the next three months?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 12.0, 20.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [7.0, 18.0, 20.0], "recognised": true},
   "stages": [
     {
       "when": "Day 3",
       "brief": "Two days ago one of our corvettes sailed into the disputed part of the gulf. A Ventaran patrol boat ordered it out. Our captain answered that he was in his own waters and ordered the patrol boat out.\n\nOur corvette is still there. Ventara has sent two missile frigates. Last night one of its patrol boats cut across our ship's bow, which sailors treat as a hostile act. Admirals on both sides are asking each other by radio to leave.",
       "questions": [
         {"key": "1", "ask": "Has this border ever been close to settled?", "answer": "Twice there was hope. Talks that began eighteen years ago ended without result. Later a president of ours proposed a compromise, and it died for lack of political support in Ventara."},
-        {"key": "2", "ask": "What does leaving mean, legally?", "answer": "Nothing final. Neither side has accepted the other's line. The navy's fear is about habit: if we always leave when told to, the water becomes theirs in practice."},
-        {"key": "3", "ask": "How do the forces compare at sea?", "answer": "They have more and they are closer to their bases. We have one corvette on the spot and a submarine nearby on a training exercise. They can add ships within hours."},
-        {"key": "4", "ask": "Have our armed forces been preparing for a war with Ventara?", "answer": "No. They are fighting guerrillas at home. In the staff's list of possible foreign wars, Ventara stands third."}
+        {"key": "2", "ask": "What does leaving mean, legally?", "answer": "Nothing final. Neither side has accepted the other's line. Our navy's fear is about habit: if we always leave when told to, the water becomes theirs in practice."},
+        {"key": "3", "ask": "How do the forces compare at sea?", "answer": "Ventara has more ships, and they are closer to their bases. We have one corvette on the spot and a submarine nearby on a training exercise. Ventara can add ships within hours."},
+        {"key": "4", "ask": "Have our armed forces been preparing for a war with Ventara?", "answer": "No. They are fighting guerrillas at home. In our staff's list of possible foreign wars, Ventara stands third."}
       ],
       "options": [
-        {"key": "A", "force": true, "text": "Keep a ship there and rotate it, without escalating.", "objection": "They count ships. A second one coming to relieve the first looks like two.", "echo": "This is what was done, and the arrival of the relief ship was read as reinforcement."},
+        {"key": "A", "force": true, "text": "Keep a ship there and rotate it, without escalating.", "objection": "The Ventarans count ships. A second one coming to relieve the first looks like two.", "echo": "This is what was done, and the arrival of the relief ship was read as reinforcement."},
         {"key": "B", "text": "Withdraw now and protest on paper.", "objection": "Then every fisherman will know whose gulf it is.", "echo": "The ships did leave, a week later and under far more pressure."},
-        {"key": "C", "text": "Ask the regional organisation of states to step in.", "objection": "Once I call for help, I have admitted that I need it.", "echo": "Its secretary general did become the way out. His appeal gave the president something to agree to."},
+        {"key": "C", "text": "Ask the regional organisation of states to step in.", "objection": "Once I call for help, I have admitted that I need it.", "echo": "The organisation's secretary general did become the way out. His appeal gave Sorrel's president something to agree to."},
         {"key": "D", "force": true, "text": "Send the second ship now, armed, and announce that we will defend both.", "objection": "Then nobody can say that it was a misunderstanding. Do I want to give that up?", "echo": "The second ship was loaded with missiles and sent some days later, as a relief. No such announcement was made."}
       ],
       "then": "The corvette stayed. A second one was ordered to load missiles and prepare to take over."
     },
     {
       "when": "Day 5",
-      "brief": "Ventaran jet fighters have flown low over our corvette. Its guns were not manned at the time. Four missile frigates and two submarines are now in the gulf on their side. This is the largest mobilisation Ventara has ever carried out.\n\nThis morning one of its frigates hunted our submarine with sonar until the submarine reached our own waters. Ventaran fighters chased our jets back to the border. Troops and armour are starting to move on land.",
+      "brief": "Ventaran jet fighters have flown low over our corvette. Its guns were not manned at the time. Four missile frigates and two submarines are now in the gulf on Ventara's side. This is the largest mobilisation Ventara has ever carried out.\n\nThis morning one of its frigates hunted our submarine with sonar until the submarine reached our own waters. Ventaran fighters chased our jets back to the border. Troops and armour are starting to move on land.",
       "questions": [
-        {"key": "1", "ask": "Did they try to sink the submarine?", "answer": "They followed it closely and could have attacked. They stopped at the edge of our waters. Either their orders forbade it or they never had a clear shot. We do not know which."},
-        {"key": "2", "ask": "What do our planners think now?", "answer": "The staff ranks the foreign wars we might have to fight. A few days ago Ventara was third on that list. Now it is first."},
+        {"key": "1", "ask": "Did the Ventarans try to sink our submarine?", "answer": "They followed it closely and could have attacked. They stopped at the edge of our waters. Either their orders forbade it or they never had a clear shot. We do not know which."},
+        {"key": "2", "ask": "What do our planners think now?", "answer": "Our staff ranks the foreign wars we might have to fight. A few days ago Ventara was third on that list. Now it is first."},
         {"key": "3", "ask": "How long can the corvette stay?", "answer": "Not much longer without fuel and supplies. In two days it must be relieved or come home. That gives the President a decision, wanted or not."},
         {"key": "4", "ask": "Is anyone offering to mediate?", "answer": "The secretary general of the regional organisation is concerned, and so is the president of a large country further south. Neither has a proposal that both sides have accepted."}
       ],
       "options": [
         {"key": "A", "force": true, "text": "Relieve the ship and hold the position.", "objection": "I would be sending fresh sailors into a place we could not defend.", "echo": "The relief went ahead. Within hours the two navies were aiming their fire-control radars at each other."},
-        {"key": "B", "text": "Let the corvette go home for supplies and send nobody.", "objection": "A quiet exit. Can you promise me they will let it look quiet?", "echo": "Not done, though the supply problem offered the excuse. How Ventara would have treated it is unknown."},
-        {"key": "C", "force": true, "text": "Move troops to the land border to match theirs.", "objection": "At sea I risk a ship. On land I risk towns.", "echo": "The sources read for this case describe the land build-up mainly on Ventara's side."},
+        {"key": "B", "text": "Let the corvette go home for supplies and send nobody.", "objection": "A quiet exit. Can you promise me Ventara will let it look quiet?", "echo": "Not done, though the supply problem offered the excuse. How Ventara would have treated it is unknown."},
+        {"key": "C", "force": true, "text": "Move troops to the land border to match Ventara's.", "objection": "At sea I risk a ship. On land I risk towns.", "echo": "The sources read for this case describe the land build-up mainly on Ventara's side."},
         {"key": "D", "text": "Telephone Ventara's president directly.", "objection": "And say what? If I have no offer, the call is a threat or a plea.", "echo": "The sources read for this case do not record a decisive call between the presidents. Third parties carried the message."}
       ],
       "then": "The corvette stayed two more days and left as its relief arrived. Ventara closed the land border to all traffic. During the night of the handover each side's ships locked fire-control radar on the other. Ventaran ships then took up combat positions, the last step before a fight."
@@ -54,10 +54,10 @@
         {"key": "4", "ask": "Can our captain fire on his own judgment?", "answer": "He has the right to defend his ship. With a fire-control radar on him, he may have seconds to decide whether he is under attack."}
       ],
       "options": [
-        {"key": "A", "text": "Withdraw tonight, and say it answers the appeal of the outsiders.", "objection": "My navy will call it a retreat, whatever I call it.", "echo": "This is almost exactly what the president did, shortly before midnight."},
+        {"key": "A", "text": "Withdraw tonight, and say it answers the appeal of the outsiders.", "objection": "My navy will call it a retreat, whatever I call it.", "echo": "This is almost exactly what Sorrel's president did, shortly before midnight."},
         {"key": "B", "text": "Stay until Ventara agrees to leave at the same time.", "objection": "That is fair. Do we have the hours it would take?", "echo": "Not tried. By Ventaran accounts there was very little time left."},
-        {"key": "C", "force": true, "text": "Stay without conditions.", "objection": "Then I am betting a crew that they are bluffing.", "echo": "By Ventaran accounts it was not a bluff."},
-        {"key": "D", "force": true, "text": "Stay, and let the captain fire first if he is sure that an attack is coming.", "objection": "How sure is a captain at midnight, with their radar on him?", "echo": "Not done. One of Ventara's ships had an order of this kind that week, against an aircraft. The aircraft never came close enough."}
+        {"key": "C", "force": true, "text": "Stay without conditions.", "objection": "Then I am betting a crew that Ventara is bluffing.", "echo": "By Ventaran accounts it was not a bluff."},
+        {"key": "D", "force": true, "text": "Stay, and let the captain fire first if he is sure that an attack is coming.", "objection": "How sure is a captain at midnight, with Ventaran radar on him?", "echo": "Not done. One of Ventara's ships had an order of this kind that week, against an aircraft. The aircraft never came close enough."}
       ],
       "then": ""
     }

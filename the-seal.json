@@ -1,0 +1,302 @@
+{
+  "title": "The Seal",
+  "setting": "Armies carry rifles and drag cannon, and letters travel at the speed of a horse. Two years ago Esmora fought the empire of Kaldrin, lost in the open field and then lost several towns. The fighting died down, but no treaty was ever completed. Now there is a text on the table. It needs one thing: the ruler's seal.",
+  "ruler": {
+    "name": "Prince Auren",
+    "title": "hereditary ruler of Esmora and protector of its faith",
+    "manner": "Proud, wary and slow to commit himself. Won easy victories when he was young on the throne. Fears his own nobles and clergy at least as much as the enemy."
+  },
+  "question": "Will Esmora and Kaldrin be at war again before the end of next summer?",
+  "outcome": 1,
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [18.0, 30.0, 55.0], "recognised": false},
+  "stages": [
+    {
+      "when": "October",
+      "brief": "Our envoy is back from Kaldrin with the terms of a peace. He agreed to them there. They become binding when the Prince puts his seal on them and returns them.\n\nKaldrin has just put a new governor in charge of the lands on our border, with wide powers and his own troops. Armed bands are crossing that border from our side and collecting taxes in villages that Kaldrin now calls its own. The Prince has called a council to ask whether to go on with the war or end it.",
+      "questions": [
+        {
+          "key": "1",
+          "ask": "What does the treaty ask of us?",
+          "answer": "We would accept a border along a mountain ridge. That leaves Kaldrin with the towns it has taken and with villages on the northern slope that still pay us taxes. We would also deal only with the new governor, and no longer with anyone above him."
+        },
+        {
+          "key": "2",
+          "ask": "What does the council say?",
+          "answer": "The envoy told it that peace will be a burden in any case: the governor will probably demand a large sum of money, and raising it will make the people murmur. The council agreed with him and asked the Prince to declare war."
+        },
+        {
+          "key": "3",
+          "ask": "Could we fight them now?",
+          "answer": "We have perhaps fifteen thousand regular soldiers, and a levy that can be many times larger. In the last war the levy ran when the cannon opened fire, and people say that the Prince left the field early too. We are looking for allies abroad. Nobody has promised anything yet."
+        },
+        {
+          "key": "4",
+          "ask": "What about the officer we are holding?",
+          "answer": "He was seized on the road in September with three soldiers. He has been threatened with death, made to accept our faith and told to train our troops. Kaldrin's generals have demanded him back in sharp words. The Prince was offended and has not answered."
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Seal the treaty and send it back.",
+          "objection": "My council has just asked me for war. You want me to answer it with a surrender?",
+          "echo": "Not done. The envoy had accepted the terms abroad, but the sealed copy never came, although the governor asked for it again and again."
+        },
+        {
+          "key": "B",
+          "force": true,
+          "text": "Send the envoy back with friendly words, and use the winter to raise money and troops.",
+          "objection": "That buys me a winter. It buys Kaldrin one as well.",
+          "echo": "This is close to what was done. The envoy returned in November with a letter that praised friendship and did not mention the missing seal. Heavy levies followed at home."
+        },
+        {
+          "key": "C",
+          "force": true,
+          "text": "Strike now, before the new governor has settled in.",
+          "objection": "With the same army that ran last time?",
+          "echo": "The council asked for war. The ruler did not declare it that autumn, though the raids across the border went on."
+        },
+        {
+          "key": "D",
+          "text": "Answer with written changes: a different border line, in exchange for the prisoners.",
+          "objection": "Ask for a change, and Kaldrin will say that I have refused the whole.",
+          "echo": "Not done in the autumn, as far as the sources read for this case show. The prisoners were released in January without a bargain. A changed text was sent only in the last hours before the battle."
+        }
+      ],
+      "then": "The Prince neither declared war nor sealed the treaty. He sent the envoy back with a friendly letter. At home he taxed the merchants, took the income of the religious teachers and changed the value of the silver coin. In January the captured officer and his men were set free. In February Kaldrin's governor sent our envoy home with two copies of the treaty, one of them to be sealed and returned."
+    },
+    {
+      "when": "Mid-March",
+      "brief": "The Prince is no longer in his capital. A great council of governors, clergy and merchants met there, and he listened from behind a wall. Most of them wanted war. All of them agreed that he was unfit to rule. He left for a shrine, and the clergy then sealed a decree of their own: whoever does not take up arms at once is a traitor. They speak of putting his eldest son or his nephew on the throne.\n\nThe Prince has reached a town that has always been loyal to him. Our envoy met him here with the two copies, and with news. On the 7th there was a fight in the border hills. A column from Kaldrin drove out our garrison, and about seventy of our men are dead.",
+      "questions": [
+        {
+          "key": "1",
+          "ask": "Whose hills are they?",
+          "answer": "Kaldrin says that the treaty gives it the northern slope, and that our men fired first. There are two ranges in the border hills, and one of our districts lies between them. The Prince does not know which of the two the treaty means."
+        },
+        {
+          "key": "2",
+          "ask": "Can the Prince defy the clergy?",
+          "answer": "Notes are thrown into the rooms where he sleeps. They say that he will be killed if he does not drive the enemy out. In one town the streets were empty when he arrived. The regular troops in the capital still obey him."
+        },
+        {
+          "key": "3",
+          "ask": "What does Kaldrin's governor say he will do?",
+          "answer": "He writes that he wants peace and order, and that he has kept his word for five months. Once the sealed copy reaches him, he will count the peace as made. Until then he does not consider himself bound by the terms and will act as he sees fit."
+        },
+        {
+          "key": "4",
+          "ask": "Who would stand with us?",
+          "answer": "The great powers we wrote to have promised nothing. The lord of the mountain town, who is our subject only in name, says that he will not be the last in a war for the faith. He does not come when the Prince calls him."
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Seal one copy tonight and send it to Kaldrin's governor.",
+          "objection": "The clergy already have two candidates for my throne. Shall I give them the reason as well?",
+          "echo": "Not done. A messenger went instead, with a letter that asked for peace and did not contain the seal."
+        },
+        {
+          "key": "B",
+          "text": "Ask Kaldrin's governor which mountains he means, and go back to calm the capital.",
+          "objection": "It is an honest question. Will he believe that it is one?",
+          "echo": "This is what was done. The governor sent an exact answer on 24 March and asked for the sealed copy again. The capital was not calmed."
+        },
+        {
+          "key": "C",
+          "force": true,
+          "text": "Proclaim a war for the faith and lead it, before someone else does.",
+          "objection": "Then I will have an army, and no way back.",
+          "echo": "The Prince did this a little later, after a crowd in the capital had met him with the same demand."
+        },
+        {
+          "key": "D",
+          "force": true,
+          "text": "Use the regular troops against the authors of the decree. Make peace afterwards.",
+          "objection": "Soldiers against priests, with the enemy watching from the hills?",
+          "echo": "Not done in the capital. One account says that the Prince hoped to win the people over to peace first and to punish the clergy later."
+        }
+      ],
+      "then": "The Prince asked Kaldrin's governor which mountains were meant and went back to the capital. The crowd there demanded war. He took the regular troops, returned to the loyal town and proclaimed a war for the faith. In our second city soldiers fired on religious students who were calling for war, and dozens died. Kaldrin's governor answered the question about the mountains and asked for the seal again. In the middle of April riders led by the son of one of our frontier governors attacked a Kaldrin camp at night and were driven off."
+    },
+    {
+      "when": "30 April",
+      "brief": "A Kaldrin column of about 3,500 men left its forward camp this morning. It is marching on our second city, the holiest place in the country, and should reach the river in front of it tomorrow. Our army holds the heights behind the river. It is many times larger than the column and has dozens of guns. The city's governor begs the Prince to come and give the troops heart.\n\nThe commanders met in the minister's tent and could not agree. Our most experienced general wants peace now, so that we can arm properly and fight later. Another called him a coward in front of everyone. Our messenger has asked Kaldrin's governor to turn back and wait one more day for the treaty. The governor refused the gifts and said that his troops will keep moving until he has it.",
+      "questions": [
+        {
+          "key": "1",
+          "ask": "Can the column cross the river?",
+          "answer": "The river is in flood, and nobody in our camp believes that infantry can wade through it. Our men are also building a dam to put the fields below the heights under water. It is not finished."
+        },
+        {
+          "key": "2",
+          "ask": "Will the city hold?",
+          "answer": "Its people have long complained about their governor. The Prince kept him and punished some of those who complained. Now we hear that several leading men have written to the enemy and promised to submit."
+        },
+        {
+          "key": "3",
+          "ask": "Who is coming to help us?",
+          "answer": "Fighters from the mountain town are on their way, but they will not be here tomorrow. The rulers to the west and east speak of help after our first victory. A chief from the desert has left with his two thousand horsemen, plundering as he went. Nearly three hundred foreign soldiers in our service have gone over to Kaldrin."
+        },
+        {
+          "key": "4",
+          "ask": "Did the Prince order the night attack in April?",
+          "answer": "The Prince did not order the attack. The frontier governor whose son led it has fled to the mountain town to escape the Prince's anger. We do not know what Kaldrin believes."
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Send the treaty tonight, sealed, exactly as Kaldrin wrote it.",
+          "objection": "Tens of thousands have come here to fight. Who will tell them to go home?",
+          "echo": "A sealed treaty did reach the governor the next day, but it was a text that our side had rewritten."
+        },
+        {
+          "key": "B",
+          "text": "Send a sealed text with our own terms, and ask for two more days.",
+          "objection": "The governor has waited half a year for one page. Will he read a different one?",
+          "echo": "This is what was done. By one account the governor agreed to wait if our guns fell silent and the heights were cleared. The firing went on."
+        },
+        {
+          "key": "C",
+          "force": true,
+          "text": "Hold the heights and let the column try the river.",
+          "objection": "Good ground, deep water, many guns. What have you left out?",
+          "echo": "This was the plan that was followed. The infantry waded across under fire, and most of our army left the heights before it arrived."
+        },
+        {
+          "key": "D",
+          "force": true,
+          "text": "Fight the column among the walled gardens before it reaches the river.",
+          "objection": "If we lose there, the river will be behind our men.",
+          "echo": "The garden walls had been prepared for this, and then the plan was changed. A writer on the other side judged that its losses there would have been very heavy."
+        },
+        {
+          "key": "E",
+          "text": "Give up the city without a battle and keep the army.",
+          "objection": "Every ruler before me held that city sacred. I am to leave it for nothing, not even a signature?",
+          "echo": "Not done. After the city had fallen, a minister told the ruler that the state could live without it, as it had before."
+        }
+      ],
+      "then": ""
+    }
+  ],
+  "reveal": {
+    "name": "The war between Bukhara and Russia, 1868",
+    "ending": "On 1 May 1868 (13 May by the modern calendar) Russian infantry waded the Zeravshan and took the Chupan-Ata heights. Samarkand opened its gates the next morning. New terms brought no agreement. On 2 June the Russians broke the Emir's army at Zerabulak, while other forces besieged their garrison in Samarkand for a week. The peace signed that month left the Emir on his throne. Bukhara lost Samarkand and agreed to pay 500,000 roubles.",
+    "who": {
+      "Esmora": "the Emirate of Bukhara",
+      "Kaldrin": "Russia",
+      "Prince Auren": "Emir Muzaffar",
+      "the new governor": "Konstantin von Kaufman, governor-general of Turkestan",
+      "our envoy": "Musa Bek",
+      "the second city": "Samarkand",
+      "the mountain town": "Shahrisabz, ruled by Jura Bek",
+      "the most experienced general": "Rahmankul, governor of Hisar",
+      "the captured officer": "Lieutenant Sluzhenko"
+    },
+    "hidden": [
+      "The lord of the mountain town was talking to both sides. According to the American diplomat Eugene Schuyler, he offered Kaufman secret help against the Emir if it was needed, and neutrality if it was not.",
+      "Kaufman ordered reinforcements to the frontier on 14 April, before he heard about the night attack.",
+      "Ahmad Donish, a writer who served at the court, says that the Russians had offered to withdraw and make peace if the Emir sent one of his sons, and that the commanders never told the Emir. Donish was hostile to the dynasty."
+    ],
+    "misjudged": [
+      {
+        "evidence": "documented",
+        "told": "the governor will probably demand a large sum of money",
+        "text": "The treaty asked for no such payment, and the envoy knew its terms better than anyone. M. Lyko, a Russian historian of the campaign, writes that he said this at the Emir's wish. A large payment was demanded only after the war."
+      },
+      {
+        "evidence": "disputed",
+        "told": "There are two ranges in the border hills",
+        "text": "Schuyler writes that the Russians knew of only one range until the war had begun, and took the Emir's question for an excuse. He adds that they were partly right. Lyko says that Kaufman answered the question exactly on 24 March."
+      },
+      {
+        "evidence": "documented",
+        "told": "The river is in flood, and nobody in our camp believes that infantry can wade through it",
+        "text": "The Russian infantry waded through it the next day, up to their chests. Mirza Sami, who was in the Bukharan camp, writes that the belief in the river had kept the troops calm."
+      },
+      {
+        "evidence": "disputed",
+        "told": "The Prince did not order the attack.",
+        "text": "This follows Schuyler, who says that the Emir's enemies at home arranged the raid to make the Russians blame him, and that Kaufman did. Lyko treats the frontier governors as men who acted on the Emir's orders."
+      }
+    ],
+    "turning": [
+      {
+        "evidence": "documented",
+        "text": "Kaufman asked for the sealed treaty from the autumn until the day of the battle. What reached him on 1 May was a different text."
+      },
+      {
+        "evidence": "documented",
+        "text": "The scale of the fighting. Lyko reports 1,500 bodies of regular infantry in one hollow at Zerabulak, counted afterwards, and up to 300 dead at Urgut. These are Russian figures for the other side's dead. The Correlates of War list has a Russian–Bukharan war in 1866 and no separate one in 1868."
+      },
+      {
+        "evidence": "disputed",
+        "text": "Whether the Emir wanted peace. Russian authors saw a plan to gain time. They also describe a ruler who was afraid of his own clergy and put off every decision."
+      },
+      {
+        "evidence": "disputed",
+        "text": "Whether Kaufman wanted this campaign. He was about to leave for St. Petersburg, and his orders were not to take more land. But the chief judge of Samarkand wrote that a letter demanding the city's surrender had come weeks earlier."
+      },
+      {
+        "evidence": "unknown",
+        "text": "Whether the seal alone would have stopped the column on the road to Samarkand."
+      }
+    ],
+    "levers": [
+      {
+        "evidence": "documented",
+        "text": "Paying for a war before choosing it. The levies of the winter gave the Emir money and troops. They also set merchants and clergy against him, and the clergy demanded the war they had paid for. The Russian officer M. Terentyev wrote that the levies had made war almost obligatory for him."
+      },
+      {
+        "evidence": "hypothesis",
+        "text": "One clear test. Kaufman tied everything to a single sealed page. It would have shown agreement beyond doubt. It also turned each month of silence into evidence of bad faith, although part of the silence came from a real question about the border."
+      }
+    ],
+    "recognised_by": [
+      ["bukhar"],
+      ["bokhar"],
+      ["samarkand"],
+      ["samarcand"],
+      ["zerabulak"],
+      ["russia", "turkestan"],
+      ["russia", "uzbek"]
+    ],
+    "sources": [
+      {
+        "title": "M. Lyko, Outline of the military operations of 1868 in the Zeravshan valley (1871, in Russian)",
+        "url": "https://www.vostlit.info/Texts/Dokumenty/M.Asien/XIX/1860-1880/Lyko/text1.htm"
+      },
+      {
+        "title": "Mirza Abdal Azim Sami, History of the Manghit rulers (Russian translation by L. Epifanova, 1962)",
+        "url": "https://abashin.org/2024/03/01/mirza-abdal-azim-sami-tarih-i-salatin-i-mangitija-istoriya-mangytskih-gosudarej/"
+      },
+      {
+        "title": "Ahmad Donish, History of the Manghit dynasty (Russian translation)",
+        "url": "https://drevlit.ru/texts/d/donish2.php"
+      },
+      {
+        "title": "Eugene Schuyler, Turkistan, vol. 1, pp. 241–247",
+        "url": "https://archive.org/details/cu31924100211394"
+      },
+      {
+        "title": "Eugene Schuyler, Turkistan, vol. 2, pp. 302–305",
+        "url": "https://archive.org/details/turkistannotes02schu"
+      },
+      {
+        "title": "M. Terentyev, Russia and England in Central Asia (1875, in Russian)",
+        "url": "https://archive.org/details/rossijaianglijavsrednejazii40"
+      },
+      {
+        "title": "Sytin Military Encyclopedia, The Zeravshan campaign of 1868 (in Russian)",
+        "url": "https://ru.wikisource.org/wiki/%D0%92%D0%AD/%D0%92%D0%A2/%D0%97%D0%B0%D1%80%D0%B0%D0%B2%D1%88%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D1%85%D0%BE%D0%B4_1868_%D0%B3."
+      },
+      {
+        "title": "Correlates of War, Extra-State War Data v4.0",
+        "url": "https://correlatesofwar.org/data-sets/cow-war/"
+      }
+    ]
+  }
+}

@@ -8,11 +8,11 @@
   },
   "question": "Will Veldane and Torrin be at war within the next twelve months?",
   "outcome": 1,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 70.0, 50.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [12.0, 22.0, 22.0], "recognised": true},
   "stages": [
     {
       "when": "Early September",
-      "brief": "Two great powers have been quarrelling all summer over another country on the same coast as our far province. One of them will probably get it. In Torrin the newspapers now ask why their own country should go without.\n\nThey say that our province is rich and easy to take, and that its people would welcome them. They have been saying so since spring. Torrin's government says that it respects our borders. It also complains that our officials obstruct its bank and its merchants there.",
+      "brief": "Two great powers have been quarrelling all summer over another country on the same coast as our far province. One of them will probably get it. In Torrin the newspapers now ask why their own country should go without.\n\nThe newspapers say that our province is rich and easy to take, and that its people would welcome Torrin. They have been saying so since spring. Torrin's government says that it respects our borders. It also complains that our officials obstruct its bank and its merchants there.",
       "questions": [
         {"key": "1", "ask": "Does Torrin's government want what its newspapers want?", "answer": "Until this summer its prime minister rejected such adventures, and he turned down another one only recently. He is a cautious man. He is also a man who counts votes."},
         {"key": "2", "ask": "What do we have in the province?", "answer": "Very few regular troops. We sent most of them away to put down a rebellion elsewhere. Our navy could not protect a convoy against Torrin's."},
@@ -20,9 +20,9 @@
         {"key": "4", "ask": "Is the complaint about the bank fair?", "answer": "Partly. Our officials do make things difficult for it. They suspect that the bank came first and that soldiers would follow."}
       ],
       "options": [
-        {"key": "A", "text": "Offer Torrin generous economic rights in the province.", "objection": "I could write that treaty in an afternoon. Would they still want it by evening?", "echo": "The government was ready to give economic guarantees, but it said so at the end of the month."},
-        {"key": "B", "force": true, "text": "Send troops and arms to the province now.", "objection": "If I send a regiment, I give their newspapers a headline.", "echo": "Arms were sent by steamer on 21 September. The troops that had been taken away did not return in time."},
-        {"key": "C", "text": "Ask our strong friend to mediate.", "objection": "It will have to choose its words so carefully that nobody will understand them.", "echo": "It did try to mediate. Torrin kept its own allies in the dark about its plans."},
+        {"key": "A", "text": "Offer Torrin generous economic rights in the province.", "objection": "I could write that treaty in an afternoon. Would Torrin still want it by evening?", "echo": "The government was ready to give economic guarantees, but it said so at the end of the month."},
+        {"key": "B", "force": true, "text": "Send troops and arms to the province now.", "objection": "If I send a regiment, I give Torrin's newspapers a headline.", "echo": "Arms were sent by steamer on 21 September. The troops that had been taken away did not return in time."},
+        {"key": "C", "text": "Ask our strong friend to mediate.", "objection": "Our friend will have to choose its words so carefully that nobody will understand them.", "echo": "That power did try to mediate. Torrin kept its own allies in the dark about its plans."},
         {"key": "D", "text": "Ignore the newspapers.", "objection": "I lived there. They shout, and then they have lunch.", "echo": "Little was done until the last week of the month. The declaration of war came as a shock."}
       ],
       "then": "Torrin's newspapers grew louder. Its government began to call men back to the army and to gather its fleet. On 21 September a steamer left our capital with rifles for the province."
@@ -32,16 +32,16 @@
       "brief": "Our friends report that Torrin's warships are assembling in a southern harbour. Torrin complains again about the way its merchants are treated in our province.\n\nOur steamer with the rifles is at sea. Torrin seems to know about it.",
       "questions": [
         {"key": "1", "ask": "Is Torrin ready for a war overseas?", "answer": "Not obviously. It has just sent home a whole class of conscripts, and is now calling men back. Its generals do not seem to have been told of any plan."},
-        {"key": "2", "ask": "Have the powers warned Torrin off?", "answer": "Its two allies are worried. They fear that a war would set our lands closer to home on fire. The others are strangely quiet."},
-        {"key": "3", "ask": "Would the people of the province fight for us?", "answer": "Torrin's newspapers say that they hate us and would do nothing. But they share our faith, and Torrin does not."},
-        {"key": "4", "ask": "Is there something Torrin would accept instead of the province?", "answer": "Perhaps the kind of arrangement that the island power has with another of our lands: our flag, their officials. Nobody has offered it, and nobody has asked."}
+        {"key": "2", "ask": "Have the powers warned Torrin off?", "answer": "Torrin's two allies are worried. They fear that a war would set our lands closer to home on fire. The others are strangely quiet."},
+        {"key": "3", "ask": "Would the people of the province fight for us?", "answer": "Torrin's newspapers say that the people there hate us and would do nothing. But the people share our faith, and Torrin does not."},
+        {"key": "4", "ask": "Is there something Torrin would accept instead of the province?", "answer": "Perhaps the kind of arrangement that the island power has with another of our lands: our flag, foreign officials. Nobody has offered it, and nobody has asked."}
       ],
       "options": [
-        {"key": "A", "text": "Call the steamer back as a sign of good will.", "objection": "And if they come anyway, my men will have sticks.", "echo": "Not done. The ship slipped past the warships that were looking for it and arrived on the 26th."},
+        {"key": "A", "text": "Call the steamer back as a sign of good will.", "objection": "And if Torrin comes anyway, my men will have sticks.", "echo": "Not done. The ship slipped past the warships that were looking for it and arrived on the 26th."},
         {"key": "B", "text": "Offer Torrin control of the province under our sovereignty.", "objection": "My colleagues made a revolution to stop giving things away.", "echo": "This was offered a few days later, in answer to an ultimatum. It was dismissed as a trick to gain time."},
         {"key": "C", "text": "Let the steamer go on, and promise to protect Torrin's citizens.", "objection": "So I hold out one hand and keep the other behind my back.", "echo": "This is close to what happened. It changed nothing in Torrin, where the decision had been taken."},
         {"key": "D", "text": "Ask all the great powers for a conference.", "objection": "Each will ask what the others think. By then it will be winter.", "echo": "The sources read for this case do not mention a formal request before the war."},
-        {"key": "E", "force": true, "text": "Warn Torrin that an attack on the province means war everywhere, and that its citizens will be expelled from the empire.", "objection": "That is a threat with some weight. It is also a present for their newspapers.", "echo": "Not done before the war. The empire did expel most of Torrin's citizens eight months into it, after Torrin had taken more of its islands."}
+        {"key": "E", "force": true, "text": "Warn Torrin that an attack on the province means war everywhere, and that its citizens will be expelled from the empire.", "objection": "That is a threat with some weight. It is also a present for Torrin's newspapers.", "echo": "Not done before the war. The empire did expel most of Torrin's citizens eight months into it, after Torrin had taken more of the empire's islands."}
       ],
       "then": "The steamer reached the province on the 26th, under a painted-over name. Torrin's warships had met it on the way and let it pass, because they took it for another ship."
     },
@@ -55,7 +55,7 @@
         {"key": "4", "ask": "Would our own people forgive us for giving way?", "answer": "The officers who made the revolution would not. The government would fall. It may fall anyway."}
       ],
       "options": [
-        {"key": "A", "text": "Offer Torrin control in practice, with our sovereignty in name.", "objection": "If they want the province, they have it. If they want a war, I cannot stop them by being reasonable.", "echo": "This was the answer, and it arrived after the deadline. Torrin's foreign minister called it a naive trick."},
+        {"key": "A", "text": "Offer Torrin control in practice, with our sovereignty in name.", "objection": "If Torrin wants the province, it has it. If Torrin wants a war, I cannot stop it by being reasonable.", "echo": "This was the answer, and it arrived after the deadline. Torrin's foreign minister called it a naive trick."},
         {"key": "B", "force": true, "text": "Refuse and prepare to resist inland.", "objection": "Our best young officers will volunteer. How many will come back?", "echo": "This is what followed, after the offer had been rejected."},
         {"key": "C", "text": "Accept the occupation under protest.", "objection": "I would be remembered for one sentence, and it would be this one.", "echo": "Not done. The government resigned when the war began."}
       ],
@@ -68,11 +68,11 @@
     "who": {"Veldane": "the Ottoman Empire", "Torrin": "Italy", "First Minister Osric": "İbrahim Hakkı Pasha", "the province": "Tripolitania and Cyrenaica, today's Libya", "its prime minister": "Giovanni Giolitti", "The strongest power on the continent": "Germany", "The island power": "the United Kingdom", "a neighbouring empire": "Austria-Hungary", "another country on the same coast": "Morocco"},
     "hidden": [
       "Italy's prime minister and foreign minister had agreed on the campaign on 14 September, and wanted it to start before their allies knew.",
-      "Britain had told Italy in July that it would take its side. France and Russia had accepted Italian claims in earlier agreements.",
+      "Britain had told Italy in July that it would take Italy's side. France and Russia had accepted Italian claims in earlier agreements.",
       "The ultimatum was worded so as to leave no way out and avoid a long discussion, as the Italian side later admitted."
     ],
     "misjudged": [
-      {"evidence": "documented", "told": "Torrin's newspapers say that they hate us and would do nothing.", "text": "The newspapers were wrong, and Italy's own planners had made the same mistake. They assumed that the Arabs would welcome the Italians or at least stay neutral. Many fought beside the Ottoman troops instead."},
+      {"evidence": "documented", "told": "Torrin's newspapers say that the people there hate us and would do nothing.", "text": "The newspapers were wrong, and Italy's own planners had made the same mistake. They assumed that the Arabs would welcome the Italians or at least stay neutral. Many fought beside the Ottoman troops instead."},
       {"evidence": "documented", "text": "The other side's estimate of our side. Italy's military attaché in Istanbul assured Rome that the Ottomans could not offer much resistance in Libya. The staff expected the garrison to fight for its honour and go home. An Italian force of 20,000 was thought to be enough. A year later the Italians still held little more than the coast."}
     ],
     "turning": [

@@ -8,7 +8,7 @@
   },
   "question": "Will Sarela and Ambria be at war before the middle of next year?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [3.0, 3.0, 10.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [7.0, 4.0, 12.0], "recognised": true},
   "stages": [
     {
       "when": "Late October",
@@ -23,7 +23,7 @@
         {"key": "A", "text": "Express regret now and offer to compensate the families.", "objection": "Regret for what, exactly? I do not yet know who killed them.", "echo": "Not done at this stage. Something very like it was done three months later, under an ultimatum."},
         {"key": "B", "text": "Say that nothing can be decided before the court has finished.", "objection": "It is correct. Will it sound correct when it is translated?", "echo": "This was the official position. The court finished in December."},
         {"key": "C", "text": "Reject the accusation firmly.", "objection": "My foreign minister has a draft. It is an excellent piece of writing. That is what worries me.", "echo": "The foreign minister did answer sharply, and Ambria's president later called the tone offensive."},
-        {"key": "D", "force": true, "text": "Reject the accusation, and put the fleet and the coastal forts on alert.", "objection": "They have more ships than we do. Would they see firmness, or an invitation?", "echo": "Not done, as far as the sources read for this case show."}
+        {"key": "D", "force": true, "text": "Reject the accusation, and put the fleet and the coastal forts on alert.", "objection": "The Ambrians have more ships than we do. Would they see firmness, or an invitation?", "echo": "Not done, as far as the sources read for this case show."}
       ],
       "then": "Our foreign minister answered that only our courts could decide, and said it sharply. Ambria's minister was told to stay away from the President's inauguration. The cruiser was ordered home."
     },
@@ -31,16 +31,16 @@
       "when": "Mid-December",
       "brief": "Ambria's president has spoken to his Congress. He called the attack savage and unprovoked and our minister's reply offensive. If he gets no satisfaction, he will come back to Congress for “such action as may be necessary”.\n\nOur foreign minister was furious. He cabled our envoy to tell Ambria that its president's statements were wrong, and deliberately so. The envoy thought it wiser not to deliver this. But parliament asked questions, and a newspaper here has printed the whole cable.",
       "questions": [
-        {"key": "1", "ask": "Does Ambria know about the cable?", "answer": "Yes. Their minister here sent the full text home. So they know what we wrote, and they know that we did not say it to them."},
+        {"key": "1", "ask": "Does Ambria know about the cable?", "answer": "Yes. Ambria's minister here sent the full text home. So they know what we wrote, and they know that we did not say it to them."},
         {"key": "2", "ask": "What did our court find?", "answer": "That it was a common drunken brawl which got out of hand. We are sending the result to Ambria."},
         {"key": "3", "ask": "Is the cruiser's departure a good sign?", "answer": "It might be. It removes the men and the cause. It is also what one does with a ship that one wants to refit."},
         {"key": "4", "ask": "Would the European powers help us?", "answer": "They like us, and one of them has close trade ties with us. Our envoys report that none of them will do anything."}
       ],
       "options": [
-        {"key": "A", "text": "Withdraw the cable and replace the foreign minister.", "objection": "He said what the whole country thinks. Do I dismiss the country too?", "echo": "The minister was replaced in January. The cable was not withdrawn until after the ultimatum."},
+        {"key": "A", "text": "Withdraw the cable and replace our foreign minister.", "objection": "He said what the whole country thinks. Do I dismiss the country too?", "echo": "The minister was replaced in January. The cable was not withdrawn until after the ultimatum."},
         {"key": "B", "text": "Stand by the cable. It was an internal message.", "objection": "Then I am defending a letter that my own envoy was ashamed to deliver.", "echo": "In effect this was the position for some weeks. It became one of Ambria's main complaints."},
         {"key": "C", "text": "Offer to let a third power judge the whole matter.", "objection": "A sensible offer. Will a president who has spoken to his Congress accept a judge?", "echo": "By 19 January the envoy and Ambria's secretary of state seemed close to agreeing on this."},
-        {"key": "D", "force": true, "text": "Stand by the cable and prepare for a fight while their ships are still far away.", "objection": "Our coast is long, and one good harbour is enough for them. How much time do we have?", "echo": "Not done, as far as the sources read for this case show."}
+        {"key": "D", "force": true, "text": "Stand by the cable and prepare for a fight while Ambria's ships are still far away.", "objection": "Our coast is long, and one good harbour is enough for them. How much time do we have?", "echo": "Not done, as far as the sources read for this case show."}
       ],
       "then": "In early January our envoys in three European capitals sent the same warning: unless we apologise soon, Ambria will declare war. The President replaced the foreign minister. On 19 January our envoy reported that Ambria's secretary of state was open to arbitration."
     },
@@ -48,16 +48,16 @@
       "when": "23 January",
       "brief": "Ambria's minister has delivered a note. Its president has read the findings of our court and has not changed his mind: it was an attack on Ambria itself, and our authorities failed to protect the men. If the offensive cable is not withdrawn, with a suitable apology, Ambria will break off relations.\n\nFour days ago our envoy thought that the matter was nearly settled.",
       "questions": [
-        {"key": "1", "ask": "Does breaking off relations mean war?", "answer": "The note does not say so. Our envoys in Europe believe that it does, and their warnings do not stop."},
-        {"key": "2", "ask": "Why the change since the 19th?", "answer": "We do not know. Their secretary of state may never have spoken for the president. Or he meant it, and the president overruled him."},
+        {"key": "1", "ask": "Does breaking off relations mean war?", "answer": "The note does not say so. Our envoys in Europe believe that it does mean war, and they do not stop warning us."},
+        {"key": "2", "ask": "Why the change since the 19th?", "answer": "We do not know. Ambria's secretary of state may never have spoken for his president. Or he meant what he said, and the president overruled him."},
         {"key": "3", "ask": "What would our neighbours do?", "answer": "The one across the mountains has claims against us and is on very good terms with Ambria. The one to the north has not forgotten the war it lost to us. We should expect nothing good."},
         {"key": "4", "ask": "What would our public say to an apology?", "answer": "It would be bitter. We won a great war eight years ago, and people have not got used to being ordered about. But they have also had enough of war."}
       ],
       "options": [
         {"key": "A", "text": "Withdraw the cable, apologise and offer compensation.", "objection": "I have commanded ships. I know when to turn. I did not think that it would feel like this.", "echo": "The cabinet decided on this two days later. Compensation of 75,000 dollars followed."},
-        {"key": "B", "text": "Apologise for the cable, but send the question of guilt to arbitration.", "objection": "Half an apology. Will he hear the first half or the second?", "echo": "The reply did leave the question of the deaths to a court, but one chosen to suit Ambria: its own."},
-        {"key": "C", "text": "Refuse, and let them break off relations.", "objection": "Then I had better decide today where the fleet should be tomorrow.", "echo": "Not done."},
-        {"key": "D", "force": true, "text": "Refuse, and attack their nearest ships before the others arrive.", "objection": "For a few weeks we might be the stronger. What happens in the month after that?", "echo": "Not done. The cabinet chose to give way."}
+        {"key": "B", "text": "Apologise for the cable, but send the question of guilt to arbitration.", "objection": "Half an apology. Will Ambria's president hear the first half or the second?", "echo": "The reply did leave the question of the deaths to a court, but one chosen to suit Ambria: its own."},
+        {"key": "C", "text": "Refuse, and let Ambria break off relations.", "objection": "Then I had better decide today where the fleet should be tomorrow.", "echo": "Not done."},
+        {"key": "D", "force": true, "text": "Refuse, and attack Ambria's nearest ships before its others arrive.", "objection": "For a few weeks we might be the stronger. What happens in the month after that?", "echo": "Not done. The cabinet chose to give way."}
       ],
       "then": ""
     }

@@ -8,7 +8,7 @@
   },
   "question": "Will Corvessa and the Empire be at war before the end of the summer?",
   "outcome": 1,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 70.0, 55.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [12.0, 15.0, 35.0], "recognised": true},
   "stages": [
     {
       "when": "Early February",
@@ -38,9 +38,9 @@
       ],
       "options": [
         {"key": "A", "text": "Accept the note and bring the troops home.", "objection": "I should have to find a prime minister to sign it, and perhaps another country to live in.", "echo": "Not done in March. The troops were recalled in May, after the defeats on the mainland."},
-        {"key": "B", "text": "Withdraw the ships, keep the troops there, and go on bargaining.", "objection": "They asked for all of it, in six days. We would be offering them a quarter.", "echo": "This was the official answer. The powers neither accepted it nor punished it firmly."},
+        {"key": "B", "text": "Withdraw the ships, keep the troops there, and go on bargaining.", "objection": "The powers asked for all of it, in six days. We would be offering them a quarter.", "echo": "This was the official answer. The powers neither accepted it nor punished it firmly."},
         {"key": "C", "text": "Offer to put the troops under the powers' command, to keep order.", "objection": "After what the colonel proclaimed? They will laugh.", "echo": "The idea was raised. The powers turned it down because of the colonel's conduct after landing."},
-        {"key": "D", "text": "Accept, but only if the Empire withdraws at the same time.", "objection": "That sounds fair. Who checks that he goes?", "echo": "The note itself foresaw a staged withdrawal by the Empire. The sources read for this case do not show a Corvessan offer in this form."},
+        {"key": "D", "text": "Accept, but only if the Empire withdraws at the same time.", "objection": "That sounds fair. Who checks that the emperor's troops go?", "echo": "The note itself foresaw a staged withdrawal by the Empire. The sources read for this case do not show a Corvessan offer in this form."},
         {"key": "E", "force": true, "text": "Reject the note, and advance across the northern border while the powers are still divided.", "objection": "The bold plan. It needs an army that is better than the one I inspected.", "echo": "The note was refused in part, and the army went on gathering at the border. It did not advance in March."}
       ],
       "then": "The government refused to recall the troops. The powers blockaded the island but left our ports open, so the build-up on the northern border went on. At the end of the month the King's eldest son took command there."

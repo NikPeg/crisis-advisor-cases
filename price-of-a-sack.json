@@ -8,7 +8,7 @@
   },
   "question": "Will Loreno itself be at war with Breva before the end of this year?",
   "outcome": 1,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [3.0, 70.0, 20.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 12.0, 25.0], "recognised": true},
   "stages": [
     {
       "when": "Mid-February",
@@ -25,22 +25,22 @@
         {"key": "C", "text": "Declare neutrality now.", "objection": "Then Calima will publish our signature. And it may change sides at our expense.", "echo": "Not done. Loreno's leaders had long feared that a deserted Calima would join Breva against them."},
         {"key": "D", "text": "Tell Calima to suspend the tax, or face Breva alone.", "objection": "You want me to threaten the only ally I have.", "echo": "The sources read for this case show no such public threat. Our envoy did not promise Breva that the tax would go."}
       ],
-      "then": "Loreno sent an envoy to Breva to mediate, and ordered its fleet and army to prepare for war. While he was at sea, Calima's president called his people to arms. He then banned trade with Breva, gave its citizens ten days to leave, and seized their property."
+      "then": "Loreno sent an envoy to Breva to mediate, and ordered its fleet and army to prepare for war. While he was at sea, Calima's president called his people to arms. He then banned trade with Breva, gave Brevan citizens ten days to leave, and seized their property."
     },
     {
       "when": "Early March",
       "brief": "Our envoy has landed in Breva. He proposes that its troops leave the port and that all three republics run the province together. He has no promise from Calima that the tax or the seizures will end.\n\nCalima's congress has authorised a declaration of war, though it has not been announced. Breva's press asks what a mediator is doing with a fleet that is getting ready to sail. The question of the secret treaty has started to follow our envoy from room to room.",
       "questions": [
-        {"key": "1", "ask": "Does our envoy know about the treaty?", "answer": "He says that he left without being told of it, and learned only this month. If they ask him, he must choose between lying and ending his mission."},
+        {"key": "1", "ask": "Does our envoy know about the treaty?", "answer": "He says that he left without being told of it, and learned only this month. If the Brevans ask him, he must choose between lying and ending his mission."},
         {"key": "2", "ask": "Does Breva want a war with us?", "answer": "Its president seems reluctant. The country is in an economic slump and its army is tiny. But he has a crowd of his own, and it is in no mood for concessions."},
         {"key": "3", "ask": "Why has Calima not announced its declaration?", "answer": "We do not know. It may be waiting to see what we obtain. Once it is announced, foreign states may stop selling arms to both sides, which would hurt Breva."},
         {"key": "4", "ask": "What does our own public say?", "answer": "Sympathy for Calima is strong, and the President's rivals are using it. A foreign diplomat here has written that the President may be forced to give way to popular feeling."}
       ],
       "options": [
         {"key": "A", "text": "Tell Breva about the treaty now, and offer to stay out if it withdraws.", "objection": "I would be handing them the proof and asking them to be grateful.", "echo": "The treaty was disclosed later in March, with no such offer. By then it worked as a confession."},
-        {"key": "B", "text": "Press Calima to restore the property, so that the envoy has something to offer.", "objection": "Its president has just called his nation to arms. What could I give him to climb down?", "echo": "The envoy had no such concession to offer. His proposal left both the tax and the seizures unresolved."},
+        {"key": "B", "text": "Press Calima to restore the property, so that the envoy has something to offer.", "objection": "Calima's president has just called his nation to arms. What could I give him to climb down?", "echo": "The envoy had no such concession to offer. His proposal left both the tax and the seizures unresolved."},
         {"key": "C", "force": true, "text": "Play for time and keep arming.", "objection": "Time helps whoever arms faster. Are you sure that is us?", "echo": "This is close to what was done. Loreno neither accepted nor refused the demands put to it."},
-        {"key": "D", "force": true, "text": "Publish the treaty and warn Breva that a war with Calima is a war with us.", "objection": "Then he has to choose at once. Are we ready for either answer?", "echo": "The treaty did come out later in March, but as an admission and not as a warning."}
+        {"key": "D", "force": true, "text": "Publish the treaty and warn Breva that a war with Calima is a war with us.", "objection": "Then Breva's president has to choose at once. Are we ready for either answer?", "echo": "The treaty did come out later in March, but as an admission and not as a warning."}
       ],
       "then": "On 14 March Calima told the foreign diplomats in our capital that it was at war with Breva, and called on us to honour the alliance. That destroyed our envoy's mission. On the same day Breva's foreign minister telegraphed his representative in our capital: Loreno must declare itself neutral at once."
     },
@@ -49,14 +49,14 @@
       "brief": "Breva's representative is in the President's office with a formal request for neutrality. Calima's demand for help lies on the same desk. So far there has been no battle, and nobody has attacked Loreno.",
       "questions": [
         {"key": "1", "ask": "Does the treaty oblige us to fight?", "answer": "It is a defensive alliance, and Calima says that the landing in its port was the attack. A lawyer could argue that Calima broke its own treaty first by raising the tax."},
-        {"key": "2", "ask": "What will Breva do if we refuse?", "answer": "It may decide to fight us now, before our ships are repaired. It holds the advantage at sea today, and it may think that it will not have it for ever."},
+        {"key": "2", "ask": "What will Breva do if we refuse?", "answer": "It may decide to fight us now, before our ships are repaired. It holds the advantage at sea today, and it may think that this advantage will not last for ever."},
         {"key": "3", "ask": "What if we declare neutrality?", "answer": "Breva would probably keep the port. Calima would call us traitors, and might look for a new friend. The President's rivals here would call for a resignation by evening."},
         {"key": "4", "ask": "Will anyone else join in?", "answer": "A large republic across the mountains has its own quarrel with Breva and was once invited into our alliance. It has never signed. We cannot count on it."}
       ],
       "options": [
-        {"key": "A", "text": "Declare neutrality.", "objection": "I signed a promise. You ask me to discover that I cannot read.", "echo": "Not done, although Breva had asked for exactly this. Nobody knows whether it would have been believed, or whether the president would have stayed in office."},
-        {"key": "B", "force": true, "text": "Admit the treaty, and say that we cannot be neutral.", "objection": "That is honest. It is also the end of the conversation.", "echo": "The president did tell the representative about the treaty, and he telegraphed home within days."},
-        {"key": "C", "text": "Say that congress must decide, and call it for next month.", "objection": "They will ask why my dockyard is not waiting for congress.", "echo": "Loreno did stall. Breva read it as a cover for mobilisation."},
+        {"key": "A", "text": "Declare neutrality.", "objection": "I signed a promise. You ask me to discover that I cannot read.", "echo": "Not done, although Breva had asked for exactly this. Nobody knows whether it would have been believed, or whether Loreno's president would have stayed in office."},
+        {"key": "B", "force": true, "text": "Admit the treaty, and say that we cannot be neutral.", "objection": "That is honest. It is also the end of the conversation.", "echo": "Loreno's president did tell Breva's representative about the treaty, and the representative telegraphed home within days."},
+        {"key": "C", "text": "Say that congress must decide, and call it for next month.", "objection": "Breva will ask why my dockyard is not waiting for congress.", "echo": "Loreno did stall. Breva read it as a cover for mobilisation."},
         {"key": "D", "text": "Offer arbitration by an outside state while both armies stand still.", "objection": "It is late to find a judge. The parties already have soldiers on the road.", "echo": "The treaty between Calima and Breva had provided for arbitration. It was not used in time."}
       ],
       "then": ""

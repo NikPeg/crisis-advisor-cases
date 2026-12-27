@@ -8,7 +8,7 @@
   },
   "question": "Will Tarvia and Meridor be at war before the middle of next year?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 18.0, 45.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [12.0, 22.0, 50.0], "recognised": true},
   "stages": [
     {
       "when": "Late January",
@@ -20,10 +20,10 @@
         {"key": "4", "ask": "Who really decides in Meridor?", "answer": "We are not sure, and that is the honest answer. There is a president, but the service chiefs govern together. A promise from one of them may not bind the others."}
       ],
       "options": [
-        {"key": "A", "text": "Talk about sea limits, but treat the islands themselves as settled.", "objection": "They will come to the table for the islands and find the islands are not on it. How long does that keep them sitting?", "echo": "This is close to what was done. The talks lasted most of the year and then failed on exactly this point."},
-        {"key": "B", "text": "Offer to divide the islands to end the quarrel.", "objection": "We won in court. If I give away what the judges gave us, what is the next thing they will ask for?", "echo": "Tarvia never offered this. Whether it would have ended the dispute is unknown."},
+        {"key": "A", "text": "Talk about sea limits, but treat the islands themselves as settled.", "objection": "Meridor will come to the table for the islands and find the islands are not on it. How long does that keep it sitting?", "echo": "This is close to what was done. The talks lasted most of the year and then failed on exactly this point."},
+        {"key": "B", "text": "Offer to divide the islands to end the quarrel.", "objection": "We won in court. If I give away what the judges gave us, what is the next thing Meridor will ask for?", "echo": "Tarvia never offered this. Whether it would have ended the dispute is unknown."},
         {"key": "C", "text": "Refuse all talks and rest on the ruling.", "objection": "And when their ships arrive, shall I read them the judgment?", "echo": "Not tried. The real government met its rival within weeks and kept a channel open."},
-        {"key": "D", "force": true, "text": "Reinforce the south quietly while talking.", "objection": "Nothing in the south stays quiet. They will see it and call it our answer.", "echo": "By the end of the year the fleet and troops were in place, and the other side knew it. One study credits that visible commitment with raising the price of an attack."}
+        {"key": "D", "force": true, "text": "Reinforce the south quietly while talking.", "objection": "Nothing in the south stays quiet. Meridor will see it and call it our answer.", "echo": "By the end of the year the fleet and troops were in place, and the other side knew it. One study credits that visible commitment with raising the price of an attack."}
       ],
       "then": "General Orvane met Meridor's president in February. The two sides set up talks and kept them going for months. Tarvia would discuss the sea but not the ownership of the islands. By the start of November the talks had ended with no agreement."
     },
@@ -34,11 +34,11 @@
         {"key": "1", "ask": "Can we see an attack coming?", "answer": "Largely, yes. We follow their fleet and we can see troops gathering near the passes. Surprise is unlikely. What we cannot see is whether the order has been given."},
         {"key": "2", "ask": "Are our own weapons ready?", "answer": "Not all. A batch of modern fighters reached us before the embargo, but they came without armament. We have mined parts of the border and prepared to block some of the passes."},
         {"key": "3", "ask": "Who could mediate?", "answer": "The names in circulation are the president of a superpower, the regional organisation of states, a European king, another European president, and a religious leader revered in both countries. Meridor has not rejected the idea of a mediator outright."},
-        {"key": "4", "ask": "Is Meridor trying to frighten us, or preparing to act?", "answer": "The staff read the past months as deliberate intimidation: troop movements and repeated violations of our air and sea space. They warn that preparations made to frighten look the same as preparations made to attack."}
+        {"key": "4", "ask": "Is Meridor trying to frighten us, or preparing to act?", "answer": "Our staff read the past months as deliberate intimidation: troop movements and repeated violations of our air and sea space. They warn that preparations made to frighten look the same as preparations made to attack."}
       ],
       "options": [
         {"key": "A", "text": "Propose an outside mediator acceptable to both.", "objection": "A mediator splits the difference. We already hold a ruling that gives us everything.", "echo": "This is what Tarvia did, and Meridor accepted the principle."},
-        {"key": "B", "text": "Go to the international court alone.", "objection": "They have told us they will not go. Would they wait politely for the summons?", "echo": "Not done at this point. How Meridor would have answered is unknown."},
+        {"key": "B", "text": "Go to the international court alone.", "objection": "Meridor has told us it will not go. Would it wait politely for the summons?", "echo": "Not done at this point. How Meridor would have answered is unknown."},
         {"key": "C", "force": true, "text": "Mobilise openly to show we will fight.", "objection": "If both of us mobilise to show we are serious, who is the first to go home?", "echo": "Tarvia did deploy, alongside diplomacy. The two were not tried separately, so their effects cannot be told apart."}
       ],
       "then": "Tarvia proposed mediation and Meridor agreed. On 12 December the two foreign ministers met in Meridor's capital and settled on the religious leader. That evening our delegation was reading the documents before signing when the telephone rang. It was Meridor's foreign minister. The president who had approved the choice had just been stripped of the authority to do so."
@@ -47,16 +47,16 @@
       "when": "Mid-December",
       "brief": "The mediation has collapsed in a single evening, and not because anyone in the room refused it. Our minister has come home. Meridor's fleet is preparing to go south. Its army stands at the mountain passes and at the plains in the far south. Our troops face them. Our fleet waits in the channels near the islands.",
       "questions": [
-        {"key": "1", "ask": "What would they attack first?", "answer": "Most likely islands in the far south. Whether they would stop there and wait for our reply, or cross the mountains as well, we do not know."},
+        {"key": "1", "ask": "What would Meridor attack first?", "answer": "Most likely islands in the far south. Whether it would stop there and wait for our reply, or cross the mountains as well, we do not know."},
         {"key": "2", "ask": "Is anyone in Meridor against this?", "answer": "Someone agreed to mediation a few days ago, and someone overruled him. So the service chiefs are divided. We cannot tell which way the division is moving."},
         {"key": "3", "ask": "Could the religious leader act without being asked by both?", "answer": "He is new in his office and has sent nobody so far. Most people in both countries belong to his faith. Whether that counts for anything with a committee of officers is another matter."},
         {"key": "4", "ask": "What does our fleet commander intend?", "answer": "He will put to sea to stop a landing. Asked whether he would wait for the first shot, he did not give a clear answer."}
       ],
       "options": [
-        {"key": "A", "force": true, "text": "Send the fleet to meet them, with orders not to fire first.", "objection": "You ask a captain to let the enemy choose the moment. Would you stand on that bridge?", "echo": "The fleet did sail to frustrate a landing. What its commander would have done on contact was never tested."},
+        {"key": "A", "force": true, "text": "Send our fleet to meet Meridor's, with orders not to fire first.", "objection": "You ask a captain to let the enemy choose the moment. Would you stand on that bridge?", "echo": "Tarvia's fleet did sail to frustrate a landing. What its commander would have done on contact was never tested."},
         {"key": "B", "text": "Appeal to the religious leader to step in at once.", "objection": "He has no ships. What can he do that a superpower cannot?", "echo": "He stepped in on his own initiative. Both governments found him hard to refuse."},
-        {"key": "C", "text": "Offer to share one of the islands, now, in private.", "objection": "I do not know who in that government could even accept.", "echo": "No such offer is recorded. With the rival leadership split, it is unclear who could have accepted it."},
-        {"key": "D", "force": true, "text": "Strike their fleet first, while it is still far from the islands and we still have the choice.", "objection": "Then every court and every church will say that we began it.", "echo": "Not done. The other side called off its landing without having been attacked."}
+        {"key": "C", "text": "Offer to share one of the islands, now, in private.", "objection": "I do not know who in Meridor's government could even accept.", "echo": "No such offer is recorded. With the rival leadership split, it is unclear who could have accepted it."},
+        {"key": "D", "force": true, "text": "Strike Meridor's fleet first, while it is still far from the islands and we still have the choice.", "objection": "Then every court and every church will say that we began it.", "echo": "Not done. The other side called off its landing without having been attacked."}
       ],
       "then": ""
     }

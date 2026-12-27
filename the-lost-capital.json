@@ -8,38 +8,38 @@
   },
   "question": "Will Velmara and Dravos be at war before the end of this year?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 20.0, 12.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 10.0, 12.0], "recognised": true},
   "stages": [
     {
       "when": "14 March",
-      "brief": "Three days ago one of our border guards shot a soldier of Dravos. He died the same morning. We returned the body. Our officers went to the border bridge to settle the matter with their officers, as usual. Only a post commander came. He said that his government would deal with it.\n\nThe newspapers and radio of Dravos accuse us of provocation. Crowds in its cities are shouting for a march on our country. One of its senators demands that we open relations at once and give up our claim to the old city.",
+      "brief": "Three days ago one of our border guards shot a soldier of Dravos. The soldier died the same morning. We returned the body. Our officers went to the border bridge to settle the matter with their officers, as usual. From their side only a post commander came. He said that his government would deal with it.\n\nThe newspapers and radio of Dravos accuse us of provocation. Crowds in its cities are shouting for a march on our country. One of its senators demands that we open relations at once and give up our claim to the old city.",
       "questions": [
         {"key": "1", "ask": "What happened at the border?", "answer": "It is not clear. Our side and theirs give different accounts, and it may have been an accident. The soldier was wounded early in the morning, and our police took him deeper into our territory."},
-        {"key": "2", "ask": "Do such things usually lead to anything?", "answer": "No. There have been about eighty incidents in eleven years, and seven of our own guards were killed in them. Local officers settled them. This is the first time the capital has taken one over."},
+        {"key": "2", "ask": "Do such things usually lead to anything?", "answer": "No. There have been about eighty incidents in eleven years, and seven of our own guards were killed in them. Local officers settled them. This is the first time the government of Dravos has taken one over."},
         {"key": "3", "ask": "Who would stand by us?", "answer": "Two small neighbours are our partners in diplomacy, but not in war. They consider the quarrel over the city our own affair. A large power to the east supports our claim. It has not promised soldiers."},
         {"key": "4", "ask": "What does Dravos want?", "answer": "For years it has wanted normal relations. To us that would look like accepting the loss of the city. Whether it now wants more than that, we do not know."}
       ],
       "options": [
-        {"key": "A", "text": "Offer a joint investigation and measures to prevent new incidents.", "objection": "We offer to count the bullets, and they are counting regiments. Will they even answer?", "echo": "This was offered the same evening, through envoys in a third country. Dravos confirmed receipt and did not answer."},
-        {"key": "B", "text": "Offer now to discuss diplomatic relations.", "objection": "For eighteen years I have told the nation that we would not. What do I tell it tomorrow?", "echo": "The president was leaning towards this and changed his mind at the last minute. A vaguer offer went out three days later, hours before it was overtaken."},
-        {"key": "C", "force": true, "text": "Refuse to discuss anything and put the army on alert.", "objection": "That is what a guilty man would do, or a brave one. Which will they see?", "echo": "The army was put on alert only later in the week. No mobilisation was ordered."}
+        {"key": "A", "text": "Offer a joint investigation and measures to prevent new incidents.", "objection": "We offer to count the bullets, and Dravos is counting regiments. Will it even answer?", "echo": "This was offered the same evening, through envoys in a third country. Dravos confirmed receipt and did not answer."},
+        {"key": "B", "text": "Offer now to discuss diplomatic relations.", "objection": "For eighteen years I have told the nation that we would not. What do I tell it tomorrow?", "echo": "Velmara's president was leaning towards this and changed his mind at the last minute. A vaguer offer went out three days later, hours before it was overtaken."},
+        {"key": "C", "force": true, "text": "Refuse to discuss anything and put the army on alert.", "objection": "That is what a guilty man would do, or a brave one. Which will Dravos see?", "echo": "The army was put on alert only later in the week. No mobilisation was ordered."}
       ],
-      "then": "Our offer of an investigation went unanswered. Two western powers suggested to Dravos that it settle the matter amicably, but did not press it. On the evening of 17 March our envoy in a third country was handed a note."
+      "then": "Our offer of an investigation went unanswered. Two western powers suggested to Dravos that it settle the matter amicably, but did not press the point. On the evening of 17 March our envoy in a third country was handed a note."
     },
     {
       "when": "Night of 17 March",
       "brief": "The note is an ultimatum. Within 48 hours we must agree to open diplomatic relations, without conditions, and exchange envoys by the end of the month. A reply has been drafted for the President, ready to sign. Silence, a reservation or an added word will count as refusal. In that case Dravos will protect its interests “by its own means”.\n\nThe note does not mention the old city.",
       "questions": [
-        {"key": "1", "ask": "Does refusal mean war?", "answer": "Our envoy asked exactly that. Their envoy did not answer directly, but gave him to understand that it does. He also said that nothing in the note touches our honour or our sovereignty."},
-        {"key": "2", "ask": "Why does it not mention the city?", "answer": "It can be read in two ways. They may want only what they ask for. Or this may be the first of several notes, and the next one will be about the city."},
+        {"key": "1", "ask": "Does refusal mean war?", "answer": "Our envoy asked exactly that. The envoy of Dravos did not answer directly, but gave ours to understand that it does. He also said that nothing in the note touches our honour or our sovereignty."},
+        {"key": "2", "ask": "Why does the note not mention the city?", "answer": "It can be read in two ways. Dravos may want only what it asks for. Or this may be the first of several notes, and the next one will be about the city."},
         {"key": "3", "ask": "Can we still negotiate?", "answer": "The note says that neither its form nor its substance is open to discussion. We have a channel through our envoy in a western capital, and one of the great powers may agree to carry a message."},
-        {"key": "4", "ask": "What are their troops doing?", "answer": "Garrisons near the border are on alert, and some units are moving closer. There are military parades in their cities. The border itself is fairly quiet."}
+        {"key": "4", "ask": "What are the troops of Dravos doing?", "answer": "Its garrisons near the border are on alert, and some units are moving closer. There are military parades in its cities. The border itself is fairly quiet."}
       ],
       "options": [
-        {"key": "A", "text": "Accept the note as written.", "objection": "They have even written my answer for me. Shall I thank them for saving me the ink?", "echo": "This is what was done, a day and a half later."},
-        {"key": "B", "text": "Propose talks, so that the result is an agreement and not an order.", "objection": "It says that one added word is a refusal. You propose to add several.", "echo": "This was tried through two channels. The foreign minister of Dravos turned it down and kept to the note."},
+        {"key": "A", "text": "Accept the note as written.", "objection": "Dravos has even written my answer for me. Shall I thank it for saving me the ink?", "echo": "This is what was done, a day and a half later."},
+        {"key": "B", "text": "Propose talks, so that the result is an agreement and not an order.", "objection": "The note says that one added word is a refusal. You propose to add several.", "echo": "This was tried through two channels. The foreign minister of Dravos turned it down and kept to the note."},
         {"key": "C", "text": "Ask the powers to restrain Dravos.", "objection": "They will be sorry for us. Is there a power that will be more than sorry?", "echo": "This was done the next morning. Nearly all of them advised Velmara to accept."},
-        {"key": "D", "force": true, "text": "Reject it and mobilise.", "objection": "My heart is with you. Tell me what my general will do on the third day.", "echo": "Not done. The army was on alert, but was not mobilised."}
+        {"key": "D", "force": true, "text": "Reject the note and mobilise.", "objection": "My heart is with you. Tell me what my general will do on the third day.", "echo": "Not done. The army was on alert, but was not mobilised."}
       ],
       "then": "We asked the powers for help. One after another, they advised us to accept. The large power to the east told Dravos that it might end their non-aggression pact, but made it clear that it did not want to be drawn into a war. Our proposals for talks were rejected."
     },
@@ -50,12 +50,12 @@
         {"key": "1", "ask": "What does our commander say?", "answer": "That we cannot win a war against Dravos. He is for a peaceful solution. He has not said that the army would refuse to fight."},
         {"key": "2", "ask": "What will the public do if we accept?", "answer": "It will be humiliated. The city is mourned here every year on a fixed day, and the largest association in the country exists to win it back. Governments have fallen for less."},
         {"key": "3", "ask": "Is anyone else watching our borders?", "answer": "Yes. Another large neighbour wants our only port. It advises us to accept. Its aircraft and warships have been seen near the port."},
-        {"key": "4", "ask": "If we accept, will more demands follow?", "answer": "Nobody can promise that they will not. The envoy says that Dravos has asked for nothing more. Many here do not believe him."}
+        {"key": "4", "ask": "If we accept, will more demands follow?", "answer": "Nobody can promise that they will not. The envoy of Dravos says that his country has asked for nothing that touches our honour. Many here do not believe him."}
       ],
       "options": [
         {"key": "A", "text": "Sign the reply exactly as drafted.", "objection": "Then the only thing I decide is the hour.", "echo": "This was done at noon the next day. Parliament met afterwards, for seven minutes, to approve it."},
-        {"key": "B", "text": "Accept, but add that the claim to the city stands.", "objection": "One sentence, for the sake of our children. Would they go to war over one sentence?", "echo": "No reservation was added. Two months later a new constitution again named the old city as the capital."},
-        {"key": "C", "force": true, "text": "Reject it and call up the army.", "objection": "And if the powers are right, and it was only about embassies?", "echo": "Three ministers argued for rejecting the note. The commander's opinion weighed against them."}
+        {"key": "B", "text": "Accept, but add that the claim to the city stands.", "objection": "One sentence, for the sake of our children. Would Dravos go to war over one sentence?", "echo": "No reservation was added. Two months later a new constitution again named the old city as the capital."},
+        {"key": "C", "force": true, "text": "Reject the note and call up the army.", "objection": "And if the powers are right, and it was only about embassies?", "echo": "Three ministers argued for rejecting the note. The commander's opinion weighed against them."}
       ],
       "then": ""
     }
@@ -71,7 +71,7 @@
     ],
     "turning": [
       {"evidence": "documented", "text": "The ultimatum asked only for diplomatic relations and did not require Lithuania to give up its claim to Vilnius."},
-      {"evidence": "documented", "text": "The commander of the army told the cabinet that a military victory was impossible."},
+      {"evidence": "documented", "text": "The commander of the Lithuanian army told the cabinet that a military victory was impossible."},
       {"evidence": "documented", "text": "Nearly every government that Lithuania asked for help advised it to accept."},
       {"evidence": "disputed", "text": "The shooting itself. It has been described as a Lithuanian provocation, a Polish one and an accident."},
       {"evidence": "unknown", "text": "Whether Poland would have attacked after a refusal. Its envoy only implied it."}

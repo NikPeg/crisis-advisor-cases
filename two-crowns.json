@@ -8,13 +8,13 @@
   },
   "question": "Will Averland and Corrin be at war within the next six months?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 5.0, 15.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [6.0, 4.0, 12.0], "recognised": true},
   "stages": [
     {
       "when": "Mid-June",
-      "brief": "Corrin, the smaller kingdom, passed a law giving itself its own representatives abroad. The King refused to sign it. Its ministers resigned, and he refused to accept that too. Its parliament has now voted unanimously that a king who cannot form a government has ceased to reign, and that the union is therefore dissolved.\n\nNo shot has been fired. The King has protested by telegram. Averland's parliament has been called to an extraordinary session, and many in the ruling class say that Corrin must not simply be let go.",
+      "brief": "Corrin, the smaller kingdom, passed a law giving itself its own representatives abroad. The King refused to sign it. Corrin's ministers resigned, and he refused to accept that too. Its parliament has now voted unanimously that a king who cannot form a government has ceased to reign, and that the union is therefore dissolved.\n\nNo shot has been fired. The King has protested by telegram. Averland's parliament has been called to an extraordinary session, and many in the ruling class say that Corrin must not simply be let go.",
       "questions": [
-        {"key": "1", "ask": "Could we bring them back by force?", "answer": "On paper, yes. Our army is several times larger, and a plan for a campaign across the border was drawn up twelve years ago and revised since. But Corrin has spent ten years preparing for this. It has bought coastal warships and torpedo boats and built forts along the border."},
+        {"key": "1", "ask": "Could we bring Corrin back by force?", "answer": "On paper, yes. Our army is several times larger, and a plan for a campaign across the border was drawn up twelve years ago and revised since. But Corrin has spent ten years preparing for this. It has bought coastal warships and torpedo boats and built forts along the border."},
         {"key": "2", "ask": "Would our own soldiers march?", "answer": "Probably most would. It is no longer certain. We now have a conscript army, and socialist soldiers say openly that they will not point their guns at their brothers across the border."},
         {"key": "3", "ask": "What do our workers say?", "answer": "The labour party opposes a war. Its leader has told the King in print to keep his hands off Corrin. The party is organising resistance to any call-up of reserves and threatens a general strike."},
         {"key": "4", "ask": "Is Corrin itself united?", "answer": "Its parliament was. No opposing vote was cast. Whether the whole people think the same has not been tested by any ballot."}
@@ -22,10 +22,10 @@
       "options": [
         {"key": "A", "force": true, "text": "Reject the act and mobilise.", "objection": "I should be sending my subjects to shoot my subjects.", "echo": "Advocates of force existed, and plans did too. The government did not take this road in June."},
         {"key": "B", "text": "Recognise Corrin at once and part as friends.", "objection": "They dismiss me by a vote, and I am to thank them for it?", "echo": "Not done. Averland made recognition conditional and took more than four months over it."},
-        {"key": "C", "text": "Agree to negotiate, but only after a vote of their people.", "objection": "And if they vote as their parliament did, what have I gained but delay?", "echo": "Parliament chose this course. It gave both sides an orderly procedure to follow."},
+        {"key": "C", "text": "Agree to negotiate, but only after a vote of Corrin's people.", "objection": "And if they vote as their parliament did, what have I gained but delay?", "echo": "Averland's parliament chose this course. It gave both sides an orderly procedure to follow."},
         {"key": "D", "text": "Ask the great powers to judge the matter.", "objection": "Then strangers will settle the affairs of my house.", "echo": "The powers were not made judges of the break. Arbitration came into the final agreement as a rule for future disputes."}
       ],
-      "then": "A special committee of parliament reported in late July. Averland would negotiate an end to the union if Corrin's people asked for it, through a newly elected parliament or a referendum. Parliament adopted this unanimously. Corrin called a vote for the middle of August."
+      "then": "A special committee of our parliament reported in late July. Averland would negotiate an end to the union if Corrin's people asked for it, through a newly elected parliament or a referendum. Parliament adopted this unanimously. Corrin called a vote for the middle of August."
     },
     {
       "when": "Late August",
@@ -33,14 +33,14 @@
       "questions": [
         {"key": "1", "ask": "Are the forts a real military problem?", "answer": "The newer ones are, for an army that wants to march in. If there is to be no march, they matter less. Two of the old fortresses matter to Corrin far more as symbols than as defences."},
         {"key": "2", "ask": "Would Corrin fight rather than disarm?", "answer": "Some there would rather fight than be humiliated. In a war they would be outnumbered. We hear of no movement there to restore the union."},
-        {"key": "3", "ask": "Is their military under control?", "answer": "Mostly. One of their admirals is eager to attack our ships at sea before we attack his. His commander in chief is more careful, and the two are quarrelling over who gives the orders."},
+        {"key": "3", "ask": "Is Corrin's military under control?", "answer": "Mostly. One of their admirals is eager to attack our ships at sea before we attack his. His commander in chief is more careful, and the two are quarrelling over who gives the orders."},
         {"key": "4", "ask": "What can we offer in return?", "answer": "A neutral zone on both sides of the border, so that the obligation is shared. And a promise that future disputes go to arbitration."}
       ],
       "options": [
         {"key": "A", "text": "Insist on every fort, old and new.", "objection": "I should like that. Would you pay for it with a war?", "echo": "The demand was the opening position. The final agreement stopped short of it."},
         {"key": "B", "text": "Demand the new forts, spare the historic ones, and share a neutral zone.", "objection": "My officers will say I traded the fortress for a sentiment.", "echo": "This is close to where the talks ended, after more than three weeks and a serious scare."},
         {"key": "C", "text": "Drop the demand about the forts.", "objection": "Then parliament will ask what I brought home at all.", "echo": "Not done. Averland's government needed something to show for its consent."},
-        {"key": "D", "force": true, "text": "Insist, and move troops to the border to give the demand weight.", "objection": "It would make them listen. It would also make them dig.", "echo": "Forces did gather near the border in September, while the talks went on. Corrin answered by calling up its own."}
+        {"key": "D", "force": true, "text": "Insist, and move troops to the border to give the demand weight.", "objection": "It would make Corrin listen. It would also make Corrin dig.", "echo": "Forces did gather near the border in September, while the talks went on. Corrin answered by calling up its own."}
       ],
       "then": "The talks opened on the last day of August. They went badly. In September they were close to breaking down for about four days."
     },
@@ -48,16 +48,16 @@
       "when": "Mid-September",
       "brief": "The talks hang by a thread. Our naval forces have gathered at a port a few miles from the border. Corrin has answered by calling up more than 22,000 men for the frontier and its fleet. The newspapers call the situation grave. The delegates are still in the same town, and the open questions are which forts must go, on what terms, and what will be arbitrated.",
       "questions": [
-        {"key": "1", "ask": "Is their mobilisation a preparation to attack?", "answer": "It looks defensive. It followed our own movements, and the number is small beside our army. But an accident between two armed forces this close would not need anyone's permission."},
+        {"key": "1", "ask": "Is Corrin's mobilisation a preparation to attack?", "answer": "It looks defensive. It followed our own movements, and the number is small beside our army. But an accident between two armed forces this close would not need anyone's permission."},
         {"key": "2", "ask": "What is still in dispute?", "answer": "Details with large meanings. The principle of a neutral zone is not what divides us. The fate of the old fortresses is."},
-        {"key": "3", "ask": "Has anything changed at home?", "answer": "The labour party still opposes war and has not withdrawn its threat of a strike. Those who want firmness are loud. Their newspapers say that the demand about the forts must be met in full."},
+        {"key": "3", "ask": "Has anything changed at home?", "answer": "The labour party still opposes war and has not withdrawn its threat of a strike. Those who want firmness are loud, and their newspapers say that the demand about the forts must be met in full."},
         {"key": "4", "ask": "Has either side set a deadline?", "answer": "No ultimatum has reached us. Neither delegation has gone home for good."}
       ],
       "options": [
-        {"key": "A", "text": "Settle: new forts go, the old ones stay under limits, future disputes go to arbitration.", "objection": "And if they break their word once we have stood down?", "echo": "The agreement took this shape. It also set up a neutral zone on both sides, for an initial ten years."},
-        {"key": "B", "force": true, "text": "Give them an ultimatum.", "objection": "An ultimatum is easy to write. Tell me what I do the day after it expires.", "echo": "No war followed, so there is no test of what an ultimatum would have done."},
-        {"key": "C", "text": "Propose that both sides pull their forces back, then go on talking.", "objection": "If we step back first, will they say that we blinked?", "echo": "The sources read for this case do not record it as a separate step. The forces stood down after the agreement."},
-        {"key": "D", "force": true, "text": "Break off the talks and strike before their call-up is complete.", "objection": "My officers say that every day makes it harder. They do not say what we would do with a conquered kingdom.", "echo": "Not done. Some in Averland had argued for force since June, and the government did not take that road."}
+        {"key": "A", "text": "Settle: new forts go, the old ones stay under limits, future disputes go to arbitration.", "objection": "And if Corrin breaks its word once we have stood down?", "echo": "The agreement took this shape. It also set up a neutral zone on both sides, for an initial ten years."},
+        {"key": "B", "force": true, "text": "Give Corrin an ultimatum.", "objection": "An ultimatum is easy to write. Tell me what I do the day after it expires.", "echo": "No war followed, so there is no test of what an ultimatum would have done."},
+        {"key": "C", "text": "Propose that both sides pull their forces back, then go on talking.", "objection": "If we step back first, will Corrin say that we blinked?", "echo": "The sources read for this case do not record it as a separate step. The forces stood down after the agreement."},
+        {"key": "D", "force": true, "text": "Break off the talks and strike before Corrin's call-up is complete.", "objection": "My officers say that every day makes it harder. They do not say what we would do with a conquered kingdom.", "echo": "Not done. Some in Averland had argued for force since June, and the government did not take that road."}
       ],
       "then": ""
     }
