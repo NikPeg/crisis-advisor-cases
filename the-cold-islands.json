@@ -8,11 +8,11 @@
   },
   "question": "Will Tarvia and Meridor be at war before the middle of next year?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [20.0, 12.0, 45.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 18.0, 45.0], "recognised": true},
   "stages": [
     {
       "when": "Late January",
-      "brief": "Years ago Tarvia and its larger neighbour Meridor agreed to let an international court of arbitration settle who owns the islands. Both signed that the ruling would bind them. Last year the judges gave all of them to Tarvia.\n\nThis week Meridor declared the ruling null. It says direct negotiation is the only peaceful way forward, and it wants the islands divided. Its patrols have started to test your airspace and waters. Meridor is run by a committee of service chiefs, as Tarvia is run by you and yours.",
+      "brief": "Years ago Tarvia and its larger neighbour Meridor agreed to let an international court of arbitration settle who owns the islands. Both signed that the ruling would bind them. Last year the judges gave all of them to Tarvia.\n\nThis week Meridor declared the ruling null. It says direct negotiation is the only peaceful way forward, and it wants the islands divided. Its patrols have started to test our airspace and waters. Meridor is run by a committee of service chiefs, as Tarvia is run by the General and his colleagues.",
       "questions": [
         {"key": "1", "ask": "How strong is our legal case?", "answer": "As strong as such cases get. The judges came from the leading international court, both states chose them, and both accepted in advance that the award would be final. The weakness is enforcement. Nobody is obliged to come and make Meridor obey."},
         {"key": "2", "ask": "If it came to a fight, who has the advantage?", "answer": "Meridor's forces are substantially larger. Ours are thought to be the more professional, and we would be defending mountains, channels and islands we know well. An attacker would have to cross high passes to reach our cities."},
@@ -29,7 +29,7 @@
     },
     {
       "when": "Early November",
-      "brief": "Direct talks are dead. Tarvia is willing to return to a court. Meridor refuses any judge, having lost once already. There is now no agreed way of settling the dispute.\n\nTroop trains and convoys are moving in Meridor. Two new warships are being delivered to its navy this month. On your side, soldiers are taking up positions along the border.",
+      "brief": "Direct talks are dead. Tarvia is willing to return to a court. Meridor refuses any judge, having lost once already. There is now no agreed way of settling the dispute.\n\nTroop trains and convoys are moving in Meridor. Two new warships are being delivered to its navy this month. On our side, soldiers are taking up positions along the border.",
       "questions": [
         {"key": "1", "ask": "Can we see an attack coming?", "answer": "Largely, yes. We follow their fleet and we can see troops gathering near the passes. Surprise is unlikely. What we cannot see is whether the order has been given."},
         {"key": "2", "ask": "Are our own weapons ready?", "answer": "Not all. A batch of modern fighters reached us before the embargo, but they came without armament. We have mined parts of the border and prepared to block some of the passes."},
@@ -41,14 +41,14 @@
         {"key": "B", "text": "Go to the international court alone.", "objection": "They have told us they will not go. Would they wait politely for the summons?", "echo": "Not done at this point. How Meridor would have answered is unknown."},
         {"key": "C", "force": true, "text": "Mobilise openly to show we will fight.", "objection": "If both of us mobilise to show we are serious, who is the first to go home?", "echo": "Tarvia did deploy, alongside diplomacy. The two were not tried separately, so their effects cannot be told apart."}
       ],
-      "then": "Tarvia proposed mediation and Meridor agreed. On 12 December the two foreign ministers met in Meridor's capital and settled on the religious leader. That evening your delegation was reading the documents before signing when the telephone rang. It was Meridor's foreign minister. The president who had approved the choice had just been stripped of the authority to do so."
+      "then": "Tarvia proposed mediation and Meridor agreed. On 12 December the two foreign ministers met in Meridor's capital and settled on the religious leader. That evening our delegation was reading the documents before signing when the telephone rang. It was Meridor's foreign minister. The president who had approved the choice had just been stripped of the authority to do so."
     },
     {
       "when": "Mid-December",
-      "brief": "The mediation has collapsed in a single evening, and not because anyone in the room refused it. Your minister has come home. Meridor's fleet is preparing to go south. Its army stands at the mountain passes and at the plains in the far south. Your troops face them. Your fleet waits in the channels near the islands.",
+      "brief": "The mediation has collapsed in a single evening, and not because anyone in the room refused it. Our minister has come home. Meridor's fleet is preparing to go south. Its army stands at the mountain passes and at the plains in the far south. Our troops face them. Our fleet waits in the channels near the islands.",
       "questions": [
         {"key": "1", "ask": "What would they attack first?", "answer": "Most likely islands in the far south. Whether they would stop there and wait for our reply, or cross the mountains as well, we do not know."},
-        {"key": "2", "ask": "Is anyone in Meridor against this?", "answer": "Someone agreed to mediation a few days ago, and someone overruled him. So the service chiefs are divided. We cannot tell you which way the division is moving."},
+        {"key": "2", "ask": "Is anyone in Meridor against this?", "answer": "Someone agreed to mediation a few days ago, and someone overruled him. So the service chiefs are divided. We cannot tell which way the division is moving."},
         {"key": "3", "ask": "Could the religious leader act without being asked by both?", "answer": "He is new in his office and has sent nobody so far. Most people in both countries belong to his faith. Whether that counts for anything with a committee of officers is another matter."},
         {"key": "4", "ask": "What does our fleet commander intend?", "answer": "He will put to sea to stop a landing. Asked whether he would wait for the first shot, he did not give a clear answer."}
       ],

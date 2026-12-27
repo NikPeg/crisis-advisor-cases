@@ -8,11 +8,11 @@
   },
   "question": "Will Sarela and Ambria be at war before the middle of next year?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [5.0, 3.0, 8.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [3.0, 3.0, 10.0], "recognised": true},
   "stages": [
     {
       "when": "Late October",
-      "brief": "On 16 October more than a hundred sailors from an Ambrian cruiser went ashore in your main port. In the evening a fight broke out near a bar and spread through the streets. Two of the sailors died, and about seventeen were hurt. Your police arrested some of them and some of your own citizens.\n\nAmbria says that its men were unarmed, behaved properly and were attacked by a mob, and that your police joined in. It is astonished that you have not apologised.",
+      "brief": "On 16 October more than a hundred sailors from an Ambrian cruiser went ashore in our main port. In the evening a fight broke out near a bar and spread through the streets. Two of the sailors died, and about seventeen were hurt. Our police arrested some of them and some of our own citizens.\n\nAmbria says that its men were unarmed, behaved properly and were attacked by a mob, and that our police joined in. It is astonished that we have not apologised.",
       "questions": [
         {"key": "1", "ask": "Who started it?", "answer": "Our police say that a sailor spat on the portrait of our greatest naval hero. The Ambrian minister says that one of ours spat in a sailor's face. A judge is hearing witnesses."},
         {"key": "2", "ask": "Why was the crowd so angry?", "answer": "Ambria favoured the side that lost our civil war. It chased a ship that was bringing us weapons. Its minister is still sheltering our enemies in his house."},
@@ -25,11 +25,11 @@
         {"key": "C", "text": "Reject the accusation firmly.", "objection": "My foreign minister has a draft. It is an excellent piece of writing. That is what worries me.", "echo": "The foreign minister did answer sharply, and Ambria's president later called the tone offensive."},
         {"key": "D", "force": true, "text": "Reject the accusation, and put the fleet and the coastal forts on alert.", "objection": "They have more ships than we do. Would they see firmness, or an invitation?", "echo": "Not done, as far as the sources read for this case show."}
       ],
-      "then": "Your foreign minister answered that only your courts could decide, and said it sharply. Ambria's minister was told to stay away from your inauguration as president. The cruiser was ordered home."
+      "then": "Our foreign minister answered that only our courts could decide, and said it sharply. Ambria's minister was told to stay away from the President's inauguration. The cruiser was ordered home."
     },
     {
       "when": "Mid-December",
-      "brief": "Ambria's president has spoken to his Congress. He called the attack savage and unprovoked and your minister's reply offensive. If he gets no satisfaction, he will come back to Congress for “such action as may be necessary”.\n\nYour foreign minister was furious. He cabled your envoy to tell Ambria that its president's statements were wrong, and deliberately so. The envoy thought it wiser not to deliver this. But parliament asked questions, and a newspaper here has printed the whole cable.",
+      "brief": "Ambria's president has spoken to his Congress. He called the attack savage and unprovoked and our minister's reply offensive. If he gets no satisfaction, he will come back to Congress for “such action as may be necessary”.\n\nOur foreign minister was furious. He cabled our envoy to tell Ambria that its president's statements were wrong, and deliberately so. The envoy thought it wiser not to deliver this. But parliament asked questions, and a newspaper here has printed the whole cable.",
       "questions": [
         {"key": "1", "ask": "Does Ambria know about the cable?", "answer": "Yes. Their minister here sent the full text home. So they know what we wrote, and they know that we did not say it to them."},
         {"key": "2", "ask": "What did our court find?", "answer": "That it was a common drunken brawl which got out of hand. We are sending the result to Ambria."},
@@ -42,11 +42,11 @@
         {"key": "C", "text": "Offer to let a third power judge the whole matter.", "objection": "A sensible offer. Will a president who has spoken to his Congress accept a judge?", "echo": "By 19 January the envoy and Ambria's secretary of state seemed close to agreeing on this."},
         {"key": "D", "force": true, "text": "Stand by the cable and prepare for a fight while their ships are still far away.", "objection": "Our coast is long, and one good harbour is enough for them. How much time do we have?", "echo": "Not done, as far as the sources read for this case show."}
       ],
-      "then": "In early January your envoys in three European capitals sent the same warning: unless you apologise soon, Ambria will declare war. You replaced the foreign minister. On 19 January your envoy reported that Ambria's secretary of state was open to arbitration."
+      "then": "In early January our envoys in three European capitals sent the same warning: unless we apologise soon, Ambria will declare war. The President replaced the foreign minister. On 19 January our envoy reported that Ambria's secretary of state was open to arbitration."
     },
     {
       "when": "23 January",
-      "brief": "Ambria's minister has delivered a note. Its president has read the findings of your court and has not changed his mind: it was an attack on Ambria itself, and your authorities failed to protect the men. If the offensive cable is not withdrawn, with a suitable apology, Ambria will break off relations.\n\nFour days ago your envoy thought that the matter was nearly settled.",
+      "brief": "Ambria's minister has delivered a note. Its president has read the findings of our court and has not changed his mind: it was an attack on Ambria itself, and our authorities failed to protect the men. If the offensive cable is not withdrawn, with a suitable apology, Ambria will break off relations.\n\nFour days ago our envoy thought that the matter was nearly settled.",
       "questions": [
         {"key": "1", "ask": "Does breaking off relations mean war?", "answer": "The note does not say so. Our envoys in Europe believe that it does, and their warnings do not stop."},
         {"key": "2", "ask": "Why the change since the 19th?", "answer": "We do not know. Their secretary of state may never have spoken for the president. Or he meant it, and the president overruled him."},
@@ -71,7 +71,7 @@
       "According to Chilean accounts, the warning from Europe also said that the United States would occupy the nitrate fields as compensation."
     ],
     "misjudged": [
-      {"evidence": "documented", "told": "Four days ago your envoy thought that the matter was nearly settled.", "text": "The envoy, Pedro Montt, and Secretary of State Blaine seemed close to agreeing on mediation on 19 January. The ultimatum, drafted by Blaine himself, is dated the 21st. The warnings from Europe, which said the opposite, had not stopped."}
+      {"evidence": "documented", "told": "Four days ago our envoy thought that the matter was nearly settled.", "text": "The envoy, Pedro Montt, and Secretary of State Blaine seemed close to agreeing on mediation on 19 January. The ultimatum, drafted by Blaine himself, is dated the 21st. The warnings from Europe, which said the opposite, had not stopped."}
     ],
     "turning": [
       {"evidence": "documented", "text": "Chile withdrew the cable and apologised within days of the ultimatum."},

@@ -8,15 +8,15 @@
   },
   "question": "Will Averland and Corrin be at war within the next six months?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [10.0, 6.0, 4.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 5.0, 15.0], "recognised": true},
   "stages": [
     {
       "when": "Mid-June",
-      "brief": "Corrin, the smaller kingdom, passed a law giving itself its own representatives abroad. You refused to sign it. Its ministers resigned, and you refused to accept that too. Its parliament has now voted unanimously that a king who cannot form a government has ceased to reign, and that the union is therefore dissolved.\n\nNo shot has been fired. You have protested by telegram. Averland's parliament has been called to an extraordinary session, and many in the ruling class say that Corrin must not simply be let go.",
+      "brief": "Corrin, the smaller kingdom, passed a law giving itself its own representatives abroad. The King refused to sign it. Its ministers resigned, and he refused to accept that too. Its parliament has now voted unanimously that a king who cannot form a government has ceased to reign, and that the union is therefore dissolved.\n\nNo shot has been fired. The King has protested by telegram. Averland's parliament has been called to an extraordinary session, and many in the ruling class say that Corrin must not simply be let go.",
       "questions": [
         {"key": "1", "ask": "Could we bring them back by force?", "answer": "On paper, yes. Our army is several times larger, and a plan for a campaign across the border was drawn up twelve years ago and revised since. But Corrin has spent ten years preparing for this. It has bought coastal warships and torpedo boats and built forts along the border."},
         {"key": "2", "ask": "Would our own soldiers march?", "answer": "Probably most would. It is no longer certain. We now have a conscript army, and socialist soldiers say openly that they will not point their guns at their brothers across the border."},
-        {"key": "3", "ask": "What do our workers say?", "answer": "The labour party opposes a war. Its leader has told you in print to keep your hands off Corrin. The party is organising resistance to any call-up of reserves and threatens a general strike."},
+        {"key": "3", "ask": "What do our workers say?", "answer": "The labour party opposes a war. Its leader has told the King in print to keep his hands off Corrin. The party is organising resistance to any call-up of reserves and threatens a general strike."},
         {"key": "4", "ask": "Is Corrin itself united?", "answer": "Its parliament was. No opposing vote was cast. Whether the whole people think the same has not been tested by any ballot."}
       ],
       "options": [
@@ -29,7 +29,7 @@
     },
     {
       "when": "Late August",
-      "brief": "The vote is in: about two thousand votes for ending the union to every one against. You have a new prime minister. Delegations of four from each side are to meet in a town on your side of the border.\n\nAverland's main demand is that Corrin tear down its border forts, the old ones as well as the new. To your officers they are guns aimed at your country. To Corrin's people the old ones are national monuments.",
+      "brief": "The vote is in: about two thousand votes for ending the union to every one against. We have a new prime minister. Delegations of four from each side are to meet in a town on our side of the border.\n\nAverland's main demand is that Corrin tear down its border forts, the old ones as well as the new. To our officers they are guns aimed at our country. To Corrin's people the old ones are national monuments.",
       "questions": [
         {"key": "1", "ask": "Are the forts a real military problem?", "answer": "The newer ones are, for an army that wants to march in. If there is to be no march, they matter less. Two of the old fortresses matter to Corrin far more as symbols than as defences."},
         {"key": "2", "ask": "Would Corrin fight rather than disarm?", "answer": "Some there would rather fight than be humiliated. In a war they would be outnumbered. We hear of no movement there to restore the union."},
@@ -46,7 +46,7 @@
     },
     {
       "when": "Mid-September",
-      "brief": "The talks hang by a thread. Your naval forces have gathered at a port a few miles from the border. Corrin has answered by calling up more than 22,000 men for the frontier and its fleet. The newspapers call the situation grave. The delegates are still in the same town, and the open questions are which forts must go, on what terms, and what will be arbitrated.",
+      "brief": "The talks hang by a thread. Our naval forces have gathered at a port a few miles from the border. Corrin has answered by calling up more than 22,000 men for the frontier and its fleet. The newspapers call the situation grave. The delegates are still in the same town, and the open questions are which forts must go, on what terms, and what will be arbitrated.",
       "questions": [
         {"key": "1", "ask": "Is their mobilisation a preparation to attack?", "answer": "It looks defensive. It followed our own movements, and the number is small beside our army. But an accident between two armed forces this close would not need anyone's permission."},
         {"key": "2", "ask": "What is still in dispute?", "answer": "Details with large meanings. The principle of a neutral zone is not what divides us. The fate of the old fortresses is."},

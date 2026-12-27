@@ -8,11 +8,11 @@
   },
   "question": "Will Meltane and Ilmar be at war before the end of next spring?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [3.0, 4.0, 8.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [4.0, 4.0, 5.0], "recognised": true},
   "stages": [
     {
       "when": "12 August",
-      "brief": "The envoy of Ilmar has delivered a note. Ilmar regards a large group of islands in a distant ocean as nobody's land, and is taking them under its protection.\n\nYour maps have shown these islands as yours for more than three centuries. But you have never settled them. Two of your transports have just left a colony in the region with a governor on board, to take possession at last. The newspapers have the story, and the streets are filling.",
+      "brief": "The envoy of Ilmar has delivered a note. Ilmar regards a large group of islands in a distant ocean as nobody's land, and is taking them under its protection.\n\nOur maps have shown these islands as ours for more than three centuries. But we have never settled them. Two of our transports have just left a colony in the region with a governor on board, to take possession at last. The newspapers have the story, and the streets are filling.",
       "questions": [
         {"key": "1", "ask": "What have we ever done to hold these islands?", "answer": "Very little. A consul made a claim ten years ago, and one of our cruisers called there this February. The people who live and trade there come from other countries, Ilmar among them."},
         {"key": "2", "ask": "Have we been on bad terms with Ilmar?", "answer": "On the contrary. Relations have been getting warmer for years, and we were discussing a coaling station for its ships. Trade has grown about tenfold in six years."},
@@ -24,11 +24,11 @@
         {"key": "B", "text": "Offer Ilmar free trade in the islands if it recognises that they are ours.", "objection": "I should pay to be recognised as owner of my own house?", "echo": "This was offered within days. In the end the settlement looked much like it."},
         {"key": "C", "force": true, "text": "Order the ships to occupy the main island before Ilmar does.", "objection": "And if they meet a gunboat there, who gives way?", "echo": "The ships were already on their way for that purpose. No order to hurry reached them."}
       ],
-      "then": "You rejected the claim and promised that trade would be free. More than 30,000 people marched in your capital, and there were rallies in some eighty other places. On 23 August Ilmar's chancellor said that he did not mean to override established rights, and suggested arbitration."
+      "then": "We rejected the claim and promised that trade would be free. More than 30,000 people marched in our capital, and there were rallies in some eighty other places. On 23 August Ilmar's chancellor said that he did not mean to override established rights, and suggested arbitration."
     },
     {
       "when": "First days of September",
-      "brief": "News has arrived from the islands. Your two transports were at anchor off the main island, preparing the ceremony. In the evening a gunboat of Ilmar came in, landed men and raised its flag. Your governor raised yours in reply. For a night two flags flew on one beach. Then your senior captain took yours down, protested in writing and avoided a fight.\n\nIn your capital a crowd has attacked Ilmar's embassy and torn down its coat of arms and flag.",
+      "brief": "News has arrived from the islands. Our two transports were at anchor off the main island, preparing the ceremony. In the evening a gunboat of Ilmar came in, landed men and raised its flag. Our governor raised ours in reply. For a night two flags flew on one beach. Then our senior captain took ours down, protested in writing and avoided a fight.\n\nIn our capital a crowd has attacked Ilmar's embassy and torn down its coat of arms and flag.",
       "questions": [
         {"key": "1", "ask": "Was a shot fired?", "answer": "No. The two sides were about equal. The captain judged that a fight would have ruined both. Many here call him a coward."},
         {"key": "2", "ask": "Why raise a flag after offering arbitration?", "answer": "The gunboat probably acted on orders from July, sent before the offer. Or the offer was meant to keep us quiet. We cannot tell from here."},
@@ -41,11 +41,11 @@
         {"key": "C", "text": "Accept arbitration.", "objection": "A judge will ask for proof. Do we have any besides old maps?", "echo": "It was accepted later, once the judge had been named."},
         {"key": "D", "force": true, "text": "Send the fleet to sea.", "objection": "Which one?", "echo": "The fleet gathered at a harbour in the home islands, to guard them and not to attack."}
       ],
-      "then": "You asked Ilmar for an early settlement and gathered the fleet to guard the home islands. In the distant ocean a second gunboat of Ilmar went from island to island, raising its flag."
+      "then": "We asked Ilmar for an early settlement and gathered the fleet to guard the home islands. In the distant ocean a second gunboat of Ilmar went from island to island, raising its flag."
     },
     {
       "when": "29 September",
-      "brief": "Ilmar's chancellor has proposed a judge: the head of the church to which nearly all your subjects belong. Ilmar itself is mostly of another faith, and its government has quarrelled with him for years.\n\nThe flags of Ilmar are still going up. Your newspapers are collecting money for a battleship.",
+      "brief": "Ilmar's chancellor has proposed a judge: the head of the church to which nearly all the King's subjects belong. Ilmar itself is mostly of another faith, and its government has quarrelled with him for years.\n\nThe flags of Ilmar are still going up. Our newspapers are collecting money for a battleship.",
       "questions": [
         {"key": "1", "ask": "Why would he choose a judge who is likely to favour us?", "answer": "Perhaps he wants a way out that does not look like one. Perhaps he wants to repair his relations with the church. Or he is sure of his case, since we have shown no proof of ownership."},
         {"key": "2", "ask": "Would anyone fight on our side?", "answer": "A neighbour of ours has hated Ilmar since it lost a war to it. It might be glad of the chance. It has promised nothing."},

@@ -8,13 +8,13 @@
   },
   "question": "Will Ostavia and Perran be at war within the next twelve months?",
   "outcome": 1,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 15.0, 40.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 30.0, 35.0], "recognised": true},
   "stages": [
     {
       "when": "Late June",
-      "brief": "Water decides everything on the plain. In April one of your aircraft found a large lake that was on none of your maps. On 15 June a detachment of your army reached it, found a small fort of Perran on the shore and drove out the garrison.\n\nYou had ordered the army to avoid any provocation, and you told it to leave the fort at once. The colonel in command of the division has now written to you. He reports that this has been done: his men have moved to the opposite, western shore, and the huts of Perran stand across the water. He asks you to let them stay there, because without the lake they would have no water.\n\nIn a distant capital, your delegates and Perran's are negotiating a pact of non-aggression, with five neutral states as go-betweens.",
+      "brief": "Water decides everything on the plain. In April one of our aircraft found a large lake that was on none of our maps. On 15 June a detachment of our army reached it, found a small fort of Perran on the shore and drove out the garrison.\n\nThe President had ordered the army to avoid any provocation, and he told it to leave the fort at once. The colonel in command of the division has now written to the President. He reports that this has been done: his men have moved to the opposite, western shore, and the huts of Perran stand across the water. He asks the President to let them stay there, because without the lake they would have no water.\n\nIn a distant capital, our delegates and Perran's are negotiating a pact of non-aggression, with five neutral states as go-betweens.",
       "questions": [
-        {"key": "1", "ask": "Did the army disobey me?", "answer": "Yes, when it took the fort. The general staff says that the matter has been put right and that the men are now on the other shore. You asked for the officer's own reports and have received only parts of them."},
+        {"key": "1", "ask": "Did the army disobey me?", "answer": "Yes, when it took the fort. The general staff says that the matter has been put right and that the men are now on the other shore. The President asked for the officer's own reports and has received only parts of them."},
         {"key": "2", "ask": "Why was the army in such a hurry?", "answer": "The neutrals have suggested that the pact should start from the land each side holds on the day it is signed. The army wants to hold as much as it can by then."},
         {"key": "3", "ask": "Have we been this close to war before?", "answer": "Four years ago each side took a fort from the other, and our aircraft dropped bombs. The neutrals talked both of us down, and things went back to where they had been."},
         {"key": "4", "ask": "Who is stronger?", "answer": "We have more than twice their people, a larger army and better weapons. But our soldiers live in the high mountains and need about two weeks to get there, on bad roads. Theirs come most of the way by river and rail."}
@@ -25,11 +25,11 @@
         {"key": "C", "text": "Ask the neutrals to investigate, and stay at the table.", "objection": "I would be inviting strangers to find out that my army does not obey me.", "echo": "Perran asked for an investigation. Ostavia refused one in August."},
         {"key": "D", "force": true, "text": "Send reinforcements to the plain now, just in case.", "objection": "If I send them, will I be able to call them back?", "echo": "Large reinforcements started to move only in August, and slowly."}
       ],
-      "then": "Your army kept the lake. In the middle of July Perran's troops came back and took it. Things were again as they had been before June. But the news caused an uproar in your capital."
+      "then": "Our army kept the lake. In the middle of July Perran's troops came back and took it. Things were again as they had been before June. But the news caused an uproar in our capital."
     },
     {
       "when": "22 July",
-      "brief": "Your soldiers have been thrown out of the lake camp, and the crowds want an answer. The economy is in ruins, and your government is weak. The plain is the one subject on which the whole country agrees with you.\n\nThe talks about a pact are still open. The army proposes to punish Perran by taking three of its forts further south.",
+      "brief": "Our soldiers have been thrown out of the lake camp, and the crowds want an answer. The economy is in ruins, and our government is weak. The plain is the one subject on which the whole country agrees with the President.\n\nThe talks about a pact are still open. The army proposes to punish Perran by taking three of its forts further south.",
       "questions": [
         {"key": "1", "ask": "Can the army take the three forts?", "answer": "Almost certainly. They are small and lightly held. The general staff has said less about how it would keep them supplied."},
         {"key": "2", "ask": "What would Perran do then?", "answer": "Last time it took one of our forts, and we took one of theirs. After that both sides listened to the neutrals. Its government says that it wants peace. It has also been buying arms for years, as we have."},
@@ -42,11 +42,11 @@
         {"key": "C", "text": "Demand an inquiry and compensation through the neutrals.", "objection": "They will begin by asking who took the first fort.", "echo": "Not done. It was Perran that demanded an inquiry."},
         {"key": "D", "force": true, "text": "Mobilise the whole army before doing anything else.", "objection": "That is slow, costly and impossible to hide.", "echo": "Not done. The forts were attacked first. Full mobilisation came months later."}
       ],
-      "then": "You recalled your delegates from the talks. By 31 July your troops had taken all three forts. Perran demanded them back. You answered that they belonged to a “disputed zone”. In August Perran began to mobilise."
+      "then": "The President recalled our delegates from the talks. By 31 July our troops had taken all three forts. Perran demanded them back. We answered that they belonged to a “disputed zone”. In August Perran began to mobilise."
     },
     {
       "when": "30 August",
-      "brief": "The neutrals have proposed an unconditional truce of sixty days. Your troops are holding the three forts. Six thousand more are on the way to the plain, but the roads are bad.\n\nPerran is gathering troops at a base near the end of its railway. Today your chief of staff sent you a memorandum. He complains that there is no plan of operations, and he wants permission to take two more forts.",
+      "brief": "The neutrals have proposed an unconditional truce of sixty days. Our troops are holding the three forts. Six thousand more are on the way to the plain, but the roads are bad.\n\nPerran is gathering troops at a base near the end of its railway. Today the chief of staff sent the President a memorandum. He complains that there is no plan of operations, and he wants permission to take two more forts.",
       "questions": [
         {"key": "1", "ask": "How many men has Perran called up?", "answer": "We do not know. It is thousands, and more than we had expected. Its army was tiny in June. Our airmen report movement on the roads."},
         {"key": "2", "ask": "Could it attack before our reinforcements arrive?", "answer": "It could. Our numbers will tell in two or three months. That may make Perran careful, or it may make it hurry."},
@@ -72,8 +72,8 @@
     ],
     "misjudged": [
       {"evidence": "documented", "told": "He reports that this has been done: his men have moved to the opposite, western shore, and the huts of Perran stand across the water.", "text": "This was false. The fort had been destroyed, and the new Bolivian camp stood about 600 metres from its ruins, not on the western shore. The general staff had written the report itself and sent it to Colonel Enrique Peñaranda to sign as his own. He knew from a sketch that it was wrong. Years after the war he said that his superiors had put him under suffocating moral pressure. Salamanca accepted the report and hoped that the lake could become a natural border."},
-      {"evidence": "documented", "told": "You asked for the officer's own reports and have received only parts of them.", "text": "The complete papers reached the president on 10 August, after the three forts had been taken. The officer had not simply gone ahead on his own: the general staff had sent word that he should occupy the lake by the end of the month."},
-      {"evidence": "disputed", "told": "In April one of your aircraft found a large lake that was on none of your maps.", "text": "The officer in the aircraft said later that he had reported a fort on the shore at once. One historian writes that the general staff's map left it out and marked “savage encampments” instead. Others suspect that the officer made up his report afterwards to protect himself, because the original was never found."},
+      {"evidence": "documented", "told": "The President asked for the officer's own reports and has received only parts of them.", "text": "The complete papers reached the president on 10 August, after the three forts had been taken. The officer had not simply gone ahead on his own: the general staff had sent word that he should occupy the lake by the end of the month."},
+      {"evidence": "disputed", "told": "In April one of our aircraft found a large lake that was on none of our maps.", "text": "The officer in the aircraft said later that he had reported a fort on the shore at once. One historian writes that the general staff's map left it out and marked “savage encampments” instead. Others suspect that the officer made up his report afterwards to protect himself, because the original was never found."},
       {"evidence": "documented", "text": "The enemy was underestimated after the war had begun as well. On 10 September an officer near Boquerón reported several thousand Paraguayans. His colonel told him that he was seeing visions, and that there were no more than about a thousand. The colonel changed his mind a few days later."}
     ],
     "turning": [

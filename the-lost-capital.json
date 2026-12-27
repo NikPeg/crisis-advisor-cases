@@ -8,11 +8,11 @@
   },
   "question": "Will Velmara and Dravos be at war before the end of this year?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [10.0, 35.0, 35.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 20.0, 12.0], "recognised": true},
   "stages": [
     {
       "when": "14 March",
-      "brief": "Three days ago one of your border guards shot a soldier of Dravos. He died the same morning. You returned the body. Your officers went to the border bridge to settle the matter with their officers, as usual. Only a post commander came. He said that his government would deal with it.\n\nThe newspapers and radio of Dravos accuse you of provocation. Crowds in its cities are shouting for a march on your country. One of its senators demands that you open relations at once and give up your claim to the old city.",
+      "brief": "Three days ago one of our border guards shot a soldier of Dravos. He died the same morning. We returned the body. Our officers went to the border bridge to settle the matter with their officers, as usual. Only a post commander came. He said that his government would deal with it.\n\nThe newspapers and radio of Dravos accuse us of provocation. Crowds in its cities are shouting for a march on our country. One of its senators demands that we open relations at once and give up our claim to the old city.",
       "questions": [
         {"key": "1", "ask": "What happened at the border?", "answer": "It is not clear. Our side and theirs give different accounts, and it may have been an accident. The soldier was wounded early in the morning, and our police took him deeper into our territory."},
         {"key": "2", "ask": "Do such things usually lead to anything?", "answer": "No. There have been about eighty incidents in eleven years, and seven of our own guards were killed in them. Local officers settled them. This is the first time the capital has taken one over."},
@@ -24,11 +24,11 @@
         {"key": "B", "text": "Offer now to discuss diplomatic relations.", "objection": "For eighteen years I have told the nation that we would not. What do I tell it tomorrow?", "echo": "The president was leaning towards this and changed his mind at the last minute. A vaguer offer went out three days later, hours before it was overtaken."},
         {"key": "C", "force": true, "text": "Refuse to discuss anything and put the army on alert.", "objection": "That is what a guilty man would do, or a brave one. Which will they see?", "echo": "The army was put on alert only later in the week. No mobilisation was ordered."}
       ],
-      "then": "Your offer of an investigation went unanswered. Two western powers suggested to Dravos that it settle the matter amicably, but did not press it. On the evening of 17 March your envoy in a third country was handed a note."
+      "then": "Our offer of an investigation went unanswered. Two western powers suggested to Dravos that it settle the matter amicably, but did not press it. On the evening of 17 March our envoy in a third country was handed a note."
     },
     {
       "when": "Night of 17 March",
-      "brief": "The note is an ultimatum. Within 48 hours you must agree to open diplomatic relations, without conditions, and exchange envoys by the end of the month. A reply has been drafted for you, ready to sign. Silence, a reservation or an added word will count as refusal. In that case Dravos will protect its interests “by its own means”.\n\nThe note does not mention the old city.",
+      "brief": "The note is an ultimatum. Within 48 hours we must agree to open diplomatic relations, without conditions, and exchange envoys by the end of the month. A reply has been drafted for the President, ready to sign. Silence, a reservation or an added word will count as refusal. In that case Dravos will protect its interests “by its own means”.\n\nThe note does not mention the old city.",
       "questions": [
         {"key": "1", "ask": "Does refusal mean war?", "answer": "Our envoy asked exactly that. Their envoy did not answer directly, but gave him to understand that it does. He also said that nothing in the note touches our honour or our sovereignty."},
         {"key": "2", "ask": "Why does it not mention the city?", "answer": "It can be read in two ways. They may want only what they ask for. Or this may be the first of several notes, and the next one will be about the city."},
@@ -41,11 +41,11 @@
         {"key": "C", "text": "Ask the powers to restrain Dravos.", "objection": "They will be sorry for us. Is there a power that will be more than sorry?", "echo": "This was done the next morning. Nearly all of them advised Velmara to accept."},
         {"key": "D", "force": true, "text": "Reject it and mobilise.", "objection": "My heart is with you. Tell me what my general will do on the third day.", "echo": "Not done. The army was on alert, but was not mobilised."}
       ],
-      "then": "You asked the powers for help. One after another, they advised you to accept. The large power to the east told Dravos that it might end their non-aggression pact, but made it clear that it did not want to be drawn into a war. Your proposals for talks were rejected."
+      "then": "We asked the powers for help. One after another, they advised us to accept. The large power to the east told Dravos that it might end their non-aggression pact, but made it clear that it did not want to be drawn into a war. Our proposals for talks were rejected."
     },
     {
       "when": "Night of 18 March",
-      "brief": "The cabinet is in session. The deadline is tomorrow evening. Your foreign minister wants to accept and blames the government for putting this off for years. The acting prime minister and two other ministers want to reject the note. Nine patriotic organisations have sent you appeals to refuse, and most of the public agrees with them.\n\nThe marshal who commands the army of Dravos has arrived in the old city. Large crowds are marching to greet him.",
+      "brief": "The cabinet is in session. The deadline is tomorrow evening. Our foreign minister wants to accept and blames the government for putting this off for years. The acting prime minister and two other ministers want to reject the note. Nine patriotic organisations have sent the President appeals to refuse, and most of the public agrees with them.\n\nThe marshal who commands the army of Dravos has arrived in the old city. Large crowds are marching to greet him.",
       "questions": [
         {"key": "1", "ask": "What does our commander say?", "answer": "That we cannot win a war against Dravos. He is for a peaceful solution. He has not said that the army would refuse to fight."},
         {"key": "2", "ask": "What will the public do if we accept?", "answer": "It will be humiliated. The city is mourned here every year on a fixed day, and the largest association in the country exists to win it back. Governments have fallen for less."},

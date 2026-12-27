@@ -8,11 +8,11 @@
   },
   "question": "Will Rodania be at war with any of its former allies before the end of this year?",
   "outcome": 1,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [40.0, 85.0, 65.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [30.0, 60.0, 40.0], "recognised": true},
   "stages": [
     {
       "when": "1 June",
-      "brief": "The peace with the beaten empire was signed two days ago. The victors were already quarrelling before it was signed. Before the war, Rodania and its ally Karvia secretly agreed how to divide a central province. Most of it was to be yours, and a smaller zone was left for a friendly emperor to judge.\n\nIn the war Karvia occupied much of your share, and it will not leave. It says that the great powers took away its gains elsewhere, so the old bargain no longer holds. To the south another ally, Lumenia, holds a great port that you also wanted.",
+      "brief": "The peace with the beaten empire was signed two days ago. The victors were already quarrelling before it was signed. Before the war, Rodania and its ally Karvia secretly agreed how to divide a central province. Most of it was to be ours, and a smaller zone was left for a friendly emperor to judge.\n\nIn the war Karvia occupied much of our share, and it will not leave. It says that the great powers took away its gains elsewhere, so the old bargain no longer holds. To the south another ally, Lumenia, holds a great port that we also wanted.",
       "questions": [
         {"key": "1", "ask": "Is the law on our side?", "answer": "Against Karvia, yes. The map was signed. With Lumenia we never agreed a border before the war, so there is no map to show."},
         {"key": "2", "ask": "Can we trust the emperor who is to judge?", "answer": "He protects both us and Karvia, and he wants neither of us to break the league. But last month his government settled another dispute by making us give a fortress to our northern neighbour. Many here stopped trusting him that day."},
@@ -25,11 +25,11 @@
         {"key": "C", "force": true, "text": "Prepare to take what was promised by force.", "objection": "At last. How long would it take?", "echo": "A plan was drafted on the last day of May. It was never formally approved, and most commanders did not know it."},
         {"key": "D", "text": "Accept the present lines and keep the league alive.", "objection": "Then why did my soldiers die?", "echo": "Not done. The peace signed in August left Rodania with less land than it held behind these lines."}
       ],
-      "then": "Your prime minister, who had looked for a compromise with Lumenia, left office. A new one took over who trusts the emperor. On 8 June the emperor sent the same personal message to you and to the king of Karvia, offering to judge the dispute."
+      "then": "Our prime minister, who had looked for a compromise with Lumenia, left office. A new one took over who trusts the emperor. On 8 June the emperor sent the same personal message to our king and to the king of Karvia, offering to judge the dispute."
     },
     {
       "when": "Mid-June",
-      "brief": "Your government's answer to the emperor carried many conditions. His foreign minister has lost patience. He told your prime minister to expect nothing more from him and to forget the agreements of the last eleven years.\n\nYou have now learned that Karvia and Lumenia have signed an alliance against you. They propose that all three of you reduce your armies by a quarter as a first step. Your commander wants a decision from the government: fight, or send the army home.",
+      "brief": "Our government's answer to the emperor carried many conditions. His foreign minister has lost patience. He told our prime minister to expect nothing more from him and to forget the agreements of the last eleven years.\n\nWe have now learned that Karvia and Lumenia have signed an alliance against us. They propose that all three of us reduce our armies by a quarter as a first step. Our commander wants a decision from the government: fight, or send the army home.",
       "questions": [
         {"key": "1", "ask": "Is the proposal to reduce the armies honest?", "answer": "It might be. It would also cost us the most, since our army is the largest. It is the only proposal on the table that lowers the danger for everyone."},
         {"key": "2", "ask": "What does the general staff think?", "answer": "It is split. The commander believes that a quick blow would settle everything before others can react. The chief of staff opposes a new war, and thinks that the plan spreads us too thin."},
@@ -42,11 +42,11 @@
         {"key": "C", "text": "Buy off the northern neighbour, then face the other two.", "objection": "Another piece of my land, so that he will watch politely?", "echo": "No timely deal was made. The northern neighbour invaded in July, almost without resistance."},
         {"key": "D", "force": true, "text": "Give the commander permission to strike.", "objection": "You are the first civilian this week to say so. What if it is not quick?", "echo": "Permission came at the end of the month, for something smaller and vaguer than the commander's plan."}
       ],
-      "then": "Rodania rejected the reduction. Shooting between patrols became more frequent. Your commander gave the government ten days to choose between war and demobilisation."
+      "then": "Rodania rejected the reduction. Shooting between patrols became more frequent. Our commander gave the government ten days to choose between war and demobilisation."
     },
     {
       "when": "28 June",
-      "brief": "The ten days are over. The government has not decided. Its prime minister still expects the emperor to give a verdict.\n\nToday the northern neighbour warned you officially that it will not stay neutral in a new war. Yesterday a fourth kingdom said that it would side with Karvia. Your army stands ready, facing Karvia and Lumenia along hundreds of kilometres.",
+      "brief": "The ten days are over. The government has not decided. Its prime minister still expects the emperor to give a verdict.\n\nToday the northern neighbour warned us officially that it will not stay neutral in a new war. Yesterday a fourth kingdom said that it would side with Karvia. Our army stands ready, facing Karvia and Lumenia along hundreds of kilometres.",
       "questions": [
         {"key": "1", "ask": "Could a limited blow bring them to the table?", "answer": "The commander speaks of a demonstration, to raise morale, hurry the emperor and seize some ground before the powers intervene. The other side has an alliance and has had weeks to prepare. It will not know that the blow is meant to be limited."},
         {"key": "2", "ask": "Does the prime minister know what the army intends?", "answer": "He knows that the army is impatient. If orders are being prepared, he has not been told."},
@@ -67,7 +67,7 @@
     "ending": "On the night of 29 June 1913 Bulgarian troops attacked Serbian and Greek positions without the approval of their own government. Ministers ordered a halt on 1 July, but the allies counterattacked. Romania marched on Sofia, and the Ottomans retook Adrianople. By August Bulgaria had lost most of what it had fought for.",
     "who": {"Rodania": "Bulgaria", "Karvia": "Serbia", "Lumenia": "Greece", "King Oswin": "Ferdinand I", "the friendly emperor": "Nicholas II of Russia", "the northern neighbour": "Romania", "the fourth kingdom": "Montenegro", "the commander": "General Mihail Savov", "the prime ministers": "Ivan Geshov, then Stoyan Danev"},
     "hidden": [
-      "Serbia and Greece had signed their alliance on 1 June, the day of your first briefing.",
+      "Serbia and Greece had signed their alliance on 1 June, the day of the first briefing.",
       "The prime minister had not approved the attack, and appealed for the fighting to stop once he learned of it."
     ],
     "misjudged": [

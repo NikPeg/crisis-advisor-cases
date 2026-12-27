@@ -8,11 +8,11 @@
   },
   "question": "Will Ardeth and the empire of Morvane be at war before the end of next year?",
   "outcome": 1,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [25.0, 85.0, 55.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [22.0, 55.0, 35.0], "recognised": true},
   "stages": [
     {
       "when": "30 August",
-      "brief": "Downriver lies Lindow, a small republic like yours, whose government is your friend. A rebel general has been fighting it for more than a year, with quiet help from one of the giants.\n\nNow the other giant, the empire of Morvane, has sent a fleet and an ultimatum. It demands that Lindow pay for harm done to imperial subjects, or its army will act. Lindow has asked you for help. Earlier this summer you offered to mediate, and Morvane declined.",
+      "brief": "Downriver lies Lindow, a small republic like ours, whose government is our friend. A rebel general has been fighting it for more than a year, with quiet help from one of the giants.\n\nNow the other giant, the empire of Morvane, has sent a fleet and an ultimatum. It demands that Lindow pay for harm done to imperial subjects, or its army will act. Lindow has asked us for help. Earlier this summer we offered to mediate, and Morvane declined.",
       "questions": [
         {"key": "1", "ask": "Why does Lindow matter to us?", "answer": "If the giants can choose the government of one small state, they can do it to two. And our trade goes past its ports."},
         {"key": "2", "ask": "How strong is our army?", "answer": "Strong for our size. Tens of thousands are under arms, and more have been drafted since February. Much of the equipment is old: smooth-bore muskets and poor guns. Few of the officers have been trained."},
@@ -20,16 +20,16 @@
         {"key": "4", "ask": "Are the two giants acting together?", "answer": "They have always been rivals. This summer they signed an agreement to help each other in this crisis. We do not know how far it goes."}
       ],
       "options": [
-        {"key": "A", "text": "Warn Morvane formally that you will not accept an occupation of Lindow.", "objection": "I like it. But a warning is a promise. Do I mean to keep it?", "echo": "This was done that day, in a solemn note. A second one followed within days."},
+        {"key": "A", "text": "Warn Morvane formally that we will not accept an occupation of Lindow.", "objection": "I like it. But a warning is a promise. Do I mean to keep it?", "echo": "This was done that day, in a solemn note. A second one followed within days."},
         {"key": "B", "text": "Offer to mediate once more, this time together with others.", "objection": "They sent my first offer back like an unpaid bill.", "echo": "Not done, as far as the sources read for this case show."},
         {"key": "C", "text": "Stay out of it and strengthen the river forts.", "objection": "And when they have finished with Lindow, who will stay out of it for me?", "echo": "Not done. Ardeth had been preparing its army since the year before."},
         {"key": "D", "force": true, "text": "Send the army to Lindow now, before Morvane's troops arrive.", "objection": "That is what a protector does. But the road there runs through another country.", "echo": "Not done. When a request to cross the other giant's land was made the next January, it was refused."}
       ],
-      "then": "You sent a protest: any occupation of Lindow would upset the balance on which your own safety rests. Morvane replied that it would never abandon its duty to protect its subjects. You wrote again that you would be under the painful necessity of making your protest effective."
+      "then": "We sent a protest: any occupation of Lindow would upset the balance on which our own safety rests. Morvane replied that it would never abandon its duty to protect its subjects. We wrote again that we would be under the painful necessity of making our protest effective."
     },
     {
       "when": "Late October",
-      "brief": "It has happened. On 12 October a brigade of Morvane crossed into Lindow. It is helping the rebels, and the imperial fleet lies off its ports.\n\nYou warned Morvane twice. Its diplomats still seem to think that you were only writing letters. Its minister is living quietly in your capital, and its steamers still pass your forts on their way to one of its inland provinces.",
+      "brief": "It has happened. On 12 October a brigade of Morvane crossed into Lindow. It is helping the rebels, and the imperial fleet lies off its ports.\n\nWe warned Morvane twice. Its diplomats still seem to think that we were only writing letters. Its minister is living quietly in our capital, and its steamers still pass our forts on their way to one of its inland provinces.",
       "questions": [
         {"key": "1", "ask": "Can we reach Lindow with an army?", "answer": "Not without crossing the land of the other giant. It says that it is neutral. It is unlikely to let us through."},
         {"key": "2", "ask": "Can we hurt Morvane anywhere else?", "answer": "Its inland province can hardly be reached except by our river. It is lightly defended. But it is a long way from Lindow, and taking it would save nobody there."},
@@ -42,11 +42,11 @@
         {"key": "C", "text": "Do nothing, and let the notes be forgotten.", "objection": "Then no one will ever read a note of mine again.", "echo": "That is how it looked for a month. Morvane took the silence for the answer."},
         {"key": "D", "text": "Send Lindow arms and money in secret.", "objection": "A gun arrives without its regiment. They asked for the regiment.", "echo": "The sources read for this case do not describe such help. Lindow's government fell four months later."}
       ],
-      "then": "For four weeks you did nothing that the world could see. Diplomatic relations with Morvane continued. Its troops went on with their campaign in Lindow."
+      "then": "For four weeks we did nothing that the world could see. Diplomatic relations with Morvane continued. Its troops went on with their campaign in Lindow."
     },
     {
       "when": "11 November",
-      "brief": "An imperial steamer has stopped at your capital for coal. This is a regular run, and its papers are in order. On board is the new governor of the inland province. It left a few hours ago and is going up your river.\n\nYour fastest warship has steam up. It could catch the steamer by tomorrow. You have been walking up and down all day.",
+      "brief": "An imperial steamer has stopped at our capital for coal. This is a regular run, and its papers are in order. On board is the new governor of the inland province. It left a few hours ago and is going up our river.\n\nOur fastest warship has steam up. It could catch the steamer by tomorrow. The General has been walking up and down all day.",
       "questions": [
         {"key": "1", "ask": "What is the steamer carrying?", "answer": "The new governor and, as far as we know, the usual cargo. We have not searched it."},
         {"key": "2", "ask": "If we let it go, what do we lose?", "answer": "Perhaps nothing. The province gets a new governor, and we keep the peace for another month. Or it gets a man who has come to organise its defence."},

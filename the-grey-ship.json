@@ -8,11 +8,11 @@
   },
   "question": "Will Sorrel and Ventara be at war within the next three months?",
   "outcome": 0,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 15.0, 30.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [8.0, 12.0, 20.0], "recognised": true},
   "stages": [
     {
       "when": "Day 3",
-      "brief": "Two days ago one of your corvettes sailed into the disputed part of the gulf. A Ventaran patrol boat ordered it out. Your captain answered that he was in his own waters and ordered the patrol boat out.\n\nYour corvette is still there. Ventara has sent two missile frigates. Last night one of its patrol boats cut across your ship's bow, which sailors treat as a hostile act. Admirals on both sides are asking each other by radio to leave.",
+      "brief": "Two days ago one of our corvettes sailed into the disputed part of the gulf. A Ventaran patrol boat ordered it out. Our captain answered that he was in his own waters and ordered the patrol boat out.\n\nOur corvette is still there. Ventara has sent two missile frigates. Last night one of its patrol boats cut across our ship's bow, which sailors treat as a hostile act. Admirals on both sides are asking each other by radio to leave.",
       "questions": [
         {"key": "1", "ask": "Has this border ever been close to settled?", "answer": "Twice there was hope. Talks that began eighteen years ago ended without result. Later a president of ours proposed a compromise, and it died for lack of political support in Ventara."},
         {"key": "2", "ask": "What does leaving mean, legally?", "answer": "Nothing final. Neither side has accepted the other's line. The navy's fear is about habit: if we always leave when told to, the water becomes theirs in practice."},
@@ -23,17 +23,17 @@
         {"key": "A", "force": true, "text": "Keep a ship there and rotate it, without escalating.", "objection": "They count ships. A second one coming to relieve the first looks like two.", "echo": "This is what was done, and the arrival of the relief ship was read as reinforcement."},
         {"key": "B", "text": "Withdraw now and protest on paper.", "objection": "Then every fisherman will know whose gulf it is.", "echo": "The ships did leave, a week later and under far more pressure."},
         {"key": "C", "text": "Ask the regional organisation of states to step in.", "objection": "Once I call for help, I have admitted that I need it.", "echo": "Its secretary general did become the way out. His appeal gave the president something to agree to."},
-        {"key": "D", "force": true, "text": "Send the second ship now, armed, and announce that you will defend both.", "objection": "Then nobody can say that it was a misunderstanding. Do I want to give that up?", "echo": "The second ship was loaded with missiles and sent some days later, as a relief. No such announcement was made."}
+        {"key": "D", "force": true, "text": "Send the second ship now, armed, and announce that we will defend both.", "objection": "Then nobody can say that it was a misunderstanding. Do I want to give that up?", "echo": "The second ship was loaded with missiles and sent some days later, as a relief. No such announcement was made."}
       ],
       "then": "The corvette stayed. A second one was ordered to load missiles and prepare to take over."
     },
     {
       "when": "Day 5",
-      "brief": "Ventaran jet fighters have flown low over your corvette. Its guns were not manned at the time. Four missile frigates and two submarines are now in the gulf on their side. This is the largest mobilisation Ventara has ever carried out.\n\nThis morning one of its frigates hunted your submarine with sonar until the submarine reached your own waters. Ventaran fighters chased your jets back to the border. Troops and armour are starting to move on land.",
+      "brief": "Ventaran jet fighters have flown low over our corvette. Its guns were not manned at the time. Four missile frigates and two submarines are now in the gulf on their side. This is the largest mobilisation Ventara has ever carried out.\n\nThis morning one of its frigates hunted our submarine with sonar until the submarine reached our own waters. Ventaran fighters chased our jets back to the border. Troops and armour are starting to move on land.",
       "questions": [
         {"key": "1", "ask": "Did they try to sink the submarine?", "answer": "They followed it closely and could have attacked. They stopped at the edge of our waters. Either their orders forbade it or they never had a clear shot. We do not know which."},
         {"key": "2", "ask": "What do our planners think now?", "answer": "The staff ranks the foreign wars we might have to fight. A few days ago Ventara was third on that list. Now it is first."},
-        {"key": "3", "ask": "How long can the corvette stay?", "answer": "Not much longer without fuel and supplies. In two days it must be relieved or come home. That gives you a decision whether you want one or not."},
+        {"key": "3", "ask": "How long can the corvette stay?", "answer": "Not much longer without fuel and supplies. In two days it must be relieved or come home. That gives the President a decision, wanted or not."},
         {"key": "4", "ask": "Is anyone offering to mediate?", "answer": "The secretary general of the regional organisation is concerned, and so is the president of a large country further south. Neither has a proposal that both sides have accepted."}
       ],
       "options": [
@@ -46,11 +46,11 @@
     },
     {
       "when": "Day 9, evening",
-      "brief": "Your second corvette is in the gulf with a helicopter overhead and a frigate's fire-control radar on it. Another Ventaran missile boat has arrived, fully armed. Heavy tanks are on the road to the border.\n\nVentara's president has spent the afternoon with former presidents, ministers and party leaders. The secretary general of the regional organisation and the president of a large southern country are urging both sides to step back.",
+      "brief": "Our second corvette is in the gulf with a helicopter overhead and a frigate's fire-control radar on it. Another Ventaran missile boat has arrived, fully armed. Heavy tanks are on the road to the border.\n\nVentara's president has spent the afternoon with former presidents, ministers and party leaders. The secretary general of the regional organisation and the president of a large southern country are urging both sides to step back.",
       "questions": [
         {"key": "1", "ask": "What was decided at that meeting in Ventara?", "answer": "We do not know. A government that gathers the opposition in one room usually has something serious to share. It could be a compromise or it could be the opposite."},
         {"key": "2", "ask": "If shooting starts, can we win at sea?", "answer": "Not there. We would probably lose the ship and its crew on the first night. After that, the question would be how to stop."},
-        {"key": "3", "ask": "Would the public accept a withdrawal?", "answer": "Many would be angry. It would help that respected outsiders have asked for it. You could say that you answered them and not the frigates."},
+        {"key": "3", "ask": "Would the public accept a withdrawal?", "answer": "Many would be angry. It would help that respected outsiders have asked for it. We could say that we answered them and not the frigates."},
         {"key": "4", "ask": "Can our captain fire on his own judgment?", "answer": "He has the right to defend his ship. With a fire-control radar on him, he may have seconds to decide whether he is under attack."}
       ],
       "options": [
