@@ -69,6 +69,9 @@
       "The Brazilian government probably took the Paraguayan warnings for mere diplomacy.",
       "The Argentine governor on whom López counted never joined him."
     ],
+    "misjudged": [
+      {"evidence": "documented", "text": "What reached the ruler later in the war. George Thompson, a British engineer who served López, wrote that he grew angry when his spies reported something unwelcome, and that they soon learned to tell him what would please him. Thompson came to be a harsh critic of López. No source read for this case says whether the reports of 1864 were bent in the same way."}
+    ],
     "turning": [
       {"evidence": "documented", "text": "Paraguay warned Brazil in writing twice before Brazilian troops entered Uruguay."},
       {"evidence": "documented", "text": "Paraguay seized the ship and then invaded a province far from Uruguay."},
@@ -77,12 +80,13 @@
       {"evidence": "unknown", "text": "Whether Brazil would have turned against Paraguay if the ship had been allowed to pass."}
     ],
     "levers": [
-      {"evidence": "hypothesis", "text": "A step between a letter and an attack. López wrote twice, and Brazil saw nothing follow. Breaking off relations or closing the river in September would have shown that he meant it, while there was still time to talk."},
+      {"evidence": "hypothesis", "text": "A step between a letter and an attack. López wrote twice, and Brazil saw nothing follow. Breaking off relations or closing the river in September might have shown that he meant it, while there was still time to talk. It might also have made Brazil strengthen its army sooner."},
       {"evidence": "hypothesis", "text": "Acting while the other side is weak. Brazil's army was small and busy in Uruguay, so López had a reason not to wait. He then used the moment in a remote province, far from where the matter was being decided."}
     ],
     "recognised_by": [["paragua"], ["triple alliance"], ["solano lopez"], ["lopez", "brazil"]],
     "sources": [
       {"title": "Paraguayan War", "url": "https://en.wikipedia.org/wiki/Paraguayan_War"},
+      {"title": "George Thompson, The War in Paraguay, 1869", "url": "https://digital.bbm.usp.br/handle/bbm/6985"},
       {"title": "Uruguayan War", "url": "https://en.wikipedia.org/wiki/Uruguayan_War"}
     ]
   }

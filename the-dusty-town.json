@@ -70,6 +70,9 @@
       "What the Eritrean delegation thought it had agreed to. The account of the promised withdrawal comes from the Ethiopian side.",
       "The other leader seemed as puzzled as yours. In June 1998 both were asked why the war had begun. Meles said that he was surprised, shocked and puzzled, and Isaias that an answer was very difficult to find."
     ],
+    "misjudged": [
+      {"evidence": "disputed", "told": "They may think that once they hold it, we will agree to talk about the border on their terms.", "text": "What the other leader expected. The journalist Richard Dowden wrote in 2000 that Isaias believed Meles was weak and that a war would bring him down. Meles stayed in power. Isaias himself gave no such explanation in the sources read for this case."}
+    ],
     "turning": [
       {"evidence": "documented", "text": "The border commission first met in November 1997 and did not meet again until 8 May 1998, two days after the first deaths."},
       {"evidence": "disputed", "text": "Who fired first at Badme. The two governments give opposite accounts."},
@@ -77,7 +80,7 @@
       {"evidence": "unknown", "text": "Why the Eritrean delegation left overnight, and whether it had ever been authorised to promise a withdrawal."}
     ],
     "levers": [
-      {"evidence": "hypothesis", "text": "A line on the ground. The border rested on colonial treaties that the two sides read differently. Marking it in the friendly years after 1993 would have cost little. By 1998 every metre was a matter of honour."},
+      {"evidence": "hypothesis", "text": "A line on the ground. The border rested on colonial treaties that the two sides read differently. Marking it in the friendly years after 1993 might have been easier than in 1998, when every metre was a matter of honour. It might also have started the quarrel earlier."},
       {"evidence": "hypothesis", "text": "An empty border. Ethiopia had only militia and police at the town. Regular troops might have discouraged a quick seizure. They might also have turned the first clash into a battle."}
     ],
     "recognised_by": [["ethiop", "eritre"], ["badme"], ["eritre", "1998"]],

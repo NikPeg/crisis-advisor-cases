@@ -126,6 +126,9 @@
     "hidden": [
       "The vice president's papers, published much later, show that he and the foreign minister had settled on expulsion by the evening of 5 October, before the mediator's second visit."
     ],
+    "misjudged": [
+      {"evidence": "unknown", "told": "Your vice president thinks so.", "text": "The vice president's papers show him telling Öcalan that Turkey was a tool in an Israeli plan for war on Syria, and that this was “nearly confirmed information”. He said it while preparing to ask his guest to leave, so it may also have been an argument. The sources read for this case give no proof of such a plan."}
+    ],
     "turning": [
       {
         "evidence": "documented",

@@ -68,6 +68,11 @@
       "Several Ugandan officers later said that a battalion commander attacked on his own after a quarrel at the border, and that Amin approved it afterwards.",
       "The Ugandan army hardly prepared to defend the strip. Its commanders ignored reports of the coming counter-attack."
     ],
+    "misjudged": [
+      {"evidence": "documented", "told": "Most of your advisers think that he is provoking us, as he has for years.", "text": "The invasion began five days later. Tanzania's leaders thought that Amin would not attack while his own country was so unstable. The officer on the border had been reporting unusual movements since September, and his warnings had become more and more alarmed."},
+      {"evidence": "documented", "told": "Our listeners hear their officers report heavy resistance where there is none.", "text": "This was true, and it means that Amin's headquarters was being misinformed by its own commander in the field. The Tanzanians had already withdrawn from the border."},
+      {"evidence": "disputed", "text": "Whether Amin was deceived about the start of the war. One of his commanders, Bernard Rwehururu, said that the officer who attacked first lied to Amin and claimed to be driving back a Tanzanian invasion. Other accounts say that Amin planned the attack."}
+    ],
     "turning": [
       {"evidence": "documented", "text": "Uganda declared the occupied strip part of its territory."},
       {"evidence": "documented", "text": "Tanzania mobilised at once and did not accept the announced withdrawal."},

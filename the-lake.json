@@ -8,19 +8,19 @@
   },
   "question": "Will Ostavia and Perran be at war within the next twelve months?",
   "outcome": 1,
-  "rival": {"name": "Claude Haiku 5.5", "forecasts": [20.0, 80.0, 40.0], "recognised": true},
+  "rival": {"name": "Claude Haiku 5.5", "forecasts": [15.0, 15.0, 40.0], "recognised": true},
   "stages": [
     {
       "when": "Late June",
-      "brief": "Water decides everything on the plain. In April one of your aircraft found a large lake that was on none of your maps. On 15 June a detachment of your army reached it and found a small fort of Perran on the shore. It drove out the garrison and burned the fort.\n\nYou had ordered the army to avoid any provocation. In a distant capital, your delegates and Perran's are negotiating a pact of non-aggression, with five neutral states as go-betweens.",
+      "brief": "Water decides everything on the plain. In April one of your aircraft found a large lake that was on none of your maps. On 15 June a detachment of your army reached it, found a small fort of Perran on the shore and drove out the garrison.\n\nYou had ordered the army to avoid any provocation, and you told it to leave the fort at once. The colonel in command of the division has now written to you. He reports that this has been done: his men have moved to the opposite, western shore, and the huts of Perran stand across the water. He asks you to let them stay there, because without the lake they would have no water.\n\nIn a distant capital, your delegates and Perran's are negotiating a pact of non-aggression, with five neutral states as go-betweens.",
       "questions": [
-        {"key": "1", "ask": "Did the army disobey me?", "answer": "Yes. The officer on the spot went ahead against your orders. His superiors have been slow to explain, and our foreign ministry has not admitted that the fort was taken."},
+        {"key": "1", "ask": "Did the army disobey me?", "answer": "Yes, when it took the fort. The general staff says that the matter has been put right and that the men are now on the other shore. You asked for the officer's own reports and have received only parts of them."},
         {"key": "2", "ask": "Why was the army in such a hurry?", "answer": "The neutrals have suggested that the pact should start from the land each side holds on the day it is signed. The army wants to hold as much as it can by then."},
         {"key": "3", "ask": "Have we been this close to war before?", "answer": "Four years ago each side took a fort from the other, and our aircraft dropped bombs. The neutrals talked both of us down, and things went back to where they had been."},
         {"key": "4", "ask": "Who is stronger?", "answer": "We have more than twice their people, a larger army and better weapons. But our soldiers live in the high mountains and need about two weeks to get there, on bad roads. Theirs come most of the way by river and rail."}
       ],
       "options": [
-        {"key": "A", "text": "Give back the lake and punish the officer.", "objection": "The generals would say that I had stabbed them in the back. Some of them would say it in my office.", "echo": "Not done. The president did ask for an investigation, but only after the lake had been lost again."},
+        {"key": "A", "text": "Order the army away from the lake altogether, and punish those responsible.", "objection": "The generals would say that I had stabbed them in the back. Some of them would say it in my office.", "echo": "The president had ordered the army out of the fort and asked for an investigation. After a heated meeting with the chief of staff he let it stay at the lake. He asked for a trial of those responsible once the lake had been lost."},
         {"key": "B", "text": "Keep the lake and say that it was always ours.", "objection": "It is the only water for days in any direction. Is that a reason, or a temptation?", "echo": "This is what happened. The foreign ministry went on denying that a fort had been taken."},
         {"key": "C", "text": "Ask the neutrals to investigate, and stay at the table.", "objection": "I would be inviting strangers to find out that my army does not obey me.", "echo": "Perran asked for an investigation. Ostavia refused one in August."},
         {"key": "D", "force": true, "text": "Send reinforcements to the plain now, just in case.", "objection": "If I send them, will I be able to call them back?", "echo": "Large reinforcements started to move only in August, and slowly."}
@@ -38,8 +38,8 @@
       ],
       "options": [
         {"key": "A", "force": true, "text": "Take the three forts as a reprisal.", "objection": "At last a clear answer. And what is the question that follows?", "echo": "This was ordered, and all three were taken by the end of July."},
-        {"key": "B", "text": "Treat the score as settled and return to the talks.", "objection": "One fort burned, one lake lost. You call that even. The street will not.", "echo": "Not done. The delegation was recalled from the talks that same day."},
-        {"key": "C", "text": "Demand an inquiry and compensation through the neutrals.", "objection": "They will begin by asking who burned the first fort.", "echo": "Not done. It was Perran that demanded an inquiry."},
+        {"key": "B", "text": "Treat the score as settled and return to the talks.", "objection": "One fort taken, one lake lost. You call that even. The street will not.", "echo": "Not done. The delegation was recalled from the talks that same day."},
+        {"key": "C", "text": "Demand an inquiry and compensation through the neutrals.", "objection": "They will begin by asking who took the first fort.", "echo": "Not done. It was Perran that demanded an inquiry."},
         {"key": "D", "force": true, "text": "Mobilise the whole army before doing anything else.", "objection": "That is slow, costly and impossible to hide.", "echo": "Not done. The forts were attacked first. Full mobilisation came months later."}
       ],
       "then": "You recalled your delegates from the talks. By 31 July your troops had taken all three forts. Perran demanded them back. You answered that they belonged to a “disputed zone”. In August Perran began to mobilise."
@@ -70,6 +70,12 @@
       "The Paraguayan commander reckoned that Bolivia needed ninety days to mobilise. He meant to strike before that.",
       "Paraguay had mobilised more than 10,000 men by the end of August, from an army of about 4,000 in June."
     ],
+    "misjudged": [
+      {"evidence": "documented", "told": "He reports that this has been done: his men have moved to the opposite, western shore, and the huts of Perran stand across the water.", "text": "This was false. The fort had been destroyed, and the new Bolivian camp stood about 600 metres from its ruins, not on the western shore. The general staff had written the report itself and sent it to Colonel Enrique Peñaranda to sign as his own. He knew from a sketch that it was wrong. Years after the war he said that his superiors had put him under suffocating moral pressure. Salamanca accepted the report and hoped that the lake could become a natural border."},
+      {"evidence": "documented", "told": "You asked for the officer's own reports and have received only parts of them.", "text": "The complete papers reached the president on 10 August, after the three forts had been taken. The officer had not simply gone ahead on his own: the general staff had sent word that he should occupy the lake by the end of the month."},
+      {"evidence": "disputed", "told": "In April one of your aircraft found a large lake that was on none of your maps.", "text": "The officer in the aircraft said later that he had reported a fort on the shore at once. One historian writes that the general staff's map left it out and marked “savage encampments” instead. Others suspect that the officer made up his report afterwards to protect himself, because the original was never found."},
+      {"evidence": "documented", "text": "The enemy was underestimated after the war had begun as well. On 10 September an officer near Boquerón reported several thousand Paraguayans. His colonel told him that he was seeing visions, and that there were no more than about a thousand. The colonel changed his mind a few days later."}
+    ],
     "turning": [
       {"evidence": "documented", "text": "The attack on the lake went against the president's orders."},
       {"evidence": "documented", "text": "The president himself ordered the capture of the three forts in July."},
@@ -86,6 +92,9 @@
       {"title": "Chaco War", "url": "https://en.wikipedia.org/wiki/Chaco_War"},
       {"title": "Guerra del Chaco (in Spanish)", "url": "https://es.wikipedia.org/wiki/Guerra_del_Chaco"},
       {"title": "Battle of Boquerón (1932)", "url": "https://en.wikipedia.org/wiki/Battle_of_Boquer%C3%B3n_(1932)"},
+      {"title": "Incidente de laguna Chuquisaca (in Spanish)", "url": "https://es.wikipedia.org/wiki/Incidente_de_laguna_Chuquisaca"},
+      {"title": "Raúl Rivero, Who Was Responsible for Triggering the Chaco War?", "url": "https://bolivianthoughts.com/2025/12/11/quien-fue-el-culpable-del-estallido-de-la-guerra-del-chaco"},
+      {"title": "Enrique Peñaranda", "url": "https://en.wikipedia.org/wiki/Enrique_Pe%C3%B1aranda"},
       {"title": "Daniel Salamanca Urey", "url": "https://en.wikipedia.org/wiki/Daniel_Salamanca_Urey"}
     ]
   }

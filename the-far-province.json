@@ -71,6 +71,10 @@
       "Britain had told Italy in July that it would take its side. France and Russia had accepted Italian claims in earlier agreements.",
       "The ultimatum was worded so as to leave no way out and avoid a long discussion, as the Italian side later admitted."
     ],
+    "misjudged": [
+      {"evidence": "documented", "told": "Torrin's newspapers say that they hate us and would do nothing.", "text": "The newspapers were wrong, and Italy's own planners had made the same mistake. They assumed that the Arabs would welcome the Italians or at least stay neutral. Many fought beside the Ottoman troops instead."},
+      {"evidence": "documented", "text": "The other side's estimate of you. Italy's military attaché in Istanbul assured Rome that the Ottomans could not offer much resistance in Libya. The staff expected the garrison to fight for its honour and go home. An Italian force of 20,000 was thought to be enough. A year later the Italians still held little more than the coast."}
+    ],
     "turning": [
       {"evidence": "documented", "text": "Italy had obtained the consent of the other powers in advance, over many years."},
       {"evidence": "documented", "text": "The Ottoman offer of Italian control under nominal sovereignty was turned down."},
@@ -85,6 +89,7 @@
     "sources": [
       {"title": "Italo-Turkish War", "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"},
       {"title": "Guerra italo-turca (in Italian)", "url": "https://it.wikipedia.org/wiki/Guerra_italo-turca"},
+      {"title": "WarHistory.org, Italo-Turkish War (1911–1912)", "url": "https://warhistory.org/article/italo-turkish-war-1911-1912"},
       {"title": "Ibrahim Hakki Pasha", "url": "https://en.wikipedia.org/wiki/Ibrahim_Hakki_Pasha"}
     ]
   }

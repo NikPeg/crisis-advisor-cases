@@ -23,7 +23,7 @@
         {"key": "A", "text": "Take the case to the emperor at once, on the basis of the treaty.", "objection": "He gave away my fortress. What will he give away next?", "echo": "The offer was on the table within a week. Rodania's answer came with so many conditions that it read like an ultimatum."},
         {"key": "B", "text": "Make a deal with Lumenia first, so that Karvia stands alone.", "objection": "You mean I should give up the port.", "echo": "The former prime minister was moving this way, and had agreed a line of separation with Lumenia. He left office, and the attempt ended."},
         {"key": "C", "force": true, "text": "Prepare to take what was promised by force.", "objection": "At last. How long would it take?", "echo": "A plan was drafted on the last day of May. It was never formally approved, and most commanders did not know it."},
-        {"key": "D", "text": "Accept the present lines and keep the league alive.", "objection": "Then why did my soldiers die?", "echo": "Not done. The final peace left Rodania with less than these lines would have."}
+        {"key": "D", "text": "Accept the present lines and keep the league alive.", "objection": "Then why did my soldiers die?", "echo": "Not done. The peace signed in August left Rodania with less land than it held behind these lines."}
       ],
       "then": "Your prime minister, who had looked for a compromise with Lumenia, left office. A new one took over who trusts the emperor. On 8 June the emperor sent the same personal message to you and to the king of Karvia, offering to judge the dispute."
     },
@@ -54,7 +54,7 @@
         {"key": "4", "ask": "Do Karvia and Lumenia want to attack us?", "answer": "Their treaty promises help if one of them is attacked. They already hold what they want. Time is on their side, not on ours."}
       ],
       "options": [
-        {"key": "A", "text": "Forbid any attack and send part of the army home.", "objection": "I would be the ruler who won a war and lost the peace without a shot.", "echo": "Not done. What followed was a lost war and a harder peace."},
+        {"key": "A", "text": "Forbid any attack and send part of the army home.", "objection": "I would be the ruler who won a war and lost the peace without a shot.", "echo": "Not done. An attack was made at the end of the month."},
         {"key": "B", "force": true, "text": "Allow a limited blow to improve the bargaining position.", "objection": "Good. A demonstration, then. Who tells the prime minister?", "echo": "Accounts of the crisis say that the ruler allowed something like this. The government learned about it from the fighting, and ordered it to stop within two days."},
         {"key": "C", "force": true, "text": "Launch the full plan and win before the others move.", "objection": "He tells me it can be done. The chief of staff tells me it cannot.", "echo": "The full plan was not carried out. The army struck without a clear common aim."},
         {"key": "D", "text": "Hold still and wait for the emperor.", "objection": "We have been waiting since spring. My soldiers count the days.", "echo": "The prime minister wanted this. He was not the one who gave the order."}
@@ -69,6 +69,10 @@
     "hidden": [
       "Serbia and Greece had signed their alliance on 1 June, the day of your first briefing.",
       "The prime minister had not approved the attack, and appealed for the fighting to stop once he learned of it."
+    ],
+    "misjudged": [
+      {"evidence": "documented", "told": "The commander assumes that neither will dare.", "text": "Both did. Romania crossed the Danube in the middle of July and met no resistance, and the Ottomans retook Adrianople the same month. General Savov had presumed that nobody would risk a war against a victorious Bulgaria."},
+      {"evidence": "documented", "told": "The commander believes that a quick blow would settle everything before others can react.", "text": "Savov greatly underestimated the Greek army. The chief of staff, General Fichev, had warned that the plan had no force strong enough for a decisive blow and that the southern army could hardly hold so wide a front."}
     ],
     "turning": [
       {"evidence": "documented", "text": "The attack went ahead without the approval of the Bulgarian government, which ordered it to stop."},

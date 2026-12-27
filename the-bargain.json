@@ -69,6 +69,9 @@
       "Bismarck had encouraged the French plan in private and knew of it until the last moment.",
       "He doubted that the southern German states would fight well, and thought that Europe would turn against Prussia if it attacked."
     ],
+    "misjudged": [
+      {"evidence": "documented", "told": "He spoke freely and encouragingly, before his war and during it. He never put anything in writing.", "text": "The French government treated these words as an agreement. It made its offer on the assumption that Bismarck would keep his side, and was shocked when he objected."}
+    ],
     "turning": [
       {"evidence": "documented", "text": "France dropped the purchase and reduced its demand to the withdrawal of the garrison."},
       {"evidence": "documented", "text": "Britain and Russia pressed Prussia to accept the conference, which settled the matter in four days."},

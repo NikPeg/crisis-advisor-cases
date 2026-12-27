@@ -70,6 +70,9 @@
       "The American minister in Buenos Aires reported that Argentina's foreign minister had offered help for an attack on Chile. Historians still argue about how official this was.",
       "According to Chilean accounts, the warning from Europe also said that the United States would occupy the nitrate fields as compensation."
     ],
+    "misjudged": [
+      {"evidence": "documented", "told": "Four days ago your envoy thought that the matter was nearly settled.", "text": "The envoy, Pedro Montt, and Secretary of State Blaine seemed close to agreeing on mediation on 19 January. The ultimatum, drafted by Blaine himself, is dated the 21st. The warnings from Europe, which said the opposite, had not stopped."}
+    ],
     "turning": [
       {"evidence": "documented", "text": "Chile withdrew the cable and apologised within days of the ultimatum."},
       {"evidence": "documented", "text": "Chile's envoys had reported that no European power would help."},
