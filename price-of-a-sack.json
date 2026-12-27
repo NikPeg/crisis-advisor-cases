@@ -21,7 +21,7 @@
       ],
       "options": [
         {"key": "A", "text": "Offer to mediate, and visibly do not arm, so that the offer is believed.", "objection": "And if mediation fails, I stand there with an honest face and no army.", "echo": "Mediation was offered, but the preparations went ahead at the same time."},
-        {"key": "B", "text": "Offer to mediate, and prepare the fleet and army as well.", "objection": "Will they see a mediator, or an ally who needs time?", "echo": "This is what was done. Breva came to see the mediator as an ally playing for time."},
+        {"key": "B", "force": true, "text": "Offer to mediate, and prepare the fleet and army as well.", "objection": "Will they see a mediator, or an ally who needs time?", "echo": "This is what was done. Breva came to see the mediator as an ally playing for time."},
         {"key": "C", "text": "Declare neutrality now.", "objection": "Then Calima will publish our signature. And it may change sides at our expense.", "echo": "Not done. Loreno's leaders had long feared that a deserted Calima would join Breva against them."},
         {"key": "D", "text": "Tell Calima to suspend the tax, or face Breva alone.", "objection": "You want me to threaten the only ally I have.", "echo": "The sources read for this case show no such public threat. Your envoy did not promise Breva that the tax would go."}
       ],
@@ -39,7 +39,8 @@
       "options": [
         {"key": "A", "text": "Tell Breva about the treaty now, and offer to stay out if it withdraws.", "objection": "I would be handing them the proof and asking them to be grateful.", "echo": "The treaty was disclosed later in March, with no such offer. By then it worked as a confession."},
         {"key": "B", "text": "Press Calima to restore the property, so that the envoy has something to offer.", "objection": "Its president has just called his nation to arms. What could I give him to climb down?", "echo": "The envoy had no such concession to offer. His proposal left both the tax and the seizures unresolved."},
-        {"key": "C", "text": "Play for time and keep arming.", "objection": "Time helps whoever arms faster. Are you sure that is us?", "echo": "This is close to what was done. Loreno neither accepted nor refused the demands put to it."}
+        {"key": "C", "force": true, "text": "Play for time and keep arming.", "objection": "Time helps whoever arms faster. Are you sure that is us?", "echo": "This is close to what was done. Loreno neither accepted nor refused the demands put to it."},
+        {"key": "D", "force": true, "text": "Publish the treaty and warn Breva that a war with Calima is a war with us.", "objection": "Then he has to choose at once. Are we ready for either answer?", "echo": "The treaty did come out later in March, but as an admission and not as a warning."}
       ],
       "then": "On 14 March Calima told the foreign diplomats in your capital that it was at war with Breva, and called on you to honour the alliance. That destroyed your envoy's mission. On the same day Breva's foreign minister telegraphed his representative in your capital: Loreno must declare itself neutral at once."
     },
@@ -53,8 +54,8 @@
         {"key": "4", "ask": "Will anyone else join in?", "answer": "A large republic across the mountains has its own quarrel with Breva and was once invited into our alliance. It has never signed. We cannot count on it."}
       ],
       "options": [
-        {"key": "A", "text": "Declare neutrality.", "objection": "I signed a promise. You ask me to discover that I cannot read.", "echo": "Not done. Loreno would have escaped this war. Whether its president would have stayed in office is another matter."},
-        {"key": "B", "text": "Admit the treaty, and say that you cannot be neutral.", "objection": "That is honest. It is also the end of the conversation.", "echo": "The president did tell the representative about the treaty, and he telegraphed home within days."},
+        {"key": "A", "text": "Declare neutrality.", "objection": "I signed a promise. You ask me to discover that I cannot read.", "echo": "Not done, although Breva had asked for exactly this. Nobody knows whether it would have been believed, or whether the president would have stayed in office."},
+        {"key": "B", "force": true, "text": "Admit the treaty, and say that you cannot be neutral.", "objection": "That is honest. It is also the end of the conversation.", "echo": "The president did tell the representative about the treaty, and he telegraphed home within days."},
         {"key": "C", "text": "Say that congress must decide, and call it for next month.", "objection": "They will ask why my dockyard is not waiting for congress.", "echo": "Loreno did stall. Breva read it as a cover for mobilisation."},
         {"key": "D", "text": "Offer arbitration by an outside state while both armies stand still.", "objection": "It is late to find a judge. The parties already have soldiers on the road.", "echo": "The treaty between Calima and Breva had provided for arbitration. It was not used in time."}
       ],
@@ -77,7 +78,7 @@
     ],
     "levers": [
       {"evidence": "documented", "text": "Arbitration. The border treaty sent disputes to arbitration, and Chile asked for it. Bolivia replied that the tax was a matter for its own courts."},
-      {"evidence": "hypothesis", "text": "An open alliance. A treaty of defence can only deter someone who knows about it. Chile learned of this one after its troops had landed, so it prevented nothing and pulled Peru into the war."}
+      {"evidence": "hypothesis", "text": "An open alliance. A treaty of defence deters only those who know about it. Published from the start, this one might have held Chile back. It might also have made Chile arm sooner. Kept secret, it did neither, and it still pulled Peru into the war."}
     ],
     "recognised_by": [["war of the pacific"], ["chile", "peru"], ["chile", "bolivia"], ["saltpeter"], ["saltpetre"], ["nitrate war"], ["antofagasta"]],
     "sources": [

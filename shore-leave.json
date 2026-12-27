@@ -22,7 +22,8 @@
       "options": [
         {"key": "A", "text": "Express regret now and offer to compensate the families.", "objection": "Regret for what, exactly? I do not yet know who killed them.", "echo": "Not done at this stage. Something very like it was done three months later, under an ultimatum."},
         {"key": "B", "text": "Say that nothing can be decided before the court has finished.", "objection": "It is correct. Will it sound correct when it is translated?", "echo": "This was the official position. The court finished in December."},
-        {"key": "C", "text": "Reject the accusation firmly.", "objection": "My foreign minister has a draft. It is an excellent piece of writing. That is what worries me.", "echo": "The foreign minister did answer sharply, and Ambria's president later called the tone offensive."}
+        {"key": "C", "text": "Reject the accusation firmly.", "objection": "My foreign minister has a draft. It is an excellent piece of writing. That is what worries me.", "echo": "The foreign minister did answer sharply, and Ambria's president later called the tone offensive."},
+        {"key": "D", "force": true, "text": "Reject the accusation, and put the fleet and the coastal forts on alert.", "objection": "They have more ships than we do. Would they see firmness, or an invitation?", "echo": "Not done, as far as the sources read for this case show."}
       ],
       "then": "Your foreign minister answered that only your courts could decide, and said it sharply. Ambria's minister was told to stay away from your inauguration as president. The cruiser was ordered home."
     },
@@ -38,7 +39,8 @@
       "options": [
         {"key": "A", "text": "Withdraw the cable and replace the foreign minister.", "objection": "He said what the whole country thinks. Do I dismiss the country too?", "echo": "The minister was replaced in January. The cable was not withdrawn until after the ultimatum."},
         {"key": "B", "text": "Stand by the cable. It was an internal message.", "objection": "Then I am defending a letter that my own envoy was ashamed to deliver.", "echo": "In effect this was the position for some weeks. It became one of Ambria's main complaints."},
-        {"key": "C", "text": "Offer to let a third power judge the whole matter.", "objection": "A sensible offer. Will a president who has spoken to his Congress accept a judge?", "echo": "By 19 January the envoy and Ambria's secretary of state seemed close to agreeing on this."}
+        {"key": "C", "text": "Offer to let a third power judge the whole matter.", "objection": "A sensible offer. Will a president who has spoken to his Congress accept a judge?", "echo": "By 19 January the envoy and Ambria's secretary of state seemed close to agreeing on this."},
+        {"key": "D", "force": true, "text": "Stand by the cable and prepare for a fight while their ships are still far away.", "objection": "Our coast is long, and one good harbour is enough for them. How much time do we have?", "echo": "Not done, as far as the sources read for this case show."}
       ],
       "then": "In early January your envoys in three European capitals sent the same warning: unless you apologise soon, Ambria will declare war. You replaced the foreign minister. On 19 January your envoy reported that Ambria's secretary of state was open to arbitration."
     },
@@ -54,7 +56,8 @@
       "options": [
         {"key": "A", "text": "Withdraw the cable, apologise and offer compensation.", "objection": "I have commanded ships. I know when to turn. I did not think that it would feel like this.", "echo": "The cabinet decided on this two days later. Compensation of 75,000 dollars followed."},
         {"key": "B", "text": "Apologise for the cable, but send the question of guilt to arbitration.", "objection": "Half an apology. Will he hear the first half or the second?", "echo": "The reply did leave the question of the deaths to a court, but one chosen to suit Ambria: its own."},
-        {"key": "C", "text": "Refuse, and let them break off relations.", "objection": "Then I had better decide today where the fleet should be tomorrow.", "echo": "Not done."}
+        {"key": "C", "text": "Refuse, and let them break off relations.", "objection": "Then I had better decide today where the fleet should be tomorrow.", "echo": "Not done."},
+        {"key": "D", "force": true, "text": "Refuse, and attack their nearest ships before the others arrive.", "objection": "For a few weeks we might be the stronger. What happens in the month after that?", "echo": "Not done. The cabinet chose to give way."}
       ],
       "then": ""
     }
@@ -76,7 +79,7 @@
     ],
     "levers": [
       {"evidence": "documented", "text": "A new person at the table. Chile replaced the foreign minister whose cable had offended Washington, as a sign of good will."},
-      {"evidence": "hypothesis", "text": "One inquiry instead of two. Each side investigated alone and believed its own result. A joint inquiry in October might have cost Chile less than the apology in January."}
+      {"evidence": "hypothesis", "text": "Firm words with nothing behind them. The sharp reply pleased people at home, but Chile had no ally and the smaller fleet. It gave Washington a grievance and no reason to hold back."}
     ],
     "recognised_by": [["baltimore"], ["chile", "united states"], ["chile", "us"], ["chile", "america"], ["valpara"]],
     "sources": [

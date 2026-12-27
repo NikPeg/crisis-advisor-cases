@@ -20,7 +20,7 @@
         {"key": "4", "ask": "Is Corrin itself united?", "answer": "Its parliament was. No opposing vote was cast. Whether the whole people think the same has not been tested by any ballot."}
       ],
       "options": [
-        {"key": "A", "text": "Reject the act and mobilise.", "objection": "I should be sending my subjects to shoot my subjects.", "echo": "Advocates of force existed, and plans did too. The government did not take this road in June."},
+        {"key": "A", "force": true, "text": "Reject the act and mobilise.", "objection": "I should be sending my subjects to shoot my subjects.", "echo": "Advocates of force existed, and plans did too. The government did not take this road in June."},
         {"key": "B", "text": "Recognise Corrin at once and part as friends.", "objection": "They dismiss me by a vote, and I am to thank them for it?", "echo": "Not done. Averland made recognition conditional and took more than four months over it."},
         {"key": "C", "text": "Agree to negotiate, but only after a vote of their people.", "objection": "And if they vote as their parliament did, what have I gained but delay?", "echo": "Parliament chose this course. It gave both sides an orderly procedure to follow."},
         {"key": "D", "text": "Ask the great powers to judge the matter.", "objection": "Then strangers will settle the affairs of my house.", "echo": "The powers were not made judges of the break. Arbitration came into the final agreement as a rule for future disputes."}
@@ -39,7 +39,8 @@
       "options": [
         {"key": "A", "text": "Insist on every fort, old and new.", "objection": "I should like that. Would you pay for it with a war?", "echo": "The demand was the opening position. The final agreement stopped short of it."},
         {"key": "B", "text": "Demand the new forts, spare the historic ones, and share a neutral zone.", "objection": "My officers will say I traded the fortress for a sentiment.", "echo": "This is close to where the talks ended, after more than three weeks and a serious scare."},
-        {"key": "C", "text": "Drop the demand about the forts.", "objection": "Then parliament will ask what I brought home at all.", "echo": "Not done. Averland's government needed something to show for its consent."}
+        {"key": "C", "text": "Drop the demand about the forts.", "objection": "Then parliament will ask what I brought home at all.", "echo": "Not done. Averland's government needed something to show for its consent."},
+        {"key": "D", "force": true, "text": "Insist, and move troops to the border to give the demand weight.", "objection": "It would make them listen. It would also make them dig.", "echo": "Forces did gather near the border in September, while the talks went on. Corrin answered by calling up its own."}
       ],
       "then": "The talks opened on the last day of August. They went badly. In September they were close to breaking down for about four days."
     },
@@ -54,8 +55,9 @@
       ],
       "options": [
         {"key": "A", "text": "Settle: new forts go, the old ones stay under limits, future disputes go to arbitration.", "objection": "And if they break their word once we have stood down?", "echo": "The agreement took this shape. It also set up a neutral zone on both sides, for an initial ten years."},
-        {"key": "B", "text": "Give them an ultimatum.", "objection": "An ultimatum is easy to write. Tell me what I do the day after it expires.", "echo": "No war followed, so there is no test of what an ultimatum would have done."},
-        {"key": "C", "text": "Propose that both sides pull their forces back, then go on talking.", "objection": "If we step back first, will they say that we blinked?", "echo": "The sources read for this case do not record it as a separate step. The forces stood down after the agreement."}
+        {"key": "B", "force": true, "text": "Give them an ultimatum.", "objection": "An ultimatum is easy to write. Tell me what I do the day after it expires.", "echo": "No war followed, so there is no test of what an ultimatum would have done."},
+        {"key": "C", "text": "Propose that both sides pull their forces back, then go on talking.", "objection": "If we step back first, will they say that we blinked?", "echo": "The sources read for this case do not record it as a separate step. The forces stood down after the agreement."},
+        {"key": "D", "force": true, "text": "Break off the talks and strike before their call-up is complete.", "objection": "My officers say that every day makes it harder. They do not say what we would do with a conquered kingdom.", "echo": "Not done. Some in Averland had argued for force since June, and the government did not take that road."}
       ],
       "then": ""
     }
@@ -75,7 +77,8 @@
       {"evidence": "unknown", "text": "Whether Swedish conscripts would have refused to march."}
     ],
     "levers": [
-      {"evidence": "hypothesis", "text": "The army and the factories were the same people. The Swedish Social Democrats organised resistance to the call-up and a general strike against a war. Such a threat weighs more where the conscripts are also the strikers."}
+      {"evidence": "hypothesis", "text": "The army and the factories were the same people. The Swedish Social Democrats organised resistance to the call-up and a general strike against a war. Such a threat weighs more where the conscripts are also the strikers."},
+      {"evidence": "hypothesis", "text": "Guns near the table. Sweden gathered its forces near the border, and Norway called up its men. Each step raised the risk of an accident. Each may also have shown the delegates that they could not drag things out."}
     ],
     "recognised_by": [["swed", "norw"], ["karlstad"], ["norway", "1905"], ["norwegian", "independence"], ["oscar", "norw"]],
     "sources": [

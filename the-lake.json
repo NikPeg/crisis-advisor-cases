@@ -23,7 +23,7 @@
         {"key": "A", "text": "Give back the lake and punish the officer.", "objection": "The generals would say that I had stabbed them in the back. Some of them would say it in my office.", "echo": "Not done. The president did ask for an investigation, but only after the lake had been lost again."},
         {"key": "B", "text": "Keep the lake and say that it was always ours.", "objection": "It is the only water for days in any direction. Is that a reason, or a temptation?", "echo": "This is what happened. The foreign ministry went on denying that a fort had been taken."},
         {"key": "C", "text": "Ask the neutrals to investigate, and stay at the table.", "objection": "I would be inviting strangers to find out that my army does not obey me.", "echo": "Perran asked for an investigation. Ostavia refused one in August."},
-        {"key": "D", "text": "Send reinforcements to the plain now, just in case.", "objection": "If I send them, will I be able to call them back?", "echo": "Large reinforcements started to move only in August, and slowly."}
+        {"key": "D", "force": true, "text": "Send reinforcements to the plain now, just in case.", "objection": "If I send them, will I be able to call them back?", "echo": "Large reinforcements started to move only in August, and slowly."}
       ],
       "then": "Your army kept the lake. In the middle of July Perran's troops came back and took it. Things were again as they had been before June. But the news caused an uproar in your capital."
     },
@@ -37,10 +37,10 @@
         {"key": "4", "ask": "What do the neutrals say?", "answer": "They want both armies to stop where they are and the talks to go on. They have no troops and no means to punish anyone."}
       ],
       "options": [
-        {"key": "A", "text": "Take the three forts as a reprisal.", "objection": "At last a clear answer. And what is the question that follows?", "echo": "This was ordered, and all three were taken by the end of July."},
+        {"key": "A", "force": true, "text": "Take the three forts as a reprisal.", "objection": "At last a clear answer. And what is the question that follows?", "echo": "This was ordered, and all three were taken by the end of July."},
         {"key": "B", "text": "Treat the score as settled and return to the talks.", "objection": "One fort burned, one lake lost. You call that even. The street will not.", "echo": "Not done. The delegation was recalled from the talks that same day."},
         {"key": "C", "text": "Demand an inquiry and compensation through the neutrals.", "objection": "They will begin by asking who burned the first fort.", "echo": "Not done. It was Perran that demanded an inquiry."},
-        {"key": "D", "text": "Mobilise the whole army before doing anything else.", "objection": "That is slow, costly and impossible to hide.", "echo": "Not done. The forts were attacked first. Full mobilisation came months later."}
+        {"key": "D", "force": true, "text": "Mobilise the whole army before doing anything else.", "objection": "That is slow, costly and impossible to hide.", "echo": "Not done. The forts were attacked first. Full mobilisation came months later."}
       ],
       "then": "You recalled your delegates from the talks. By 31 July your troops had taken all three forts. Perran demanded them back. You answered that they belonged to a “disputed zone”. In August Perran began to mobilise."
     },
@@ -57,7 +57,7 @@
         {"key": "A", "text": "Accept the sixty days as proposed.", "objection": "And stand there with my hands tied while they dig?", "echo": "Ostavia was willing to accept only thirty."},
         {"key": "B", "text": "Accept a shorter truce of thirty days.", "objection": "It shows good will, and it shows a little less of it than they asked for.", "echo": "This was the answer. Perran rejected the truce altogether."},
         {"key": "C", "text": "Offer to return the forts in exchange for a truce and new talks.", "objection": "I took them with trumpets four weeks ago.", "echo": "Not done. Perran named their return as its condition, and repeated it once the fighting had started."},
-        {"key": "D", "text": "Take the two other forts now, before they are ready.", "objection": "My chief of staff asks for this on the same page on which he says that he has no plan.", "echo": "The memorandum asked for it. It was not carried out before Perran attacked."}
+        {"key": "D", "force": true, "text": "Take the two other forts now, before they are ready.", "objection": "My chief of staff asks for this on the same page on which he says that he has no plan.", "echo": "The memorandum asked for it. It was not carried out before Perran attacked."}
       ],
       "then": ""
     }
@@ -79,7 +79,7 @@
     ],
     "levers": [
       {"evidence": "hypothesis", "text": "A truce that also stops the reinforcements. Bolivia's troops were still on the road, so sixty quiet days would have helped Bolivia most. If the truce had frozen troop movements, with someone to check, Paraguay would have had less reason to strike first."},
-      {"evidence": "hypothesis", "text": "A voice for those who pay. Bolivia later conscripted thousands of peasants whose land had been taken by landowners. Those who would die on the plain had little say in whether it was worth a war."}
+      {"evidence": "hypothesis", "text": "The logic of striking first. Paraguay expected to be outnumbered within ninety days. Seen from its side, waiting was the greater risk, and a peaceful truce was the plan that led to defeat."}
     ],
     "recognised_by": [["chaco"], ["bolivia", "paragua"], ["boqueron"]],
     "sources": [

@@ -22,7 +22,7 @@
       "options": [
         {"key": "A", "text": "Take the case to the emperor at once, on the basis of the treaty.", "objection": "He gave away my fortress. What will he give away next?", "echo": "The offer was on the table within a week. Rodania's answer came with so many conditions that it read like an ultimatum."},
         {"key": "B", "text": "Make a deal with Lumenia first, so that Karvia stands alone.", "objection": "You mean I should give up the port.", "echo": "The former prime minister was moving this way, and had agreed a line of separation with Lumenia. He left office, and the attempt ended."},
-        {"key": "C", "text": "Prepare to take what was promised by force.", "objection": "At last. How long would it take?", "echo": "A plan was drafted on the last day of May. It was never formally approved, and most commanders did not know it."},
+        {"key": "C", "force": true, "text": "Prepare to take what was promised by force.", "objection": "At last. How long would it take?", "echo": "A plan was drafted on the last day of May. It was never formally approved, and most commanders did not know it."},
         {"key": "D", "text": "Accept the present lines and keep the league alive.", "objection": "Then why did my soldiers die?", "echo": "Not done. The final peace left Rodania with less than these lines would have."}
       ],
       "then": "Your prime minister, who had looked for a compromise with Lumenia, left office. A new one took over who trusts the emperor. On 8 June the emperor sent the same personal message to you and to the king of Karvia, offering to judge the dispute."
@@ -40,7 +40,7 @@
         {"key": "A", "text": "Accept the reduction by a quarter.", "objection": "They ask the strongest man in the room to take off his boots first.", "echo": "Rodania rejected it."},
         {"key": "B", "text": "Go back to the emperor without conditions.", "objection": "After that insult, you want me to knock on his door?", "echo": "The prime minister still hoped for this verdict on the day the guns started."},
         {"key": "C", "text": "Buy off the northern neighbour, then face the other two.", "objection": "Another piece of my land, so that he will watch politely?", "echo": "No timely deal was made. The northern neighbour invaded in July, almost without resistance."},
-        {"key": "D", "text": "Give the commander permission to strike.", "objection": "You are the first civilian this week to say so. What if it is not quick?", "echo": "Permission came at the end of the month, for something smaller and vaguer than the commander's plan."}
+        {"key": "D", "force": true, "text": "Give the commander permission to strike.", "objection": "You are the first civilian this week to say so. What if it is not quick?", "echo": "Permission came at the end of the month, for something smaller and vaguer than the commander's plan."}
       ],
       "then": "Rodania rejected the reduction. Shooting between patrols became more frequent. Your commander gave the government ten days to choose between war and demobilisation."
     },
@@ -55,8 +55,8 @@
       ],
       "options": [
         {"key": "A", "text": "Forbid any attack and send part of the army home.", "objection": "I would be the ruler who won a war and lost the peace without a shot.", "echo": "Not done. What followed was a lost war and a harder peace."},
-        {"key": "B", "text": "Allow a limited blow to improve the bargaining position.", "objection": "Good. A demonstration, then. Who tells the prime minister?", "echo": "Accounts of the crisis say that the ruler allowed something like this. The government learned about it from the fighting, and ordered it to stop within two days."},
-        {"key": "C", "text": "Launch the full plan and win before the others move.", "objection": "He tells me it can be done. The chief of staff tells me it cannot.", "echo": "The full plan was not carried out. The army struck without a clear common aim."},
+        {"key": "B", "force": true, "text": "Allow a limited blow to improve the bargaining position.", "objection": "Good. A demonstration, then. Who tells the prime minister?", "echo": "Accounts of the crisis say that the ruler allowed something like this. The government learned about it from the fighting, and ordered it to stop within two days."},
+        {"key": "C", "force": true, "text": "Launch the full plan and win before the others move.", "objection": "He tells me it can be done. The chief of staff tells me it cannot.", "echo": "The full plan was not carried out. The army struck without a clear common aim."},
         {"key": "D", "text": "Hold still and wait for the emperor.", "objection": "We have been waiting since spring. My soldiers count the days.", "echo": "The prime minister wanted this. He was not the one who gave the order."}
       ],
       "then": ""
@@ -79,7 +79,7 @@
     ],
     "levers": [
       {"evidence": "documented", "text": "A judge whom both sides trust. The treaty of 1912 made the Tsar the arbitrator. But Russia had just failed to protect Bulgaria's territory from Romania, and the Bulgarians were no longer sure of its verdict."},
-      {"evidence": "hypothesis", "text": "A second signature. The order to attack bypassed the ministers. If the army had been able to move only on the government's written order, the prime minister's refusal would have counted."}
+      {"evidence": "hypothesis", "text": "Half a blow. The commander asked for a full attack or for demobilisation, and each had its logic: the rivals were allied, and the army could not wait for ever. The limited attack gave up surprise and won no bargaining power."}
     ],
     "recognised_by": [["balkan"], ["bulgaria", "serbia"], ["bulgaria", "gree"], ["bulgaria", "1913"]],
     "sources": [

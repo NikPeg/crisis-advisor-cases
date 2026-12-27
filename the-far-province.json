@@ -21,7 +21,7 @@
       ],
       "options": [
         {"key": "A", "text": "Offer Torrin generous economic rights in the province.", "objection": "I could write that treaty in an afternoon. Would they still want it by evening?", "echo": "The government was ready to give economic guarantees, but it said so at the end of the month."},
-        {"key": "B", "text": "Send troops and arms to the province now.", "objection": "If I send a regiment, I give their newspapers a headline.", "echo": "Arms were sent by steamer on 21 September. The troops that had been taken away did not return in time."},
+        {"key": "B", "force": true, "text": "Send troops and arms to the province now.", "objection": "If I send a regiment, I give their newspapers a headline.", "echo": "Arms were sent by steamer on 21 September. The troops that had been taken away did not return in time."},
         {"key": "C", "text": "Ask our strong friend to mediate.", "objection": "It will have to choose its words so carefully that nobody will understand them.", "echo": "It did try to mediate. Torrin kept its own allies in the dark about its plans."},
         {"key": "D", "text": "Ignore the newspapers.", "objection": "I lived there. They shout, and then they have lunch.", "echo": "Little was done until the last week of the month. The declaration of war came as a shock."}
       ],
@@ -40,7 +40,8 @@
         {"key": "A", "text": "Call the steamer back as a sign of good will.", "objection": "And if they come anyway, my men will have sticks.", "echo": "Not done. The ship slipped past the warships that were looking for it and arrived on the 26th."},
         {"key": "B", "text": "Offer Torrin control of the province under your sovereignty.", "objection": "My colleagues made a revolution to stop giving things away.", "echo": "This was offered a few days later, in answer to an ultimatum. It was dismissed as a trick to gain time."},
         {"key": "C", "text": "Let the steamer go on, and promise to protect Torrin's citizens.", "objection": "So I hold out one hand and keep the other behind my back.", "echo": "This is close to what happened. It changed nothing in Torrin, where the decision had been taken."},
-        {"key": "D", "text": "Ask all the great powers for a conference.", "objection": "Each will ask what the others think. By then it will be winter.", "echo": "The sources read for this case do not mention a formal request before the war."}
+        {"key": "D", "text": "Ask all the great powers for a conference.", "objection": "Each will ask what the others think. By then it will be winter.", "echo": "The sources read for this case do not mention a formal request before the war."},
+        {"key": "E", "force": true, "text": "Warn Torrin that an attack on the province means war everywhere, and that its citizens will be expelled from the empire.", "objection": "That is a threat with some weight. It is also a present for their newspapers.", "echo": "Not done before the war. The empire did expel most of Torrin's citizens eight months into it, after Torrin had taken more of its islands."}
       ],
       "then": "The steamer reached the province on the 26th, under a painted-over name. Torrin's warships had met it on the way and let it pass, because they took it for another ship."
     },
@@ -55,7 +56,7 @@
       ],
       "options": [
         {"key": "A", "text": "Offer Torrin control in practice, with your sovereignty in name.", "objection": "If they want the province, they have it. If they want a war, I cannot stop them by being reasonable.", "echo": "This was the answer, and it arrived after the deadline. Torrin's foreign minister called it a naive trick."},
-        {"key": "B", "text": "Refuse and prepare to resist inland.", "objection": "Our best young officers will volunteer. How many will come back?", "echo": "This is what followed, after the offer had been rejected."},
+        {"key": "B", "force": true, "text": "Refuse and prepare to resist inland.", "objection": "Our best young officers will volunteer. How many will come back?", "echo": "This is what followed, after the offer had been rejected."},
         {"key": "C", "text": "Accept the occupation under protest.", "objection": "I would be remembered for one sentence, and it would be this one.", "echo": "Not done. The government resigned when the war began."}
       ],
       "then": ""
@@ -78,7 +79,7 @@
     ],
     "levers": [
       {"evidence": "documented", "text": "Resistance in the attacking country. The Italian unions called a general strike for 27 September. The movement was divided, and the strike succeeded in only one town, Forlì."},
-      {"evidence": "hypothesis", "text": "Showing the price early. Italian newspapers promised an easy war and a warm welcome. If the Ottomans had said openly in the summer that they would fight inland beside the local people, that promise would have been harder to sell."}
+      {"evidence": "hypothesis", "text": "A price that nobody saw. Italian newspapers promised an easy war. If the Ottomans had shown in the summer that they would fight inland beside the local people, Italy might have hesitated. It might also have attacked sooner, before the defenders were ready."}
     ],
     "recognised_by": [["ital", "turk"], ["ital", "ottoman"], ["ital", "libya"], ["tripoli"], ["libya", "1911"]],
     "sources": [

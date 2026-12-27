@@ -20,9 +20,10 @@
         {"key": "4", "ask": "Have our armed forces been preparing for a war with Ventara?", "answer": "No. They are fighting guerrillas at home. In the staff's list of possible foreign wars, Ventara stands third."}
       ],
       "options": [
-        {"key": "A", "text": "Keep a ship there and rotate it, without escalating.", "objection": "They count ships. A second one coming to relieve the first looks like two.", "echo": "This is what was done, and the arrival of the relief ship was read as reinforcement."},
+        {"key": "A", "force": true, "text": "Keep a ship there and rotate it, without escalating.", "objection": "They count ships. A second one coming to relieve the first looks like two.", "echo": "This is what was done, and the arrival of the relief ship was read as reinforcement."},
         {"key": "B", "text": "Withdraw now and protest on paper.", "objection": "Then every fisherman will know whose gulf it is.", "echo": "The ships did leave, a week later and under far more pressure."},
-        {"key": "C", "text": "Ask the regional organisation of states to step in.", "objection": "Once I call for help, I have admitted that I need it.", "echo": "Its secretary general did become the way out. His appeal gave the president something to agree to."}
+        {"key": "C", "text": "Ask the regional organisation of states to step in.", "objection": "Once I call for help, I have admitted that I need it.", "echo": "Its secretary general did become the way out. His appeal gave the president something to agree to."},
+        {"key": "D", "force": true, "text": "Send the second ship now, armed, and announce that you will defend both.", "objection": "Then nobody can say that it was a misunderstanding. Do I want to give that up?", "echo": "The second ship was loaded with missiles and sent some days later, as a relief. No such announcement was made."}
       ],
       "then": "The corvette stayed. A second one was ordered to load missiles and prepare to take over."
     },
@@ -36,9 +37,9 @@
         {"key": "4", "ask": "Is anyone offering to mediate?", "answer": "The secretary general of the regional organisation is concerned, and so is the president of a large country further south. Neither has a proposal that both sides have accepted."}
       ],
       "options": [
-        {"key": "A", "text": "Relieve the ship and hold the position.", "objection": "I would be sending fresh sailors into a place we could not defend.", "echo": "The relief went ahead. Within hours the two navies were aiming their fire-control radars at each other."},
+        {"key": "A", "force": true, "text": "Relieve the ship and hold the position.", "objection": "I would be sending fresh sailors into a place we could not defend.", "echo": "The relief went ahead. Within hours the two navies were aiming their fire-control radars at each other."},
         {"key": "B", "text": "Let the corvette go home for supplies and send nobody.", "objection": "A quiet exit. Can you promise me they will let it look quiet?", "echo": "Not done, though the supply problem offered the excuse. How Ventara would have treated it is unknown."},
-        {"key": "C", "text": "Move troops to the land border to match theirs.", "objection": "At sea I risk a ship. On land I risk towns.", "echo": "The sources read for this case describe the land build-up mainly on Ventara's side."},
+        {"key": "C", "force": true, "text": "Move troops to the land border to match theirs.", "objection": "At sea I risk a ship. On land I risk towns.", "echo": "The sources read for this case describe the land build-up mainly on Ventara's side."},
         {"key": "D", "text": "Telephone Ventara's president directly.", "objection": "And say what? If I have no offer, the call is a threat or a plea.", "echo": "The sources read for this case do not record a decisive call between the presidents. Third parties carried the message."}
       ],
       "then": "The corvette stayed two more days and left as its relief arrived. Ventara closed the land border to all traffic. During the night of the handover each side's ships locked fire-control radar on the other. Ventaran ships then took up combat positions, the last step before a fight."
@@ -55,7 +56,8 @@
       "options": [
         {"key": "A", "text": "Withdraw tonight, and say it answers the appeal of the outsiders.", "objection": "My navy will call it a retreat, whatever I call it.", "echo": "This is almost exactly what the president did, shortly before midnight."},
         {"key": "B", "text": "Stay until Ventara agrees to leave at the same time.", "objection": "That is fair. Do we have the hours it would take?", "echo": "Not tried. By Ventaran accounts there was very little time left."},
-        {"key": "C", "text": "Stay without conditions.", "objection": "Then I am betting a crew that they are bluffing.", "echo": "By Ventaran accounts it was not a bluff."}
+        {"key": "C", "force": true, "text": "Stay without conditions.", "objection": "Then I am betting a crew that they are bluffing.", "echo": "By Ventaran accounts it was not a bluff."},
+        {"key": "D", "force": true, "text": "Stay, and let the captain fire first if he is sure that an attack is coming.", "objection": "How sure is a captain at midnight, with their radar on him?", "echo": "Not done. One of Ventara's ships had an order of this kind that week, against an aircraft. The aircraft never came close enough."}
       ],
       "then": ""
     }
@@ -76,7 +78,8 @@
       {"evidence": "unknown", "text": "Whether sinking one ship would have led to a wider war."}
     ],
     "levers": [
-      {"evidence": "hypothesis", "text": "Rules for ships that meet. Talks about the sea border had failed for years. A simpler agreement was possible without one: how close warships may come, who turns away first, and whom the captains call."}
+      {"evidence": "hypothesis", "text": "Rules for ships that meet. Talks about the sea border had failed for years. A simpler agreement was possible without one: how close warships may come, who turns away first, and whom the captains call."},
+      {"evidence": "hypothesis", "text": "The use of staying. Every day in the gulf showed that Colombia did not accept the other line, and leaving at the request of outsiders gave nothing away on paper. The price was a crew under missile radar and a real risk of war."}
     ],
     "recognised_by": [["caldas"], ["colombia", "venezuel"], ["gulf of venezuela"]],
     "sources": [

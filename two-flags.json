@@ -22,7 +22,7 @@
       "options": [
         {"key": "A", "text": "Reject the claim and state our historic rights.", "objection": "Rights three centuries old. Will they ask what we did with them?", "echo": "This was the first answer. Ilmar's chancellor replied that he would respect established rights, and offered arbitration."},
         {"key": "B", "text": "Offer Ilmar free trade in the islands if it recognises that they are ours.", "objection": "I should pay to be recognised as owner of my own house?", "echo": "This was offered within days. In the end the settlement looked much like it."},
-        {"key": "C", "text": "Order the ships to occupy the main island before Ilmar does.", "objection": "And if they meet a gunboat there, who gives way?", "echo": "The ships were already on their way for that purpose. No order to hurry reached them."}
+        {"key": "C", "force": true, "text": "Order the ships to occupy the main island before Ilmar does.", "objection": "And if they meet a gunboat there, who gives way?", "echo": "The ships were already on their way for that purpose. No order to hurry reached them."}
       ],
       "then": "You rejected the claim and promised that trade would be free. More than 30,000 people marched in your capital, and there were rallies in some eighty other places. On 23 August Ilmar's chancellor said that he did not mean to override established rights, and suggested arbitration."
     },
@@ -37,9 +37,9 @@
       ],
       "options": [
         {"key": "A", "text": "Apologise for the embassy and ask for a quick settlement.", "objection": "They plant a flag on my island, and I apologise for their window?", "echo": "The government did press for an early settlement."},
-        {"key": "B", "text": "Break off relations and buy warships wherever they can be found.", "objection": "With what money? And how long does it take to learn to sail them?", "echo": "Agents were told to look for warships abroad. The newspapers found out within days, and no serious offers followed. Relations were not broken off."},
+        {"key": "B", "force": true, "text": "Break off relations and buy warships wherever they can be found.", "objection": "With what money? And how long does it take to learn to sail them?", "echo": "Agents were told to look for warships abroad. The newspapers found out within days, and no serious offers followed. Relations were not broken off."},
         {"key": "C", "text": "Accept arbitration.", "objection": "A judge will ask for proof. Do we have any besides old maps?", "echo": "It was accepted later, once the judge had been named."},
-        {"key": "D", "text": "Send the fleet to sea.", "objection": "Which one?", "echo": "The fleet gathered at a harbour in the home islands, to guard them and not to attack."}
+        {"key": "D", "force": true, "text": "Send the fleet to sea.", "objection": "Which one?", "echo": "The fleet gathered at a harbour in the home islands, to guard them and not to attack."}
       ],
       "then": "You asked Ilmar for an early settlement and gathered the fleet to guard the home islands. In the distant ocean a second gunboat of Ilmar went from island to island, raising its flag."
     },
@@ -56,7 +56,8 @@
         {"key": "A", "text": "Accept the judge.", "objection": "And if the holy man tells me that the islands are theirs?", "echo": "This is what was done. The decision came in a little over three weeks."},
         {"key": "B", "text": "Accept, but only if their flags come down first.", "objection": "That is just. Is it also wise, when they offer me the one judge I could win with?", "echo": "The sources read for this case do not mention such a condition. Flags went up until the middle of October."},
         {"key": "C", "text": "Refuse. The islands are ours, and nobody can judge that.", "objection": "My people would carry me on their shoulders. For how long?", "echo": "Not done."},
-        {"key": "D", "text": "Settle it directly: our flag, their trade.", "objection": "A shopkeeper's peace. What do I tell the crowd that wants a battleship?", "echo": "The verdict contained almost exactly this."}
+        {"key": "D", "text": "Settle it directly: our flag, their trade.", "objection": "A shopkeeper's peace. What do I tell the crowd that wants a battleship?", "echo": "The verdict contained almost exactly this."},
+        {"key": "E", "force": true, "text": "Refuse, and send warships to take down their flags.", "objection": "The crowd would cheer them out of the harbour. Which of them would get there?", "echo": "Not done. The one ship sent as a reinforcement, an old wooden corvette, arrived in January."}
       ],
       "then": ""
     }
@@ -78,7 +79,8 @@
       {"evidence": "disputed", "text": "The day of the meeting at Yap. The German-based account and the Spanish one give different dates."}
     ],
     "levers": [
-      {"evidence": "documented", "text": "Dividing what looks indivisible. Only one flag can fly over an island, but trade, settlement and a coaling station can be shared. The Pope gave one side the flag and the other side the use."}
+      {"evidence": "documented", "text": "Dividing what looks indivisible. Only one flag can fly over an island, but trade, settlement and a coaling station can be shared. The Pope gave one side the flag and the other side the use."},
+      {"evidence": "hypothesis", "text": "A weak hand played slowly. Spain could not win a war at sea. It refused the claim all the same, let the public anger be seen, and never broke off relations. This may have brought better terms than giving way at once."}
     ],
     "recognised_by": [["carolin"], ["spain", "german"], ["spanish", "german"], ["yap"]],
     "sources": [

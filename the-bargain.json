@@ -22,7 +22,8 @@
       "options": [
         {"key": "A", "text": "Get the king's signature at once, before Kelmark can forbid it.", "objection": "A thief hurries. Am I buying this duchy or stealing it?", "echo": "The signing was fixed for 1 April. It was put off by a day over a point of form, and never took place."},
         {"key": "B", "text": "Ask the king of Kelmark for his consent.", "objection": "And if he says no in front of all Europe?", "echo": "This was tried. No consent came."},
-        {"key": "C", "text": "Drop the purchase before it becomes a public defeat.", "objection": "It is already public. My own newspapers would write the obituary.", "echo": "Orvath gave it up some weeks later, when it had become a matter of prestige."}
+        {"key": "C", "text": "Drop the purchase before it becomes a public defeat.", "objection": "It is already public. My own newspapers would write the obituary.", "echo": "Orvath gave it up some weeks later, when it had become a matter of prestige."},
+        {"key": "D", "force": true, "text": "Sign at once, and announce that you will defend the purchase by arms.", "objection": "Their soldiers are inside the fortress. Mine would be standing outside it.", "echo": "Not done. The king and his ministers knew that their army was weaker in numbers and equipment."}
       ],
       "then": "On 30 March the foreign king accepted your terms. That evening Kelmark called on him to withdraw. His minister discovered a flaw in the documents and postponed the signing."
     },
@@ -36,7 +37,7 @@
         {"key": "4", "ask": "Is there another way to save face?", "answer": "The empire that lost last year has an idea. The duchy would go to a small neutral kingdom, and that kingdom would give us a strip of land on our border."}
       ],
       "options": [
-        {"key": "A", "text": "Insist on the purchase and mobilise.", "objection": "My war minister turned pale when I asked him that. Shall I ask him again?", "echo": "Not done. The purchase was abandoned."},
+        {"key": "A", "force": true, "text": "Insist on the purchase and mobilise.", "objection": "My war minister turned pale when I asked him that. Shall I ask him again?", "echo": "Not done. The purchase was abandoned."},
         {"key": "B", "text": "Give up the duchy, but demand that their garrison leaves.", "objection": "So neither of us gets it. Will they call that fair, or an insult?", "echo": "This became Orvath's position, and it was backed by a threat of force."},
         {"key": "C", "text": "Take up the exchange with the small neutral kingdom.", "objection": "A king who gives away land for my convenience? I should like to meet him.", "echo": "This was proposed. The king of the neutral state refused to part with any land."},
         {"key": "D", "text": "Let the whole matter drop.", "objection": "And when they ask me what I gained last year and this year?", "echo": "Not done. The government felt that it needed at least the garrison's departure."}
@@ -55,7 +56,7 @@
       "options": [
         {"key": "A", "text": "Go to the conference and ask only for the garrison to leave.", "objection": "I began by buying a duchy. I shall come home with an empty fortress.", "echo": "This is what was done. The conference took four days."},
         {"key": "B", "text": "Set a date for the garrison to leave before any conference opens.", "objection": "A date is a fine thing until the day after it.", "echo": "Not done. The demand was left for the conference."},
-        {"key": "C", "text": "Use the talks as cover and prepare to strike first.", "objection": "You would have me lie to five powers at once.", "echo": "The sources read for this case do not show such a plan."}
+        {"key": "C", "force": true, "text": "Use the talks as cover and prepare to strike first.", "objection": "You would have me lie to five powers at once.", "echo": "The sources read for this case do not show such a plan."}
       ],
       "then": ""
     }
@@ -76,7 +77,7 @@
     ],
     "levers": [
       {"evidence": "documented", "text": "Taking away the prize. The fortress was a threat in anyone's hands, so the treaty left it to nobody: the garrison went, the walls were to come down, and the powers guaranteed neutrality."},
-      {"evidence": "hypothesis", "text": "The rivalry behind the quarrel. The treaty settled one fortress and nothing else between France and Prussia. That may be why the peace lasted only three years."}
+      {"evidence": "hypothesis", "text": "A bluff that may have worked. France let it be known that it would enforce its demand by arms, while its ministers knew that their army was the weaker one. Prussia agreed to leave the fortress without testing the threat."}
     ],
     "recognised_by": [["luxemb"], ["france", "prussia", "1867"]],
     "sources": [

@@ -21,8 +21,9 @@
       ],
       "options": [
         {"key": "A", "text": "Take it to the continental organisation and ask for observers.", "objection": "They will call on both of us to show restraint. Both of us!", "echo": "Not done at this point. The organisation later tried to mediate and avoided naming an aggressor."},
-        {"key": "B", "text": "Send a full brigade to the border.", "objection": "If he is bluffing, I will have answered a bluff with an army.", "echo": "Not done. The nearest full brigade was far away, and moved only after the invasion."},
-        {"key": "C", "text": "Return fire when fired on, and otherwise say nothing.", "objection": "Silence is dignified. Is it also wise?", "echo": "This was the policy. The public heard about the fighting from the radio of Bresk."}
+        {"key": "B", "force": true, "text": "Send a full brigade to the border.", "objection": "If he is bluffing, I will have answered a bluff with an army.", "echo": "Not done. The nearest full brigade was far away, and moved only after the invasion."},
+        {"key": "C", "text": "Return fire when fired on, and otherwise say nothing.", "objection": "Silence is dignified. Is it also wise?", "echo": "This was the policy. The public heard about the fighting from the radio of Bresk."},
+        {"key": "D", "force": true, "text": "Hit back: shell his positions and cross the border to destroy his guns.", "objection": "With one battalion? Then I give him the invasion that his radio has already announced.", "echo": "Not done. The only force on that border was one weak battalion."}
       ],
       "then": "On 25 October more than two thousand soldiers of Bresk crossed the border with tanks. Your troops fell back and then used artillery, and the attackers withdrew the same day."
     },
@@ -36,7 +37,7 @@
         {"key": "4", "ask": "Can we afford a war?", "answer": "No. The harvests have only just recovered from a drought, and a long campaign would swallow everything we planned to build."}
       ],
       "options": [
-        {"key": "A", "text": "Mobilise and prepare to retake the strip.", "objection": "I have spent my life building schools. Very well. How many lorries do we have?", "echo": "This is what was done. The army grew from under 40,000 to more than 150,000 in a few weeks, counting militia."},
+        {"key": "A", "force": true, "text": "Mobilise and prepare to retake the strip.", "objection": "I have spent my life building schools. Very well. How many lorries do we have?", "echo": "This is what was done. The army grew from under 40,000 to more than 150,000 in a few weeks, counting militia."},
         {"key": "B", "text": "Demand that the continental organisation make him withdraw.", "objection": "And while it is drafting, he is moving the border posts.", "echo": "The organisation sent mediators. Tavori was angry that it did not condemn the invasion."},
         {"key": "C", "text": "Agree to a ceasefire on the present lines, then negotiate.", "objection": "So he takes the land first, and then we discuss whether he may keep it?", "echo": "Not done. Tavori mobilised instead."}
       ],
@@ -52,9 +53,9 @@
         {"key": "4", "ask": "How would his army fight?", "answer": "It has many tanks and some jets, and about twenty thousand men. Fewer than three thousand are at the front. It has been weakened by purges. He has a rich friend in the north of the continent who may send help."}
       ],
       "options": [
-        {"key": "A", "text": "Cross the river, clear the strip and stop at the old border.", "objection": "And next year he comes again. But at least the land is ours.", "echo": "The first part was done. The army crossed on 23 November and had cleared the strip by early January. It did not stop at the border for good."},
+        {"key": "A", "force": true, "text": "Cross the river, clear the strip and stop at the old border.", "objection": "And next year he comes again. But at least the land is ours.", "echo": "The first part was done. The army crossed on 23 November and had cleared the strip by early January. It did not stop at the border for good."},
         {"key": "B", "text": "Hold fire and let observers check the withdrawal.", "objection": "If he is lying, I have given him a month. If he is not, I have saved a great many boys.", "echo": "Not done. The government rejected the announcement at once."},
-        {"key": "C", "text": "Cross the river and go on until he falls.", "objection": "That is not defending a border. What would I call it?", "echo": "This was not the stated aim in November. It is what happened by April."}
+        {"key": "C", "force": true, "text": "Cross the river and go on until he falls.", "objection": "That is not defending a border. What would I call it?", "echo": "This was not the stated aim in November. It is what happened by April."}
       ],
       "then": ""
     }
@@ -76,7 +77,7 @@
     ],
     "levers": [
       {"evidence": "documented", "text": "Naming the aggressor. The Organisation of African Unity stayed neutral and did not condemn the invasion. This silence, together with Amin's refusal to give up his claim, led Nyerere to send his army beyond the old border."},
-      {"evidence": "hypothesis", "text": "Observers on the border. The agreement of 1972 kept both armies ten kilometres apart, but the source mentions nobody who checked. With observers there, a quarrel between soldiers might have stayed a quarrel."}
+      {"evidence": "hypothesis", "text": "Strength that was not there. One weak battalion held the border, and its officer had been asking for guns since September. A brigade in place by October might have made Amin stop. It might also have made his story of a Tanzanian invasion sound true."}
     ],
     "recognised_by": [["uganda"], ["kagera"], ["idi amin"], ["nyerere"]],
     "sources": [

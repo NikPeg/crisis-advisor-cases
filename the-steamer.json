@@ -22,7 +22,8 @@
       "options": [
         {"key": "A", "text": "Warn Morvane formally that you will not accept an occupation of Lindow.", "objection": "I like it. But a warning is a promise. Do I mean to keep it?", "echo": "This was done that day, in a solemn note. A second one followed within days."},
         {"key": "B", "text": "Offer to mediate once more, this time together with others.", "objection": "They sent my first offer back like an unpaid bill.", "echo": "Not done, as far as the sources read for this case show."},
-        {"key": "C", "text": "Stay out of it and strengthen the river forts.", "objection": "And when they have finished with Lindow, who will stay out of it for me?", "echo": "Not done. Ardeth had been preparing its army since the year before."}
+        {"key": "C", "text": "Stay out of it and strengthen the river forts.", "objection": "And when they have finished with Lindow, who will stay out of it for me?", "echo": "Not done. Ardeth had been preparing its army since the year before."},
+        {"key": "D", "force": true, "text": "Send the army to Lindow now, before Morvane's troops arrive.", "objection": "That is what a protector does. But the road there runs through another country.", "echo": "Not done. When a request to cross the other giant's land was made the next January, it was refused."}
       ],
       "then": "You sent a protest: any occupation of Lindow would upset the balance on which your own safety rests. Morvane replied that it would never abandon its duty to protect its subjects. You wrote again that you would be under the painful necessity of making your protest effective."
     },
@@ -37,7 +38,7 @@
       ],
       "options": [
         {"key": "A", "text": "Break off relations with Morvane, but do not attack.", "objection": "A slammed door. Will it hear it, so far away?", "echo": "For a month relations continued as before. When they were broken off, a ship was seized at the same time."},
-        {"key": "B", "text": "Attack while its army is busy in Lindow.", "objection": "You are the first to say it. The others only look at their boots.", "echo": "This came two months later, and in the inland province, not in Lindow."},
+        {"key": "B", "force": true, "text": "Attack while its army is busy in Lindow.", "objection": "You are the first to say it. The others only look at their boots.", "echo": "This came two months later, and in the inland province, not in Lindow."},
         {"key": "C", "text": "Do nothing, and let the notes be forgotten.", "objection": "Then no one will ever read a note of mine again.", "echo": "That is how it looked for a month. Morvane took the silence for the answer."},
         {"key": "D", "text": "Send Lindow arms and money in secret.", "objection": "A gun arrives without its regiment. They asked for the regiment.", "echo": "The sources read for this case do not describe such help. Lindow's government fell four months later."}
       ],
@@ -55,7 +56,7 @@
       "options": [
         {"key": "A", "text": "Let the steamer pass and keep relations open.", "objection": "If there is no war now, there will be one later, at a time that suits them better. Tell me that I am wrong.", "echo": "Not done."},
         {"key": "B", "text": "Stop the ship, and offer to release it if Morvane leaves Lindow.", "objection": "A hostage. That is an ugly word for a clever idea.", "echo": "The ship was stopped, but the sources read for this case mention no such offer."},
-        {"key": "C", "text": "Seize the ship and break off relations.", "objection": "Yes. And the day after?", "echo": "This is what was done. One source says that he hesitated for a whole day."}
+        {"key": "C", "force": true, "text": "Seize the ship and break off relations.", "objection": "Yes. And the day after?", "echo": "This is what was done. One source says that he hesitated for a whole day."}
       ],
       "then": ""
     }
@@ -77,7 +78,7 @@
     ],
     "levers": [
       {"evidence": "hypothesis", "text": "A step between a letter and an attack. López wrote twice, and Brazil saw nothing follow. Breaking off relations or closing the river in September would have shown that he meant it, while there was still time to talk."},
-      {"evidence": "hypothesis", "text": "Someone who may object. The decision was one man's. The sources describe his hesitation, but nobody who could tell him no."}
+      {"evidence": "hypothesis", "text": "Acting while the other side is weak. Brazil's army was small and busy in Uruguay, so López had a reason not to wait. He then used the moment in a remote province, far from where the matter was being decided."}
     ],
     "recognised_by": [["paragua"], ["triple alliance"], ["solano lopez"], ["lopez", "brazil"]],
     "sources": [

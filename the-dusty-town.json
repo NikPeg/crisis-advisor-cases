@@ -23,7 +23,7 @@
         {"key": "A", "text": "Speed up the border commission and set dates.", "objection": "We have a commission. Why make a drama of a few villages?", "echo": "Not done. The commission did not meet again for almost six months, and Norrat blamed your side for the delay."},
         {"key": "B", "text": "Deal with trade first. The border can wait.", "objection": "That is my instinct as well. What if they think that the border is the urgent part?", "echo": "This is close to what happened. The economic quarrel was public, and the border quarrel stayed out of sight."},
         {"key": "C", "text": "Ask a trusted outsider to help both leaders talk.", "objection": "We fought side by side for years. Do we need a stranger to introduce us?", "echo": "Outside mediators arrived only after the fighting had begun."},
-        {"key": "D", "text": "Strengthen the garrisons on the border.", "objection": "They will see soldiers and remember the map.", "echo": "On the day of the clash, militia and police were there on your side, not the regular army."}
+        {"key": "D", "force": true, "text": "Strengthen the garrisons on the border.", "objection": "They will see soldiers and remember the map.", "echo": "On the day of the clash, militia and police were there on your side, not the regular army."}
       ],
       "then": "The commission did not meet again that winter. A brief clash was reported at a border post at the end of December. Otherwise the border stayed out of the news. The next meeting was set for early May, in your capital."
     },
@@ -39,7 +39,7 @@
       "options": [
         {"key": "A", "text": "Trust the commission and wait for tomorrow's session.", "objection": "I would like to. Would you sleep well tonight?", "echo": "Your side did wait. In the morning the delegation was not there."},
         {"key": "B", "text": "Telephone their president tonight.", "objection": "If he confirms, good. If he does not answer, I will have learned something worse.", "echo": "The sources read for this case do not show a call that settled the matter. Both leaders later said they could not fully explain what had happened."},
-        {"key": "C", "text": "Move the army to the border while the talks go on.", "objection": "The minister would hear of it at breakfast.", "echo": "Large forces massed only after the town had been taken."},
+        {"key": "C", "force": true, "text": "Move the army to the border while the talks go on.", "objection": "The minister would hear of it at breakfast.", "echo": "Large forces massed only after the town had been taken."},
         {"key": "D", "text": "Offer a joint inquiry into the deaths.", "objection": "An inquiry into who shot first will find two answers.", "echo": "No joint inquiry took place at the time. A boundary commission settled the ownership of the town years later."}
       ],
       "then": "At ten the next morning your officials went to collect the delegation. They report that it had checked out of the hotel and flown home without telling them why."
@@ -55,7 +55,7 @@
       ],
       "options": [
         {"key": "A", "text": "Demand withdrawal and give mediators a fixed time.", "objection": "And when the time has passed, and they are still there?", "echo": "Mediators from the United States and Rwanda did try. Their plan asked for a return to earlier positions, and Norrat refused it."},
-        {"key": "B", "text": "Let parliament declare that the country will fight until the land is returned.", "objection": "Words like that are easy to vote for and hard to take back.", "echo": "This is what happened the next day. Air raids and wider fighting followed within weeks."},
+        {"key": "B", "force": true, "text": "Let parliament declare that the country will fight until the land is returned.", "objection": "Words like that are easy to vote for and hard to take back.", "echo": "This is what happened the next day. Air raids and wider fighting followed within weeks."},
         {"key": "C", "text": "Offer to demilitarise the area under neutral observers.", "objection": "Then they gain by invading what they could not gain by asking.", "echo": "Norrat itself later proposed something like it. Your government insisted on withdrawal first."},
         {"key": "D", "text": "Accept the loss of the town for now and negotiate.", "objection": "Name one leader who gave up a town and kept his office.", "echo": "Not done. The town changed hands by force the following year. After the war, a commission awarded it to Norrat on paper."}
       ],
@@ -78,7 +78,7 @@
     ],
     "levers": [
       {"evidence": "hypothesis", "text": "A line on the ground. The border rested on colonial treaties that the two sides read differently. Marking it in the friendly years after 1993 would have cost little. By 1998 every metre was a matter of honour."},
-      {"evidence": "hypothesis", "text": "A fixed date for the next meeting. The border commission met once and then not for six months. If it had been bound to meet every few weeks, there would have been a place to take the first shooting."}
+      {"evidence": "hypothesis", "text": "An empty border. Ethiopia had only militia and police at the town. Regular troops might have discouraged a quick seizure. They might also have turned the first clash into a battle."}
     ],
     "recognised_by": [["ethiop", "eritre"], ["badme"], ["eritre", "1998"]],
     "sources": [

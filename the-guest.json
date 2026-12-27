@@ -36,30 +36,10 @@
         }
       ],
       "options": [
-        {
-          "key": "A",
-          "text": "Deny everything and rally friendly states behind us.",
-          "objection": "They have voted for us before. Did any of them ever send a soldier?",
-          "echo": "This was the first response. The mediator carried it to Anvaria and came back with a refusal."
-        },
-        {
-          "key": "B",
-          "text": "Send the guest away now, quietly.",
-          "objection": "Give up the card on the first day, and they will learn how to ask for the next.",
-          "echo": "This is what happened about a week later, after the mediator had failed to move Anvaria."
-        },
-        {
-          "key": "C",
-          "text": "Offer security talks without admitting he is here.",
-          "objection": "They will ask one question at that meeting. What do we answer?",
-          "echo": "This was offered through the mediator. Anvaria wanted a visible step first."
-        },
-        {
-          "key": "D",
-          "text": "Move divisions to the northern border.",
-          "objection": "And who watches the other front while they are on the road?",
-          "echo": "Not done, as far as the sources read for this case show. The army stayed facing the other way."
-        }
+        {"key": "A", "text": "Deny everything and rally friendly states behind us.", "objection": "They have voted for us before. Did any of them ever send a soldier?", "echo": "This was the first response. The mediator carried it to Anvaria and came back with a refusal."},
+        {"key": "B", "text": "Send the guest away now, quietly.", "objection": "Give up the card on the first day, and they will learn how to ask for the next.", "echo": "This is what happened about a week later, after the mediator had failed to move Anvaria."},
+        {"key": "C", "text": "Offer security talks without admitting he is here.", "objection": "They will ask one question at that meeting. What do we answer?", "echo": "This was offered through the mediator. Anvaria wanted a visible step first."},
+        {"key": "D", "force": true, "text": "Move divisions to the northern border.", "objection": "And who watches the other front while they are on the road?", "echo": "Not done, as far as the sources read for this case show. The army stayed facing the other way."}
       ],
       "then": "The mediator came on 4 October and agreed a common line with you: threats must stop, then a dialogue can begin. Your government issued a statement about good neighbourly relations. When Anvaria's ambassador received it, he listed foreign visitors who had met the guest in your capital, with dates."
     },
@@ -89,30 +69,11 @@
         }
       ],
       "options": [
-        {
-          "key": "A",
-          "text": "Make the public statement they asked for.",
-          "objection": "I have denied him for ten years. Now I am to condemn him on television, because they moved some tanks?",
-          "echo": "The president refused this. He would act, but not say so."
-        },
-        {
-          "key": "B",
-          "text": "Send the guest out of the country and say nothing.",
-          "objection": "If we say nothing, how will they know they have won, and stop?",
-          "echo": "This is what was done. The guest was told on 6 October and flew out on the 9th."
-        },
-        {
-          "key": "C",
-          "text": "Arrest him and hand him over.",
-          "objection": "Every movement we ever sheltered would draw its own conclusion.",
-          "echo": "Not done, although Anvaria had demanded it. He was sent abroad and was captured by Anvaria months later in Africa."
-        },
-        {
-          "key": "D",
-          "text": "Hold firm. They have threatened before.",
-          "objection": "I have thought so for two years. What would we see if this time were different?",
-          "echo": "Not tried to the end. Most outside observers were surprised that the president yielded."
-        }
+        {"key": "A", "text": "Make the public statement they asked for.", "objection": "I have denied him for ten years. Now I am to condemn him on television, because they moved some tanks?", "echo": "The president refused this. He would act, but not say so."},
+        {"key": "B", "text": "Send the guest out of the country and say nothing.", "objection": "If we say nothing, how will they know they have won, and stop?", "echo": "This is what was done. The guest was told on 6 October and flew out on the 9th."},
+        {"key": "C", "text": "Arrest him and hand him over.", "objection": "Every movement we ever sheltered would draw its own conclusion.", "echo": "Not done, although Anvaria had demanded it. He was sent abroad and was captured by Anvaria months later in Africa."},
+        {"key": "D", "text": "Hold firm. They have threatened before.", "objection": "I have thought so for two years. What would we see if this time were different?", "echo": "Not tried to the end. Most outside observers were surprised that the president yielded."},
+        {"key": "E", "force": true, "text": "Tell Anvaria that you will answer an attack in its own cities.", "objection": "That makes them count the cost. It also gives their generals the reason they are looking for.", "echo": "Not done, as far as the sources read for this case show."}
       ],
       "then": "The president refused the public statement. That evening the vice president met the guest in a general's office and told him to go. On 9 October he was put on a plane out of the country. Nothing was announced."
     },
@@ -142,24 +103,10 @@
         }
       ],
       "options": [
-        {
-          "key": "A",
-          "text": "Send a security chief to negotiate and sign what is needed.",
-          "objection": "They will write down our surrender and ask us to initial every page.",
-          "echo": "This was done within ten days. The document was one-sided, and it held for more than a decade."
-        },
-        {
-          "key": "B",
-          "text": "Say the matter ended when he left. Concede nothing more.",
-          "objection": "I would like that to be true. Is their army persuaded?",
-          "echo": "Not done. Whether Anvaria would have attacked over the remaining demands is unknown."
-        },
-        {
-          "key": "C",
-          "text": "Offer the security terms in exchange for a deal on the rivers.",
-          "objection": "They have the army at our gate, and you want to present them with a bill.",
-          "echo": "No agreement on the rivers came out of this crisis."
-        }
+        {"key": "A", "text": "Send a security chief to negotiate and sign what is needed.", "objection": "They will write down our surrender and ask us to initial every page.", "echo": "This was done within ten days. The document was one-sided, and it held for more than a decade."},
+        {"key": "B", "text": "Say the matter ended when he left. Concede nothing more.", "objection": "I would like that to be true. Is their army persuaded?", "echo": "Not done. Whether Anvaria would have attacked over the remaining demands is unknown."},
+        {"key": "C", "text": "Offer the security terms in exchange for a deal on the rivers.", "objection": "They have the army at our gate, and you want to present them with a bill.", "echo": "No agreement on the rivers came out of this crisis."},
+        {"key": "D", "force": true, "text": "Refuse, call up the reserves, and make it clear that an invasion will be expensive.", "objection": "They are stronger. But they also have to ask whether a camp in the hills is worth it.", "echo": "Not done, as far as the sources read for this case show."}
       ],
       "then": ""
     }
@@ -198,7 +145,8 @@
       }
     ],
     "levers": [
-      {"evidence": "hypothesis", "text": "A demand that can be met and checked. The heart of it was one man and his camps, not land or a change of government. Syria could comply within days, and Turkey could see that it had."}
+      {"evidence": "hypothesis", "text": "A demand that can be met and checked. The heart of it was one man and his camps, not land or a change of government. Syria could comply within days, and Turkey could see that it had."},
+      {"evidence": "hypothesis", "text": "A threat that was believed. Turkey massed troops, set a deadline and let mediators describe its anger. Syria gave way without a shot. Whether Turkey was bluffing is still unknown, and that doubt was part of the pressure."}
     ],
     "recognised_by": [
       [
