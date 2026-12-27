@@ -74,6 +74,10 @@
       {"evidence": "disputed", "text": "Why Washington pressed so hard over a brawl. Explanations include the new navy, rivalry with Britain and politics at home."},
       {"evidence": "unknown", "text": "Whether Congress would have voted for war if the apology had not come."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "A new person at the table. Chile replaced the foreign minister whose cable had offended Washington, as a sign of good will."},
+      {"evidence": "hypothesis", "text": "One inquiry instead of two. Each side investigated alone and believed its own result. A joint inquiry in October might have cost Chile less than the apology in January."}
+    ],
     "recognised_by": [["baltimore"], ["chile", "united states"], ["chile", "us"], ["chile", "america"], ["valpara"]],
     "sources": [
       {"title": "Baltimore crisis", "url": "https://en.wikipedia.org/wiki/Baltimore_crisis"},

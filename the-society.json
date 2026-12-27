@@ -76,6 +76,10 @@
       {"evidence": "disputed", "text": "How much the government knew. The claim that the prime minister approved the raid comes from the Society itself."},
       {"evidence": "unknown", "text": "Whether a blockade of Greek ports would have prevented the war again."}
     ],
+    "levers": [
+      {"evidence": "hypothesis", "text": "A private army. Citizens' groups often restrain governments. This one had weapons and pushed the other way. The government could have stopped the raiders on its own side of the border, though at a political price."},
+      {"evidence": "hypothesis", "text": "Something to show the crowd. The powers had offered Crete self-government, which is most of what Greece got in the end. Presented in time as a Greek success, it might have let the king step back."}
+    ],
     "recognised_by": [["greco"], ["gree", "turk"], ["gree", "ottoman"], ["crete"], ["cretan"], ["gree", "1897"]],
     "sources": [
       {"title": "Encyclopaedia Britannica, 1911, Greece", "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greece"},

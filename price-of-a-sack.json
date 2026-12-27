@@ -75,6 +75,10 @@
       {"evidence": "disputed", "text": "What drove the war: nitrate interests, regional rivalry, or public anger that no president could resist. Historians still disagree."},
       {"evidence": "disputed", "text": "Whether Peru encouraged the tax. Its interest in the outcome is clear, but no persuasive evidence of its involvement has surfaced."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "Arbitration. The border treaty sent disputes to arbitration, and Chile asked for it. Bolivia replied that the tax was a matter for its own courts."},
+      {"evidence": "hypothesis", "text": "An open alliance. A treaty of defence can only deter someone who knows about it. Chile learned of this one after its troops had landed, so it prevented nothing and pulled Peru into the war."}
+    ],
     "recognised_by": [["war of the pacific"], ["chile", "peru"], ["chile", "bolivia"], ["saltpeter"], ["saltpetre"], ["nitrate war"], ["antofagasta"]],
     "sources": [
       {"title": "War of the Pacific", "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"},

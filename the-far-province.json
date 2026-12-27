@@ -76,6 +76,10 @@
       {"evidence": "disputed", "text": "Who pushed hardest for the war. Some historians point to the foreign minister, others to the prime minister or the press."},
       {"evidence": "unknown", "text": "Whether the same offer would have worked if it had been made in the summer."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "Resistance in the attacking country. The Italian unions called a general strike for 27 September. The movement was divided, and the strike succeeded in only one town, Forlì."},
+      {"evidence": "hypothesis", "text": "Showing the price early. Italian newspapers promised an easy war and a warm welcome. If the Ottomans had said openly in the summer that they would fight inland beside the local people, that promise would have been harder to sell."}
+    ],
     "recognised_by": [["ital", "turk"], ["ital", "ottoman"], ["ital", "libya"], ["tripoli"], ["libya", "1911"]],
     "sources": [
       {"title": "Italo-Turkish War", "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"},

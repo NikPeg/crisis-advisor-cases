@@ -76,6 +76,10 @@
       {"evidence": "disputed", "text": "Chile's visible readiness to fight may have mattered as much as the mediation. Scholars weigh military risk and the papal offer differently."},
       {"evidence": "unknown", "text": "Whether the landing would have gone ahead in good weather, or without the papal message."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "A way back that was not a defeat. Argentina could give way to the Pope, whose authority most of its people accepted, without giving way to Chile."},
+      {"evidence": "hypothesis", "text": "Talking to those who decide. Argentina's president had agreed on a mediator in December, and the junta overruled him the same day. An offer made to the whole junta might have saved the most dangerous ten days."}
+    ],
     "recognised_by": [["beagle"], ["soberania"], ["chile", "argentin"], ["picton"]],
     "sources": [
       {"title": "Papal mediation in the Beagle conflict", "url": "https://en.wikipedia.org/wiki/Papal_mediation_in_the_Beagle_conflict"},

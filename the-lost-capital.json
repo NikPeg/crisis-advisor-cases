@@ -76,6 +76,9 @@
       {"evidence": "disputed", "text": "The shooting itself. It has been described as a Lithuanian provocation, a Polish one and an accident."},
       {"evidence": "unknown", "text": "Whether Poland would have attacked after a refusal. Its envoy only implied it."}
     ],
+    "levers": [
+      {"evidence": "hypothesis", "text": "A line that is always open. The two states had no diplomatic relations for almost two decades, so one shot at the border went straight to an ultimatum. An earlier exchange of envoys, with the claim to Vilnius openly kept, might have made it a matter for clerks."}
+    ],
     "recognised_by": [["lithuan", "pol"], ["lithuan", "1938"], ["vilnius"], ["wilno"], ["vilna"]],
     "sources": [
       {"title": "1938 Polish ultimatum to Lithuania", "url": "https://en.wikipedia.org/wiki/1938_Polish_ultimatum_to_Lithuania"}

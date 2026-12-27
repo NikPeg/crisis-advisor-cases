@@ -76,6 +76,10 @@
       {"evidence": "disputed", "text": "How far the currency and trade quarrel caused the war. Some see it as central, others as background."},
       {"evidence": "unknown", "text": "Why the Eritrean delegation left overnight, and whether it had ever been authorised to promise a withdrawal."}
     ],
+    "levers": [
+      {"evidence": "hypothesis", "text": "A line on the ground. The border rested on colonial treaties that the two sides read differently. Marking it in the friendly years after 1993 would have cost little. By 1998 every metre was a matter of honour."},
+      {"evidence": "hypothesis", "text": "A fixed date for the next meeting. The border commission met once and then not for six months. If it had been bound to meet every few weeks, there would have been a place to take the first shooting."}
+    ],
     "recognised_by": [["ethiop", "eritre"], ["badme"], ["eritre", "1998"]],
     "sources": [
       {"title": "Martin Plaut, The Eritrea–Ethiopia border war of 1998–2000 revisited", "url": "https://martinplaut.com/2024/04/14/the-eritrea-ethiopia-border-war-of-1998-2000-revisited/"},

@@ -75,6 +75,9 @@
       {"evidence": "unknown", "text": "Whether the captain's first entry was planned as a test of sovereignty or grew out of a routine patrol."},
       {"evidence": "unknown", "text": "Whether sinking one ship would have led to a wider war."}
     ],
+    "levers": [
+      {"evidence": "hypothesis", "text": "Rules for ships that meet. Talks about the sea border had failed for years. A simpler agreement was possible without one: how close warships may come, who turns away first, and whom the captains call."}
+    ],
     "recognised_by": [["caldas"], ["colombia", "venezuel"], ["gulf of venezuela"]],
     "sources": [
       {"title": "Crisis de la corbeta Caldas (in Spanish)", "url": "https://es.wikipedia.org/wiki/Crisis_de_la_corbeta_Caldas"},

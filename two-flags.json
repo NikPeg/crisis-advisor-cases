@@ -77,6 +77,9 @@
       {"evidence": "unknown", "text": "Whether an exchange of fire on the beach would have led to a general war."},
       {"evidence": "disputed", "text": "The day of the meeting at Yap. The German-based account and the Spanish one give different dates."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "Dividing what looks indivisible. Only one flag can fly over an island, but trade, settlement and a coaling station can be shared. The Pope gave one side the flag and the other side the use."}
+    ],
     "recognised_by": [["carolin"], ["spain", "german"], ["spanish", "german"], ["yap"]],
     "sources": [
       {"title": "Carolines Question", "url": "https://en.wikipedia.org/wiki/Carolines_Question"},

@@ -74,6 +74,10 @@
       {"evidence": "disputed", "text": "How sincere Bismarck was. Some accounts say that public anger forced his hand; others stress that he used it."},
       {"evidence": "unknown", "text": "Whether an exchange of land with Belgium would have calmed France and prevented the war of 1870. One historian of the time thought it possible."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "Taking away the prize. The fortress was a threat in anyone's hands, so the treaty left it to nobody: the garrison went, the walls were to come down, and the powers guaranteed neutrality."},
+      {"evidence": "hypothesis", "text": "The rivalry behind the quarrel. The treaty settled one fortress and nothing else between France and Prussia. That may be why the peace lasted only three years."}
+    ],
     "recognised_by": [["luxemb"], ["france", "prussia", "1867"]],
     "sources": [
       {"title": "Luxembourg Crisis", "url": "https://en.wikipedia.org/wiki/Luxembourg_Crisis"},

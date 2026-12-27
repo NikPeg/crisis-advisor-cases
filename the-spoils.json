@@ -77,6 +77,10 @@
       {"evidence": "disputed", "text": "Whether a new war was already certain by June. Some accounts call it inevitable, yet arbitration and a mutual reduction were both on offer."},
       {"evidence": "unknown", "text": "What Russia's verdict would have been."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "A judge whom both sides trust. The treaty of 1912 made the Tsar the arbitrator. But Russia had just failed to protect Bulgaria's territory from Romania, and the Bulgarians were no longer sure of its verdict."},
+      {"evidence": "hypothesis", "text": "A second signature. The order to attack bypassed the ministers. If the army had been able to move only on the government's written order, the prime minister's refusal would have counted."}
+    ],
     "recognised_by": [["balkan"], ["bulgaria", "serbia"], ["bulgaria", "gree"], ["bulgaria", "1913"]],
     "sources": [
       {"title": "Second Balkan War", "url": "https://en.wikipedia.org/wiki/Second_Balkan_War"},

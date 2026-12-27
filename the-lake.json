@@ -77,6 +77,10 @@
       {"evidence": "disputed", "text": "The role of oil companies. One historian finds hardly any evidence that they caused the war; another sees money from oil behind the Bolivian arms."},
       {"evidence": "unknown", "text": "Whether Paraguay would have stopped if Bolivia had returned the forts in August."}
     ],
+    "levers": [
+      {"evidence": "hypothesis", "text": "A truce that also stops the reinforcements. Bolivia's troops were still on the road, so sixty quiet days would have helped Bolivia most. If the truce had frozen troop movements, with someone to check, Paraguay would have had less reason to strike first."},
+      {"evidence": "hypothesis", "text": "A voice for those who pay. Bolivia later conscripted thousands of peasants whose land had been taken by landowners. Those who would die on the plain had little say in whether it was worth a war."}
+    ],
     "recognised_by": [["chaco"], ["bolivia", "paragua"], ["boqueron"]],
     "sources": [
       {"title": "Chaco War", "url": "https://en.wikipedia.org/wiki/Chaco_War"},

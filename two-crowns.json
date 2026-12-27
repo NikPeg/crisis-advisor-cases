@@ -74,6 +74,9 @@
       {"evidence": "disputed", "text": "The labour movement and the peace movement claimed a large part of the credit. How much their threat of a strike weighed with the government is hard to measure."},
       {"evidence": "unknown", "text": "Whether Swedish conscripts would have refused to march."}
     ],
+    "levers": [
+      {"evidence": "hypothesis", "text": "The army and the factories were the same people. The Swedish Social Democrats organised resistance to the call-up and a general strike against a war. Such a threat weighs more where the conscripts are also the strikers."}
+    ],
     "recognised_by": [["swed", "norw"], ["karlstad"], ["norway", "1905"], ["norwegian", "independence"], ["oscar", "norw"]],
     "sources": [
       {"title": "Encyclopaedia Britannica, 1911, Norway", "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_19.djvu/847"},

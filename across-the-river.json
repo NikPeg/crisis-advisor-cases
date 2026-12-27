@@ -74,6 +74,10 @@
       {"evidence": "disputed", "text": "How far Ugandan troops had really withdrawn by the middle of November."},
       {"evidence": "unknown", "text": "Whether a full withdrawal under observers would have kept Tanzania from crossing the border."}
     ],
+    "levers": [
+      {"evidence": "documented", "text": "Naming the aggressor. The Organisation of African Unity stayed neutral and did not condemn the invasion. This silence, together with Amin's refusal to give up his claim, led Nyerere to send his army beyond the old border."},
+      {"evidence": "hypothesis", "text": "Observers on the border. The agreement of 1972 kept both armies ten kilometres apart, but the source mentions nobody who checked. With observers there, a quarrel between soldiers might have stayed a quarrel."}
+    ],
     "recognised_by": [["uganda"], ["kagera"], ["idi amin"], ["nyerere"]],
     "sources": [
       {"title": "Uganda–Tanzania War", "url": "https://en.wikipedia.org/wiki/Uganda%E2%80%93Tanzania_War"}
